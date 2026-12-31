@@ -59,43 +59,80 @@ final class IntakeController
         $attorneyId   = absint($request->get_param('attorney_id'));
         $inquiryType  = sanitize_key((string) ($request->get_param('inquiry_type') ?: 'case_review'));
         $firmName     = sanitize_text_field((string) $request->get_param('firm_name'));
+        $website      = esc_url_raw((string) $request->get_param('website'));
+        $rating       = max(0, min(5, absint($request->get_param('rating'))));
         $sourceUrl    = esc_url_raw((string) $request->get_param('source_url'));
 
-        $isFirmClaim  = ($inquiryType === 'firm_claim');
-        $digits       = preg_replace('/\D+/', '', $phoneRaw) ?: '';
+        $isFirmClaim     = ($inquiryType === 'firm_claim');
+        $isAttorneyRev   = ($inquiryType === 'attorney_review');
+        $digits          = preg_replace('/\D+/', '', $phoneRaw) ?: '';
 
-        if (mb_strlen($name) < 2) {
-            return new \WP_REST_Response([
-                'ok'    => false,
-                'field' => 'name',
-                'error' => 'Please enter your full name (at least 2 characters).',
-            ], 422);
-        }
-
-        if ($isFirmClaim) {
-            if ($email === '') {
+        if ($isAttorneyRev) {
+            if (mb_strlen($attorney) < 2) {
                 return new \WP_REST_Response([
                     'ok'    => false,
-                    'field' => 'email',
-                    'error' => 'Please enter a valid law firm email address.',
+                    'field' => 'attorney',
+                    'error' => 'Please enter the lawyer or law firm name.',
                 ], 422);
             }
-        } elseif (strlen($digits) < 10 || strlen($digits) > 15) {
-            return new \WP_REST_Response([
-                'ok'    => false,
-                'field' => 'phone',
-                'error' => 'Enter a valid 10-digit US or Canadian phone number.',
-            ], 422);
+            if (mb_strlen($jurisdiction) < 2) {
+                return new \WP_REST_Response([
+                    'ok'    => false,
+                    'field' => 'jurisdiction',
+                    'error' => 'Please enter the lawyer’s city and state/province.',
+                ], 422);
+            }
+            if ($rating < 1 || $rating > 5) {
+                return new \WP_REST_Response([
+                    'ok'    => false,
+                    'field' => 'rating',
+                    'error' => 'Please select a star rating from 1 to 5.',
+                ], 422);
+            }
+            if (mb_strlen($description) < 15) {
+                return new \WP_REST_Response([
+                    'ok'    => false,
+                    'field' => 'description',
+                    'error' => 'Please share at least a brief sentence about your experience.',
+                ], 422);
+            }
+            if ($name === '') {
+                $name = 'Anonymous Reviewer';
+            }
+        } else {
+            if (mb_strlen($name) < 2) {
+                return new \WP_REST_Response([
+                    'ok'    => false,
+                    'field' => 'name',
+                    'error' => 'Please enter your full name (at least 2 characters).',
+                ], 422);
+            }
+
+            if ($isFirmClaim) {
+                if ($email === '') {
+                    return new \WP_REST_Response([
+                        'ok'    => false,
+                        'field' => 'email',
+                        'error' => 'Please enter a valid law firm email address.',
+                    ], 422);
+                }
+            } elseif (strlen($digits) < 10 || strlen($digits) > 15) {
+                return new \WP_REST_Response([
+                    'ok'    => false,
+                    'field' => 'phone',
+                    'error' => 'Enter a valid 10-digit US or Canadian phone number.',
+                ], 422);
+            }
         }
 
-        $refPrefix    = $isFirmClaim ? 'TALD-FIRM-' : 'TALD-';
+        $refPrefix    = $isAttorneyRev ? 'TALD-REV-' : ($isFirmClaim ? 'TALD-FIRM-' : 'TALD-');
         $refCode      = $refPrefix . strtoupper(substr(bin2hex(random_bytes(3)), 0, 6));
         $effectiveLoc = $crashLoc ?: ($jurisdiction ?: 'Not specified');
         $isAfterHours = self::isAfterHoursNow();
 
         // Check whether the selected attorney has a direct verified intake email configured.
         $directFirmEmail = '';
-        if (!$isFirmClaim && $attorneyId > 0) {
+        if (!$isFirmClaim && !$isAttorneyRev && $attorneyId > 0) {
             $attPost = get_post($attorneyId);
             if ($attPost instanceof \WP_Post && $attPost->post_type === 'tald_attorney' && $attPost->post_status === 'publish') {
                 $candidate = sanitize_email((string) get_post_meta($attorneyId, '_tald_intake_email', true));
@@ -105,7 +142,23 @@ final class IntakeController
             }
         }
 
-        $bodyLines = $isFirmClaim
+        $bodyLines = $isAttorneyRev
+            ? [
+                "Reference: {$refCode}",
+                'Inquiry Type: Attorney Client Review (Moderation Queue)',
+                "Reviewed Lawyer / Firm: {$attorney}",
+                "Lawyer City / State: {$effectiveLoc}",
+                'Lawyer Website: ' . ($website ?: 'Not provided'),
+                "Star Rating: {$rating} / 5",
+                "Reviewer Name: {$name}",
+                'Reviewer Email: ' . ($email ?: 'Anonymous / Not provided'),
+                'Review Details:',
+                $description,
+                '',
+                'Source Page: ' . ($sourceUrl ?: home_url('/truck-accident-lawyers-reviews/')),
+                'Submitted UTC: ' . gmdate('Y-m-d H:i:s') . ' UTC',
+            ]
+            : ($isFirmClaim
             ? [
                 "Reference: {$refCode}",
                 'Inquiry Type: Law Firm Profile Verification / Partnership',
@@ -134,16 +187,18 @@ final class IntakeController
                 '',
                 'Source Page: ' . ($sourceUrl ?: home_url('/')),
                 'Submitted UTC: ' . gmdate('Y-m-d H:i:s') . ' UTC',
-            ];
+            ]);
         $plainBody = implode("\n", $bodyLines);
 
         // 1. Always log to private WP Lead CPT first so zero leads can ever be lost
         $leadId = wp_insert_post([
             'post_type'    => LeadPostType::POST_TYPE,
             'post_status'  => 'private',
-            'post_title'   => $isFirmClaim
-                ? "{$refCode} — [Firm] " . ($firmName ?: $name)
-                : "{$refCode} — {$name}",
+            'post_title'   => $isAttorneyRev
+                ? "{$refCode} — [Review {$rating}/5] {$attorney}"
+                : ($isFirmClaim
+                    ? "{$refCode} — [Firm] " . ($firmName ?: $name)
+                    : "{$refCode} — {$name}"),
             'post_content' => $plainBody,
         ], true);
 
@@ -156,6 +211,10 @@ final class IntakeController
             update_post_meta($leadId, '_tald_lead_location', $effectiveLoc);
             update_post_meta($leadId, '_tald_lead_attorney', $attorney ?: $firmName);
             update_post_meta($leadId, '_tald_lead_attorney_id', $attorneyId);
+            if ($isAttorneyRev) {
+                update_post_meta($leadId, '_tald_lead_rating', $rating);
+                update_post_meta($leadId, '_tald_lead_website', $website);
+            }
             update_post_meta($leadId, '_tald_lead_routed_to', $directFirmEmail ?: 'central');
             update_post_meta($leadId, '_tald_lead_source_url', $sourceUrl);
         }
@@ -163,9 +222,11 @@ final class IntakeController
         // 2. Send email notification to configured operator (plus direct firm intake if verified)
         $recipient = (string) Settings::get('lead_recipient_email', 'maharaja030@gmail.com');
         $cc        = (string) Settings::get('lead_cc_email', '');
-        $subject   = $isFirmClaim
-            ? "[TALD Firm Verification {$refCode}] " . ($firmName ?: $name) . " — {$effectiveLoc}"
-            : "[TALD Case Review {$refCode}] {$name} — {$effectiveLoc}";
+        $subject   = $isAttorneyRev
+            ? "[TALD Attorney Review {$refCode}] {$attorney} ({$rating}/5) — {$effectiveLoc}"
+            : ($isFirmClaim
+                ? "[TALD Firm Verification {$refCode}] " . ($firmName ?: $name) . " — {$effectiveLoc}"
+                : "[TALD Case Review {$refCode}] {$name} — {$effectiveLoc}");
         $host      = wp_parse_url(home_url(), PHP_URL_HOST) ?: 'truckaccidentlawyersdir.com';
         $host      = preg_replace('/^www\./i', '', (string) $host) ?: 'truckaccidentlawyersdir.com';
         $brandName = (string) Settings::get('brand_name', 'Truck Accident Lawyers Directory');
@@ -203,7 +264,20 @@ final class IntakeController
                 'Content-Type: text/plain; charset=UTF-8',
                 "From: {$brandName} <intake@{$host}>",
             ];
-            if ($isFirmClaim) {
+            if ($isAttorneyRev) {
+                $ackSubject = "We received your attorney review ({$refCode})";
+                $ackBody    = implode("\n", [
+                    'Hi' . ($name !== 'Anonymous Reviewer' ? " {$name}" : '') . ',',
+                    '',
+                    "Thank you for submitting your experience regarding {$attorney} ({$rating}/5 stars).",
+                    "Reference: {$refCode}",
+                    '',
+                    'Your email address will never be published. Our editorial team moderates submissions for authenticity.',
+                    '',
+                    "— {$brandName}",
+                    home_url('/'),
+                ]);
+            } elseif ($isFirmClaim) {
                 $ackSubject = "We received your TALD listing inquiry ({$refCode})";
                 $ackBody    = implode("\n", [
                     "Hi {$name},",

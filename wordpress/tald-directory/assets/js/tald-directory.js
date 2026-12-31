@@ -1389,4 +1389,284 @@
       renderSelected(byCode.get(paramCode), false);
     }
   }
+
+  /* ---------------------------------------------------------
+     Native Attorney Review Form (/truck-accident-lawyers-reviews/)
+     --------------------------------------------------------- */
+  const reviewForm = document.querySelector('[data-tald-review-form]');
+  if (reviewForm) {
+    const revErr = reviewForm.querySelector('[data-tald-review-error]');
+    const revSubmit = reviewForm.querySelector('[data-tald-review-submit]');
+    const revSuccess = document.querySelector('[data-tald-review-success]');
+    const revSuccessDetail = document.querySelector('[data-tald-review-success-detail]');
+
+    reviewForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+      if (revErr) {
+        revErr.hidden = true;
+        revErr.textContent = '';
+      }
+      const fd = new FormData(reviewForm);
+      const payload = {
+        inquiry_type: 'attorney_review',
+        attorney: String(fd.get('attorney') || '').trim(),
+        jurisdiction: String(fd.get('jurisdiction') || '').trim(),
+        website: String(fd.get('website') || '').trim(),
+        rating: Number(fd.get('rating') || 0),
+        description: String(fd.get('description') || '').trim(),
+        name: String(fd.get('name') || '').trim(),
+        email: String(fd.get('email') || '').trim(),
+        company_website: String(fd.get('company_website') || ''),
+        source_url: window.location.href,
+      };
+      if (payload.attorney.length < 2) {
+        if (revErr) {
+          revErr.textContent = 'Please enter the lawyer or law firm name.';
+          revErr.hidden = false;
+        }
+        return;
+      }
+      if (payload.jurisdiction.length < 2) {
+        if (revErr) {
+          revErr.textContent = 'Please enter the lawyer’s city and state or province.';
+          revErr.hidden = false;
+        }
+        return;
+      }
+      if (!payload.rating || payload.rating < 1 || payload.rating > 5) {
+        if (revErr) {
+          revErr.textContent = 'Please select a rating between 1 and 5 stars.';
+          revErr.hidden = false;
+        }
+        return;
+      }
+      if (payload.description.length < 15) {
+        if (revErr) {
+          revErr.textContent = 'Please share a brief description of your experience (at least 15 characters).';
+          revErr.hidden = false;
+        }
+        return;
+      }
+      const orig = revSubmit ? revSubmit.textContent : 'Submit Review';
+      if (revSubmit) {
+        revSubmit.disabled = true;
+        revSubmit.textContent = 'Submitting…';
+      }
+      try {
+        const res = await fetch(cfg.restUrl, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        });
+        const data = await res.json();
+        if (!res.ok || !data.ok) {
+          throw new Error(data.error || 'Could not submit review. Please try again.');
+        }
+        reviewForm.reset();
+        reviewForm.hidden = true;
+        if (revSuccessDetail) {
+          revSuccessDetail.textContent = `Reference ${data.ref} logged for ${payload.attorney} (${payload.rating}/5 stars).`;
+        }
+        if (revSuccess) {
+          revSuccess.hidden = false;
+          revSuccess.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+      } catch (err) {
+        if (revErr) {
+          revErr.textContent = err.message || 'Submission failed. Please try again.';
+          revErr.hidden = false;
+        }
+      } finally {
+        if (revSubmit) {
+          revSubmit.disabled = false;
+          revSubmit.textContent = orig;
+        }
+      }
+    });
+  }
+
+  /* ---------------------------------------------------------
+     Interactive FMCSA / USDOT Carrier Safety & Evidence Lookup
+     --------------------------------------------------------- */
+  const usdotRoot = document.querySelector('[data-tald-usdot]');
+  if (usdotRoot) {
+    const numEl = usdotRoot.querySelector('[data-tald-usdot-num]');
+    const mcEl = usdotRoot.querySelector('[data-tald-usdot-mc]');
+    const nameEl = usdotRoot.querySelector('[data-tald-usdot-name]');
+    const freightEl = usdotRoot.querySelector('[data-tald-usdot-freight]');
+    const factorEls = Array.from(usdotRoot.querySelectorAll('[data-tald-usdot-factor]'));
+
+    const titleEl = usdotRoot.querySelector('[data-tald-usdot-summary-title]');
+    const subEl = usdotRoot.querySelector('[data-tald-usdot-summary-sub]');
+    const badgeEl = usdotRoot.querySelector('[data-tald-usdot-badge]');
+    const smsLink = usdotRoot.querySelector('[data-tald-usdot-sms-link]');
+    const smsLabel = usdotRoot.querySelector('[data-tald-usdot-sms-label]');
+    const floorEl = usdotRoot.querySelector('[data-tald-usdot-floor]');
+    const ruleEl = usdotRoot.querySelector('[data-tald-usdot-rule]');
+    const checklistEl = usdotRoot.querySelector('[data-tald-usdot-checklist]');
+    const copyBtn = usdotRoot.querySelector('[data-tald-usdot-copy]');
+
+    const freightMeta = {
+      general: {
+        floor: '$750,000',
+        rule: '49 CFR § 387.9',
+        badge: '49 CFR Part 387 · $750K Minimum',
+        urgency: 'standard',
+        extra: 'Check FMCSA Licensing & Insurance (L&I) for primary $750K–$1M policies plus stacked corporate umbrella/excess layers.',
+      },
+      oil_bulk: {
+        floor: '$1,000,000',
+        rule: '49 CFR § 387.9',
+        badge: 'Oil / Bulk · $1M Federal Floor',
+        urgency: 'strict',
+        extra: 'Bulk oil and liquid haulers carry higher federal floors ($1M minimum) and strict cargo-tank inspection records under 49 CFR Part 180.',
+      },
+      hazmat: {
+        floor: '$5,000,000',
+        rule: '49 CFR § 387.9 (HM)',
+        badge: 'Hazmat · $5M Federal Floor',
+        urgency: 'critical',
+        extra: 'Hazardous-materials placarded rigs must maintain $5,000,000 minimum financial responsibility plus shipping papers and HM endorsement records.',
+      },
+      passenger: {
+        floor: '$5,000,000',
+        rule: '49 CFR § 387.33',
+        badge: 'Passenger Carrier · $5M Floor',
+        urgency: 'critical',
+        extra: 'Interstate motorcoaches (16+ passengers) carry a $5,000,000 federal liability floor and strict driver medical & fatigue rules.',
+      },
+      cross_border: {
+        floor: '$750K–$5M + CAD',
+        rule: 'FMCSA + Transport Canada NSC',
+        badge: 'Cross-Border · Dual US/CA Rules',
+        urgency: 'strict',
+        extra: 'Preserve U.S. FMCSA SAFER/SMS records, Canadian National Safety Code (NSC) carrier profile, and ACE/ACI customs eManifests before the rig crosses back.',
+      },
+    };
+
+    const factorNotes = {
+      fatigue: 'Demand 6 months of raw ELD CSV telemetry, Qualcomm/Samsara dispatch messages, fuel cards, and toll timestamps to expose Hours-of-Service (49 CFR Part 395) fatigue violations.',
+      mechanical: 'Lock down the physical tractor-trailer before repair, plus 12 months of Driver Vehicle Inspection Reports (DVIRs), brake/tire shop invoices, and NHTSA recall history.',
+      cargo: 'Subpoena the bill of lading, scale/weigh-station tickets, and warehouse loading records to evaluate shipper/loader liability under 49 CFR Part 393 cargo-securement rules.',
+      broker: 'Demand broker-carrier agreements and rate confirmations to evaluate negligent selection claims against the freight broker or 3PL.',
+      impairment: 'Verify compliance with mandatory 49 CFR § 382.303 post-accident alcohol testing (within 8 hours) and controlled-substance testing (within 32 hours).',
+      chameleon: 'Compare registered physical addresses, officers, and VIN histories on FMCSA SAFER/L&I to uncover reincarnated "chameleon" carrier ownership.',
+    };
+
+    let lastPlainSummary = '';
+
+    const updateLookup = (syncUrl = false) => {
+      const rawDot = (numEl?.value || '').replace(/\D+/g, '').slice(0, 8);
+      const rawMc = (mcEl?.value || '').trim().toUpperCase();
+      const rawName = (nameEl?.value || '').trim();
+      const freightKey = freightEl?.value || 'general';
+      const fm = freightMeta[freightKey] || freightMeta.general;
+      const checked = factorEls.filter((c) => c.checked).map((c) => c.value);
+
+      if (titleEl) {
+        if (rawDot && rawName) {
+          titleEl.textContent = `${rawName} — USDOT #${rawDot}`;
+        } else if (rawDot) {
+          titleEl.textContent = `USDOT #${rawDot} — Official FMCSA Launchpad`;
+        } else if (rawName) {
+          titleEl.textContent = `${rawName} — Official FMCSA Launchpad`;
+        } else {
+          titleEl.textContent = 'Official FMCSA Verification Launchpad';
+        }
+      }
+
+      if (subEl) {
+        const parts = [];
+        if (rawDot) parts.push(`Direct SMS profile ready for USDOT #${rawDot}`);
+        if (rawMc) parts.push(`Docket ${rawMc}`);
+        if (rawName) parts.push(`Carrier "${rawName}"`);
+        subEl.textContent = parts.length
+          ? `${parts.join(' · ')}. Click any official .gov database below to verify safety scores, crash history, and insurance filings.`
+          : 'Enter a USDOT number above to generate a direct carrier profile link, or open the official federal search portals below.';
+      }
+
+      if (smsLink) {
+        smsLink.href = rawDot
+          ? `https://ai.fmcsa.dot.gov/SMS/Carrier/${encodeURIComponent(rawDot)}/Overview.aspx`
+          : 'https://ai.fmcsa.dot.gov/SMS/Search/Index.aspx';
+      }
+      if (smsLabel) {
+        smsLabel.textContent = rawDot
+          ? `Open Direct SMS Profile for USDOT #${rawDot} →`
+          : 'Open FMCSA SMS Safety Profile →';
+      }
+
+      if (badgeEl) {
+        badgeEl.className = `tald-sol__badge tald-sol__badge--${fm.urgency}`;
+        badgeEl.textContent = fm.badge;
+      }
+      if (floorEl) floorEl.textContent = fm.floor;
+      if (ruleEl) ruleEl.textContent = fm.rule;
+
+      const items = [
+        `Send a formal <strong>72-hour spoliation letter</strong> to preserve the tractor-trailer, ECM black-box data, and cab dashcam video${rawDot ? ` for USDOT #${escapeHtml(rawDot)}` : ''}.`,
+        fm.extra,
+        ...checked.map((k) => factorNotes[k]).filter(Boolean),
+        'Verify primary, excess/umbrella insurance filings and federal <strong>MCS-90</strong> endorsements via FMCSA Licensing &amp; Insurance (L&amp;I).',
+      ];
+
+      if (checklistEl) {
+        checklistEl.innerHTML = items.map((t) => `<li>${t}</li>`).join('');
+      }
+
+      const plainItems = items.map((t, i) => `${i + 1}. ${t.replace(/<[^>]+>/g, '')}`);
+      lastPlainSummary = [
+        'TALD FMCSA / USDOT CARRIER LOOKUP NOTES',
+        `USDOT #: ${rawDot || 'Not entered'}`,
+        `MC / MX #: ${rawMc || 'Not entered'}`,
+        `Carrier Name: ${rawName || 'Not entered'}`,
+        `Federal Liability Floor: ${fm.floor} (${fm.rule})`,
+        `FMCSA SMS URL: ${smsLink ? smsLink.href : 'https://ai.fmcsa.dot.gov/SMS/Search/Index.aspx'}`,
+        'FMCSA SAFER Snapshot: https://safer.fmcsa.dot.gov/CompanySnapshot.aspx',
+        'FMCSA Licensing & Insurance: https://li-public.fmcsa.dot.gov/LIVIEW/pkg_carrquery.prc_carrlist',
+        '',
+        'PRIORITIZED EVIDENCE CHECKLIST:',
+        ...plainItems,
+      ].join('\n');
+
+      if (syncUrl && window.history && typeof window.history.replaceState === 'function') {
+        const url = new URL(window.location.href);
+        if (rawDot) url.searchParams.set('usdot', rawDot);
+        else url.searchParams.delete('usdot');
+        window.history.replaceState({}, '', url.toString());
+      }
+    };
+
+    numEl?.addEventListener('input', () => updateLookup(true));
+    mcEl?.addEventListener('input', () => updateLookup(false));
+    nameEl?.addEventListener('input', () => updateLookup(false));
+    freightEl?.addEventListener('change', () => updateLookup(false));
+    factorEls.forEach((c) => c.addEventListener('change', () => updateLookup(false)));
+
+    copyBtn?.addEventListener('click', async () => {
+      if (!lastPlainSummary) updateLookup(false);
+      try {
+        await navigator.clipboard.writeText(lastPlainSummary);
+        const orig = copyBtn.textContent;
+        copyBtn.textContent = 'Copied to Clipboard ✓';
+        setTimeout(() => {
+          copyBtn.textContent = orig;
+        }, 2200);
+      } catch {
+        // Fallback when clipboard permission is unavailable
+        const orig = copyBtn.textContent;
+        copyBtn.textContent = 'Copy unavailable — select text above';
+        setTimeout(() => {
+          copyBtn.textContent = orig;
+        }, 2400);
+      }
+    });
+
+    const params = new URLSearchParams(window.location.search);
+    const paramDot = (params.get('usdot') || params.get('dot') || '').replace(/\D+/g, '').slice(0, 8);
+    if (paramDot && numEl) {
+      numEl.value = paramDot;
+    }
+    updateLookup(false);
+  }
 })();

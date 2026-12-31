@@ -776,7 +776,7 @@ final class DirectoryRenderer
         return (string) ob_get_clean();
     }
 
-    private static function renderDisclosureSection(): string
+    public static function renderDisclosureSection(): string
     {
         $brandName = (string) Settings::get('brand_name', 'Truck Accident Lawyers Directory');
         ob_start();

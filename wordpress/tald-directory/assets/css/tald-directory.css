@@ -2748,10 +2748,209 @@ body.tald-body .tald-sol__inline-cta {
   }
   body.tald-body .tald-sol__controls,
   body.tald-body .tald-sol__metrics,
-  body.tald-body .tald-sol__calc-grid {
+  body.tald-body .tald-sol__calc-grid,
+  body.tald-body .tald-review-grid,
+  body.tald-body .tald-usdot__grid,
+  body.tald-body .tald-usdot__portals,
+  body.tald-body .tald-usdot__checks {
     grid-template-columns: 1fr;
   }
   body.tald-body .tald-sol__search-wrap {
     max-width: none;
+  }
+}
+
+/* Native Attorney Review Form & FMCSA USDOT Lookup Tool (v1.2.0) */
+body.tald-body .tald-review-card {
+  background: var(--tald-bg-surface);
+  border: 1px solid var(--tald-border);
+  border-radius: var(--tald-radius-lg);
+  padding: 26px;
+}
+
+body.tald-body .tald-review-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+body.tald-body .tald-rating-fieldset {
+  border: 0;
+  padding: 0;
+  margin: 0;
+}
+
+body.tald-body .tald-rating-legend {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--tald-ink-primary);
+  margin-bottom: 8px;
+}
+
+body.tald-body .tald-rating-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+body.tald-body .tald-rating-option {
+  position: relative;
+  cursor: pointer;
+}
+
+body.tald-body .tald-rating-option input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+}
+
+body.tald-body .tald-rating-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 8px 14px;
+  border: 1px solid var(--tald-border);
+  border-radius: var(--tald-radius-pill);
+  background: #ffffff;
+  color: var(--tald-ink-primary);
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: border-color 0.15s ease, background 0.15s ease, color 0.15s ease;
+}
+
+body.tald-body .tald-rating-option input:checked + .tald-rating-pill {
+  background: var(--tald-accent);
+  border-color: var(--tald-accent);
+  color: #ffffff;
+}
+
+body.tald-body .tald-rating-option input:focus-visible + .tald-rating-pill {
+  outline: 2px solid var(--tald-accent);
+  outline-offset: 2px;
+}
+
+body.tald-body .tald-usdot__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+  margin-top: 16px;
+}
+
+body.tald-body .tald-usdot__factors {
+  border: 0;
+  padding: 0;
+  margin: 16px 0 0;
+}
+
+body.tald-body .tald-usdot__checks {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 14px;
+  margin-top: 8px;
+}
+
+body.tald-body .tald-usdot__check {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  border: 1px solid var(--tald-border);
+  border-radius: var(--tald-radius-md);
+  background: #ffffff;
+  font-size: 0.86rem;
+  color: var(--tald-ink-primary);
+  cursor: pointer;
+}
+
+body.tald-body .tald-usdot__check input {
+  width: 16px;
+  height: 16px;
+  accent-color: var(--tald-accent);
+  margin: 0;
+}
+
+body.tald-body .tald-usdot__portals {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin-top: 14px;
+}
+
+body.tald-body .tald-usdot__portal-card {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: 14px;
+  border: 1px solid var(--tald-border);
+  border-radius: var(--tald-radius-md);
+  background: #ffffff;
+  text-decoration: none;
+  color: var(--tald-ink-primary);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, transform 0.15s ease;
+}
+
+body.tald-body .tald-usdot__portal-card:hover {
+  border-color: var(--tald-accent);
+  box-shadow: 0 4px 14px rgba(15, 23, 42, 0.08);
+  transform: translateY(-1px);
+}
+
+body.tald-body .tald-usdot__portal-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--tald-accent);
+}
+
+body.tald-body .tald-usdot__portal-card strong {
+  font-size: 0.92rem;
+  line-height: 1.3;
+  color: var(--tald-ink-primary);
+}
+
+body.tald-body .tald-usdot__portal-card span:last-child {
+  font-size: 0.8rem;
+  line-height: 1.45;
+  color: var(--tald-ink-secondary);
+}
+
+body.tald-body .tald-usdot__checklist-box {
+  margin-top: 16px;
+  padding: 14px 16px;
+  border-radius: var(--tald-radius-md);
+  background: #f4f8f9;
+  border: 1px solid #d5e4e8;
+}
+
+body.tald-body .tald-usdot__checklist-title {
+  display: block;
+  font-size: 0.86rem;
+  color: var(--tald-ink-primary);
+  margin-bottom: 8px;
+}
+
+body.tald-body .tald-usdot__checklist {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.86rem;
+  line-height: 1.55;
+  color: var(--tald-ink-secondary);
+}
+
+body.tald-body .tald-usdot__checklist li + li {
+  margin-top: 5px;
+}
+
+@media (max-width: 720px) {
+  body.tald-body .tald-review-card {
+    padding: 18px;
+  }
+  body.tald-body .tald-review-grid,
+  body.tald-body .tald-usdot__grid,
+  body.tald-body .tald-usdot__portals,
+  body.tald-body .tald-usdot__checks {
+    grid-template-columns: 1fr;
   }
 }

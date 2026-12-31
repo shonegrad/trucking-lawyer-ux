@@ -47,7 +47,10 @@ final class TemplateLoader
                 str_contains($content, '[tald_state_hub') ||
                 str_contains($content, '[tald_locations_index') ||
                 str_contains($content, '[tald_guides_index') ||
-                str_contains($content, '[tald_for_law_firms')
+                str_contains($content, '[tald_for_law_firms') ||
+                str_contains($content, '[tald_review_form') ||
+                str_contains($content, '[tald_usdot_lookup') ||
+                str_contains($content, '[tald_deadline_calculator')
             ) {
                 return true;
             }
