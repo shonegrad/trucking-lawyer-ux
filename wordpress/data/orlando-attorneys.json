@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Florida", "slug": "florida", "code": "FL" },
+  "city": {
+    "name": "Orlando",
+    "slug": "orlando",
+    "label": "Orlando, FL",
+    "page_slug": "orlando-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Orlando, FL",
+    "corridor": "I-4 / Florida’s Turnpike / SR-528 Central FL Corridor",
+    "deadline_note": "Florida enforces a 2-year statute of limitations for negligence and wrongful death claims (Fla. Stat. § 95.11, shortened from 4 years in 2023) and a modified comparative fault bar above 50%—preserving I-4 commercial carrier ELD and ECM black-box data immediately is critical."
+  },
+  "attorneys": [
+    {
+      "slug": "jedediah-main-orlando",
+      "name": "Jedediah A. \"Jed\" Main",
+      "firm": "The Main Law Firm, P.L.",
+      "credentials": "J.D. · Florida Bar Board Certified in Civil Trial Law · ATAA & ABOTA",
+      "years": 21,
+      "bar": "Florida Bar (2005)|U.S. District Court, M.D. Florida",
+      "highlights": "Florida Bar Board Certified in Civil Trial Law with dedicated focus on catastrophic semi-truck and commercial fleet crashes along I-4|Member of the Academy of Truck Accident Attorneys (ATAA) and American Board of Trial Advocates (ABOTA)",
+      "memberships": "Academy of Truck Accident Attorneys (ATAA)|American Board of Trial Advocates (ABOTA)|Florida Justice Association (FJA)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "210 North Wymore Road, Winter Park, FL 32789",
+      "hue": "#0F4C5C",
+      "bio": "Jedediah A. 'Jed' Main founded The Main Law Firm, P.L. serving Greater Orlando and Central Florida. Board Certified in Civil Trial Law by The Florida Bar and a member of both ATAA and ABOTA, he handles complex tractor-trailer, box truck, and wrongful death litigation along I-4 and Florida's Turnpike."
+    },
+    {
+      "slug": "kenneth-mckenna-orlando",
+      "name": "Kenneth J. McKenna",
+      "firm": "Dellecker, Wilson, King, McKenna, Ruffier & Sos, LLP",
+      "credentials": "J.D. · Florida Bar Board Certified in Civil Trial Law",
+      "years": 32,
+      "bar": "Florida Bar (1994)|U.S. District Court, M.D. Florida",
+      "highlights": "Florida Bar Board Certified Civil Trial Attorney since 2017 with more than three decades of courtroom trial experience|Litigates catastrophic highway, commercial vehicle, and wrongful death actions across Central Florida",
+      "memberships": "Florida Bar Board Certified — Civil Trial|American Board of Trial Advocates (ABOTA)|Florida Justice Association (FJA)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "719 Vassar Street, Orlando, FL 32804",
+      "hue": "#1E3A5F",
+      "bio": "Kenneth J. McKenna is a partner at Dellecker, Wilson, King, McKenna, Ruffier & Sos, LLP in Orlando and is Board Certified in Civil Trial Law by The Florida Bar. Practicing since 1994, he tries catastrophic injury and commercial trucking cases across Orange County and Central Florida."
+    },
+    {
+      "slug": "ronald-gilbert-orlando",
+      "name": "Ronald S. Gilbert",
+      "firm": "Colling Gilbert Wright, PLLC",
+      "credentials": "J.D. · Founding Partner · AV Preeminent Rated",
+      "years": 43,
+      "bar": "Florida Bar (1983)|U.S. District Court, M.D. Florida",
+      "highlights": "Over four decades trying complex catastrophic injury, commercial truck crash, and wrongful death cases in Central Florida|Founding partner of Colling Gilbert Wright representing plaintiffs exclusively against major corporate carriers",
+      "memberships": "Florida Justice Association (FJA)|American Association for Justice (AAJ)|Orange County Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "801 N. Orange Avenue, Suite 830, Orlando, FL 32801",
+      "hue": "#2B4C3F",
+      "bio": "Ronald S. Gilbert is a founding partner of Colling Gilbert Wright, PLLC in downtown Orlando. Admitted to The Florida Bar in 1983, he has spent over four decades litigating catastrophic commercial trucking, wrongful death, and severe injury cases throughout Central Florida."
+    },
+    {
+      "slug": "todd-copeland-orlando",
+      "name": "Todd E. Copeland",
+      "firm": "Todd E. Copeland & Associates, P.A.",
+      "credentials": "J.D. · Founding Trial Attorney",
+      "years": 34,
+      "bar": "Florida Bar (1992)|U.S. District Court, M.D. Florida",
+      "highlights": "More than three decades representing Orlando victims of 18-wheeler, delivery truck, and catastrophic TBI collisions|Downtown Orlando trial practice located directly across from the Orange County Courthouse",
+      "memberships": "Florida Justice Association (FJA)|American Association for Justice (AAJ)|Central Florida Trial Lawyers Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Underride & Cargo Shift"],
+      "languages": "English, Spanish",
+      "office_address": "338 N. Magnolia Avenue, Suite B, Orlando, FL 32801",
+      "hue": "#334155",
+      "bio": "Todd E. Copeland founded Todd E. Copeland & Associates, P.A. in downtown Orlando in 1992. He represents injured motorists and families in serious 18-wheeler, box truck, and traumatic brain injury litigation along I-4, SR-528, and Central Florida freight corridors."
+    },
+    {
+      "slug": "richard-newsome-orlando",
+      "name": "C. Richard Newsome",
+      "firm": "Newsome Melton",
+      "credentials": "J.D. · Founding Partner · Catastrophic Trial Counsel",
+      "years": 35,
+      "bar": "Florida Bar (#827258)|U.S. District Court, M.D. Florida",
+      "highlights": "Recognized nationally for catastrophic personal injury, vehicle crashworthiness, and commercial trucking defect litigation|Litigates complex multi-party carrier, manufacturer, and underride crash claims across Florida",
+      "memberships": "American Association for Justice (AAJ)|Florida Justice Association (FJA)|Lawdragon 500 Leading Plaintiff Consumer Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "201 S. Orange Avenue, Suite 1550, Orlando, FL 32801",
+      "hue": "#5C3A21",
+      "bio": "C. Richard Newsome is a founding partner of Newsome Melton in downtown Orlando, focusing on catastrophic personal injury, commercial truck collisions, vehicle defect and underride litigation, and wrongful death across Central Florida and nationwide."
+    }
+  ]
+}

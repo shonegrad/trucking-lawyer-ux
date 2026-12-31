@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Ohio", "slug": "ohio", "code": "OH" },
+  "city": {
+    "name": "Cincinnati",
+    "slug": "cincinnati",
+    "label": "Cincinnati, OH",
+    "page_slug": "cincinnati-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Cincinnati, OH",
+    "corridor": "I-75 / I-71 / I-275 / Brent Spence Bridge Freight Hub",
+    "deadline_note": "Ohio enforces a 2-year statute of limitations for personal injury and wrongful death (Ohio Rev. Code § 2305.10 / § 2125.02)—crashes on the I-75/I-71 Brent Spence Bridge corridor crossing into Kentucky may also trigger Kentucky's 1-year deadline, making immediate jurisdictional review critical."
+  },
+  "attorneys": [
+    {
+      "slug": "matt-nakajima-cincinnati",
+      "name": "Matt Nakajima",
+      "firm": "Rittgers Rittgers & Nakajima",
+      "credentials": "J.D. · Trial Partner · OH & KY Licensed",
+      "years": 17,
+      "bar": "Ohio Bar (2009)|Kentucky Bar (2009)|U.S. District Court, S.D. Ohio",
+      "highlights": "Dual-licensed in Ohio and Kentucky for tri-state I-75/I-71 Brent Spence Bridge commercial tractor-trailer litigation|Litigates catastrophic trucking, wrongful death, and commercial fleet negligence across Greater Cincinnati",
+      "memberships": "Ohio Association for Justice (OAJ)|American Association for Justice (AAJ)|Cincinnati Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "3734 Eastern Ave, Cincinnati, OH 45226",
+      "hue": "#0F4C5C",
+      "bio": "Matt Nakajima is a trial partner at Rittgers Rittgers & Nakajima in Cincinnati, licensed in both Ohio and Kentucky. He represents victims of severe semi-truck collisions and wrongful death across Hamilton County and the I-75/I-71 tri-state freight corridor."
+    },
+    {
+      "slug": "barry-levy-cincinnati",
+      "name": "Barry D. Levy",
+      "firm": "O'Connor, Acciani & Levy Co., LPA",
+      "credentials": "J.D. · Vice President · Board Certified Civil Trial Attorney",
+      "years": 50,
+      "bar": "Ohio Bar (1976)|U.S. District Court, S.D. Ohio|U.S. District Court, E.D. Kentucky",
+      "highlights": "Five decades of plaintiff-side civil trial advocacy in Hamilton County and Northern Kentucky federal and state courts|Focuses on immediate ELD log, dispatch, and FMCSA safety-file preservation in commercial truck crashes",
+      "memberships": "The National Trial Lawyers: Top 100|Ohio Association for Justice (OAJ)|Cincinnati Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "600 Vine St, Suite 1600, Cincinnati, OH 45202",
+      "hue": "#1E3A5F",
+      "bio": "Barry D. Levy is Vice President of O'Connor, Acciani & Levy Co., LPA in downtown Cincinnati. Admitted to the Supreme Court of Ohio in 1976, he has spent five decades representing injured motorists in complex tractor-trailer and tri-state commercial vehicle litigation."
+    },
+    {
+      "slug": "janet-abaray-cincinnati",
+      "name": "Janet Gilligan Abaray",
+      "firm": "Burg Simpson Eldredge Hersh & Jardine, P.C.",
+      "credentials": "J.D. · Shareholder · Ohio Managing Litigator",
+      "years": 44,
+      "bar": "Ohio Bar (1982)|U.S. Supreme Court|U.S. Courts of Appeals (6th Circuit)",
+      "highlights": "Leads Burg Simpson's Cincinnati office in complex catastrophic personal injury, product defect, and commercial vehicle trials|Over four decades of plaintiff trial and appellate advocacy in Ohio state and federal courts",
+      "memberships": "American Association for Justice (AAJ)|Ohio Association for Justice (OAJ)|Cincinnati Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "201 East Fifth Street, Suite 1340, Cincinnati, OH 45202",
+      "hue": "#2B4C3F",
+      "bio": "Janet Gilligan Abaray is a shareholder in the downtown Cincinnati office of Burg Simpson Eldredge Hersh & Jardine, P.C. Admitted in Ohio since 1982, she handles high-stakes catastrophic injury, wrongful death, and commercial trucking cases across Southwest Ohio."
+    },
+    {
+      "slug": "joseph-butkovich-cincinnati",
+      "name": "Joseph A. Butkovich",
+      "firm": "Clements, Taylor, Butkovich & Cohen LPA, Co.",
+      "credentials": "J.D. · Partner · Plaintiff Injury Litigator",
+      "years": 33,
+      "bar": "Ohio Bar (1993)|U.S. District Court, S.D. Ohio",
+      "highlights": "Over three decades representing injured Ohioans in semi-truck collisions, workplace commercial vehicle crashes, and wrongful death|Deep familiarity with Hamilton County courts and Southwest Ohio freight corridors",
+      "memberships": "Ohio Association for Justice (OAJ)|Cincinnati Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "810 Sycamore St., Cincinnati, OH 45202",
+      "hue": "#334155",
+      "bio": "Joseph A. Butkovich is a partner at Clements, Taylor, Butkovich & Cohen LPA, Co. in downtown Cincinnati. Practicing in Ohio since 1993, he represents injured victims in commercial tractor-trailer accidents, catastrophic highway collisions, and wrongful death claims."
+    },
+    {
+      "slug": "donald-moore-cincinnati",
+      "name": "Donald C. Moore, Jr.",
+      "firm": "The Moore Law Firm",
+      "credentials": "J.D. · Founding Trial Attorney",
+      "years": 47,
+      "bar": "Ohio Bar (1979)",
+      "highlights": "Over four decades representing injured plaintiffs in Greater Cincinnati serious truck and highway crash litigation|Salmon P. Chase College of Law graduate focused strictly on plaintiff personal injury and wrongful death",
+      "memberships": "American Association for Justice (AAJ)|Ohio Association for Justice (OAJ)|Cincinnati Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "1060 Nimitzview Drive, Suite 200, Cincinnati, OH 45230",
+      "hue": "#5C3A21",
+      "bio": "Donald C. Moore, Jr. leads The Moore Law Firm in Cincinnati, bringing more than four decades of plaintiff-side personal injury and commercial truck crash litigation experience across Hamilton County, I-275, and the I-75/I-71 freight corridors."
+    }
+  ]
+}
