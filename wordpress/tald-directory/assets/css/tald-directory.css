@@ -2094,6 +2094,20 @@ dialog.tald-dialog::backdrop {
   transform: translateY(0);
 }
 
+@media (min-width: 520px) {
+  .tald-tip__bubble {
+    left: calc(100% + 10px);
+    top: 50%;
+    transform: translate(-4px, -50%);
+  }
+
+  .tald-tip:hover .tald-tip__bubble,
+  .tald-tip:focus-within .tald-tip__bubble,
+  .tald-tip.is-open .tald-tip__bubble {
+    transform: translate(0, -50%);
+  }
+}
+
 .tald-field-hint {
   font-size: 0.8125rem;
   color: var(--tald-ink-muted);

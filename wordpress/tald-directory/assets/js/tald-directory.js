@@ -704,7 +704,8 @@
 
   if (nameInput) {
     nameInput.addEventListener('blur', () => {
-      if (nameInput.value.trim().length < 2) {
+      const val = nameInput.value.trim();
+      if (val.length > 0 && val.length < 2) {
         setFieldError(nameInput, nameErr, 'Please enter your full name (at least 2 characters).');
       } else {
         setFieldError(nameInput, nameErr, '');
@@ -717,7 +718,8 @@
 
   if (phoneInput) {
     phoneInput.addEventListener('blur', () => {
-      if (!isValidPhone(phoneInput.value)) {
+      const val = phoneInput.value.trim();
+      if (val.length > 0 && !isValidPhone(val)) {
         const msg = 'Enter a valid 10-digit US or Canadian phone number (e.g., 615-555-0192).';
         setFieldError(phoneInput, phoneErr, msg);
         if (liveRegion) liveRegion.textContent = msg;
