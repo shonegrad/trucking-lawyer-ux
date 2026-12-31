@@ -23,13 +23,15 @@ final class Manager
         if (!TemplateLoader::isTaldPage()) {
             return;
         }
+        $isPost = is_singular('post');
         $postId = get_queried_object_id();
-        if (!$postId || (string) get_page_template_slug($postId) !== TemplateLoader::TEMPLATE_SLUG) {
+        if (!$isPost && (!$postId || (string) get_page_template_slug($postId) !== TemplateLoader::TEMPLATE_SLUG)) {
             return;
         }
-        // Keep TALD full-bleed directory pages free of Astra/Elementor/Easy-Accordion/Forminator CSS bloat
-        foreach (['astra-theme-css', 'astra-google-fonts', 'elementor-frontend', 'sp-ea-style'] as $handle) {
+        // Keep TALD directory pages & legal guides free of Astra (yellow #ffd019 links), Elementor, Easy Accordion, and Forminator CSS bloat
+        foreach (['astra-theme-css', 'astra-google-fonts', 'astra-addon-css', 'elementor-frontend', 'sp-ea-style'] as $handle) {
             wp_dequeue_style($handle);
+            wp_deregister_style($handle);
         }
     }
 

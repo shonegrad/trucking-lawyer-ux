@@ -66,18 +66,20 @@ final class DirectoryRenderer
 
                     <div class="tald-hero__media">
                         <figure class="tald-hero__figure">
-                            <img
-                                src="<?php echo esc_url($heroImg); ?>"
-                                alt="Commercial semi-truck traveling along an interstate highway at sunrise"
-                                class="skip-lazy no-lazy"
-                                data-no-lazy="1"
-                                width="1024"
-                                height="768"
-                                fetchpriority="high"
-                                decoding="async"
-                            >
+                            <div class="tald-hero__image-wrap">
+                                <img
+                                    src="<?php echo esc_url($heroImg); ?>"
+                                    alt="Commercial semi-truck traveling along an interstate highway at sunrise"
+                                    class="skip-lazy no-lazy"
+                                    data-no-lazy="1"
+                                    width="1024"
+                                    height="1365"
+                                    fetchpriority="high"
+                                    decoding="async"
+                                >
+                            </div>
                             <figcaption class="tald-hero__caption">
-                                <span><strong>Active corridors:</strong> Tennessee (I-40/I-65) · Texas (I-10/I-35/Permian) · Southeast Ports (GA/FL) · Canada (Hwy 401/Hwy 1)</span>
+                                <span><strong>Active coverage:</strong> <?php echo count($attorneys); ?> verified plaintiff firms across 36 US &amp; Canadian freight corridors</span>
                                 <span class="tald-tag tald-tag--teal">US &amp; CA</span>
                             </figcaption>
                         </figure>
@@ -657,14 +659,16 @@ final class DirectoryRenderer
                 </div>
 
                 <aside class="tald-evidence-card" aria-label="Commercial truck evidence preservation">
-                    <img
-                        src="<?php echo esc_url($wheelImg); ?>"
-                        alt="Close-up of a commercial semi-truck wheel assembly and trailer chassis"
-                        width="1024"
-                        height="768"
-                        loading="lazy"
-                        decoding="async"
-                    >
+                    <div class="tald-evidence-card__media">
+                        <img
+                            src="<?php echo esc_url($wheelImg); ?>"
+                            alt="Close-up of a commercial semi-truck wheel assembly and trailer chassis"
+                            width="1024"
+                            height="768"
+                            loading="lazy"
+                            decoding="async"
+                        >
+                    </div>
                     <div class="tald-evidence-card__body">
                         <h3>What trucking counsel preserves first</h3>
                         <p>Commercial rigs carry regulated electronic and safety records subject to short retention limits:</p>
@@ -731,7 +735,7 @@ final class DirectoryRenderer
         $posts = get_posts([
             'post_type'      => 'post',
             'post_status'    => 'publish',
-            'posts_per_page' => 4,
+            'posts_per_page' => 3,
             'orderby'        => 'date',
             'order'          => 'DESC',
         ]);
@@ -751,12 +755,22 @@ final class DirectoryRenderer
                         Browse all guides →
                     </a>
                 </div>
-                <div class="tald-guides-grid">
-                    <?php foreach ($posts as $p) : ?>
-                        <a href="<?php echo esc_url(get_permalink($p)); ?>" class="tald-guide-card">
-                            <h3><?php echo esc_html(get_the_title($p)); ?></h3>
-                            <p><?php echo esc_html(wp_trim_words(wp_strip_all_tags($p->post_excerpt ?: $p->post_content), 22)); ?></p>
-                            <span class="tald-guide-card__more">Read guide →</span>
+                <div class="tald-guides-grid tald-guides-grid--three">
+                    <?php foreach ($posts as $p) :
+                        $thumb = (string) get_the_post_thumbnail_url($p->ID, 'large');
+                        $tAlt  = get_the_title($p);
+                        ?>
+                        <a href="<?php echo esc_url(get_permalink($p)); ?>" class="tald-guide-card<?php echo $thumb !== '' ? ' tald-guide-card--has-media' : ''; ?>">
+                            <?php if ($thumb !== '') : ?>
+                                <div class="tald-guide-card__media">
+                                    <img src="<?php echo esc_url($thumb); ?>" alt="<?php echo esc_attr($tAlt); ?>" loading="lazy" decoding="async">
+                                </div>
+                            <?php endif; ?>
+                            <div class="tald-guide-card__body">
+                                <h3><?php echo esc_html(get_the_title($p)); ?></h3>
+                                <p><?php echo esc_html(wp_trim_words(wp_strip_all_tags($p->post_excerpt ?: $p->post_content), 22)); ?></p>
+                                <span class="tald-guide-card__more">Read guide →</span>
+                            </div>
                         </a>
                     <?php endforeach; ?>
                 </div>
@@ -955,12 +969,22 @@ final class DirectoryRenderer
                             <p class="tald-section-lead">Written for injured motorists and families navigating 18-wheeler and commercial transport crashes across the US and Canada.</p>
                         </div>
                     </div>
-                    <div class="tald-guides-grid">
-                        <?php foreach ($posts as $p) : ?>
-                            <a href="<?php echo esc_url(get_permalink($p)); ?>" class="tald-guide-card">
-                                <h3><?php echo esc_html(get_the_title($p)); ?></h3>
-                                <p><?php echo esc_html(wp_trim_words(wp_strip_all_tags($p->post_excerpt ?: $p->post_content), 28)); ?></p>
-                                <span class="tald-guide-card__more">Read full guide →</span>
+                    <div class="tald-guides-grid tald-guides-grid--three">
+                        <?php foreach ($posts as $p) :
+                            $thumb = (string) get_the_post_thumbnail_url($p->ID, 'large');
+                            $tAlt  = get_the_title($p);
+                            ?>
+                            <a href="<?php echo esc_url(get_permalink($p)); ?>" class="tald-guide-card<?php echo $thumb !== '' ? ' tald-guide-card--has-media' : ''; ?>">
+                                <?php if ($thumb !== '') : ?>
+                                    <div class="tald-guide-card__media">
+                                        <img src="<?php echo esc_url($thumb); ?>" alt="<?php echo esc_attr($tAlt); ?>" loading="lazy" decoding="async">
+                                    </div>
+                                <?php endif; ?>
+                                <div class="tald-guide-card__body">
+                                    <h3><?php echo esc_html(get_the_title($p)); ?></h3>
+                                    <p><?php echo esc_html(wp_trim_words(wp_strip_all_tags($p->post_excerpt ?: $p->post_content), 24)); ?></p>
+                                    <span class="tald-guide-card__more">Read full guide →</span>
+                                </div>
                             </a>
                         <?php endforeach; ?>
                     </div>

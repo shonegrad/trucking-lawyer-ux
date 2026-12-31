@@ -44,7 +44,7 @@ final class Locations
                 'postalPrefixes' => ['381', '380'],
                 'aliases'        => ['tennessee', 'shelby county', 'west tennessee', 'i-55', 'fedex hub'],
                 'pageSlug'       => 'memphis-truck-accident-lawyers',
-                'quickChip'      => true,
+                'quickChip'      => false,
             ],
             [
                 'id'             => 'knoxville-tn',
@@ -58,7 +58,7 @@ final class Locations
                 'postalPrefixes' => ['379', '377', '378'],
                 'aliases'        => ['tennessee', 'east tennessee', 'knox county', 'i-75'],
                 'pageSlug'       => 'knoxville-truck-accident-lawyers',
-                'quickChip'      => true,
+                'quickChip'      => false,
             ],
             [
                 'id'             => 'chattanooga-tn',
@@ -72,7 +72,7 @@ final class Locations
                 'postalPrefixes' => ['374', '373'],
                 'aliases'        => ['tennessee', 'hamilton county', 'i-24', 'i-75'],
                 'pageSlug'       => 'chattanooga-truck-accident-lawyers',
-                'quickChip'      => true,
+                'quickChip'      => false,
             ],
             [
                 'id'             => 'clarksville-tn',
@@ -398,7 +398,7 @@ final class Locations
                 'postalPrefixes' => ['900', '902', '908', '917', '923', '925'],
                 'aliases'        => ['california', 'inland empire', 'riverside', 'san bernardino', 'long beach', 'i-710', 'i-10', 'i-15', 'socal'],
                 'pageSlug'       => 'los-angeles-truck-accident-lawyers',
-                'quickChip'      => true,
+                'quickChip'      => false,
             ],
             [
                 'id'             => 'san-francisco-ca',
@@ -594,7 +594,7 @@ final class Locations
                 'postalPrefixes' => ['100', '101', '104', '111', '112', '113', '103'],
                 'aliases'        => ['nyc', 'manhattan', 'brooklyn', 'bronx', 'queens', 'staten island', 'bqe', 'cross bronx', 'i-95'],
                 'pageSlug'       => 'new-york-truck-accident-lawyers',
-                'quickChip'      => true,
+                'quickChip'      => false,
             ],
             [
                 'id'             => 'buffalo-ny',

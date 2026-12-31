@@ -23,6 +23,9 @@ final class TemplateLoader
 
     public static function isTaldPage(): bool
     {
+        if (is_singular('post')) {
+            return true;
+        }
         if (!is_singular('page')) {
             return false;
         }
@@ -54,6 +57,12 @@ final class TemplateLoader
 
     public function loadTemplate(string $template): string
     {
+        if (is_singular('post')) {
+            $single = TALD_DIR_PATH . 'src/Templates/single-guide-template.php';
+            if (is_readable($single)) {
+                return $single;
+            }
+        }
         if (!is_singular('page')) {
             return $template;
         }
