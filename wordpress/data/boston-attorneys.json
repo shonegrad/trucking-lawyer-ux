@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Massachusetts", "slug": "massachusetts", "code": "MA" },
+  "city": {
+    "name": "Boston",
+    "slug": "boston",
+    "label": "Boston, MA",
+    "page_slug": "boston-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Boston, MA",
+    "corridor": "I-90 Mass Pike / I-93 / I-95 Route 128 & Port of Boston Freight Hub",
+    "deadline_note": "Massachusetts enforces a 3-year statute of limitations for personal injury and wrongful death (Mass. Gen. Laws ch. 260, § 2A), while public-way defect claims can trigger written notice in as little as 30 days and public-employer claims require 2-year presentment—preserving I-90/I-93 carrier ELD data early is critical."
+  },
+  "attorneys": [
+    {
+      "slug": "marc-breakstone-boston",
+      "name": "Marc L. Breakstone",
+      "firm": "Breakstone, White & Gluck, P.C.",
+      "credentials": "J.D. · Founding Partner · Catastrophic Trial Lawyer",
+      "years": 40,
+      "bar": "Massachusetts Bar (1986)|U.S. District Court, D. Massachusetts",
+      "highlights": "Four decades representing Massachusetts plaintiffs exclusively in severe commercial truck, bus, and highway collision lawsuits|Downtown Boston trial firm focusing on FMCSA safety violations, driver fatigue, and catastrophic injury recovery along I-90, I-93, and I-95",
+      "memberships": "Massachusetts Academy of Trial Attorneys (MATA)|American Association for Justice (AAJ)|Boston Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "Two Center Plaza, Suite 530, Boston, MA 02108",
+      "hue": "#0F4C5C",
+      "bio": "Marc L. Breakstone is a founding partner of Breakstone, White & Gluck, P.C. in downtown Boston. Admitted to the Massachusetts Bar in 1986, he has spent four decades representing injured motorists, cyclists, and families in commercial truck collisions and catastrophic personal injury litigation."
+    },
+    {
+      "slug": "benjamin-zimmermann-boston",
+      "name": "Benjamin R. Zimmermann",
+      "firm": "Sugarman and Sugarman, P.C.",
+      "credentials": "J.D. · Principal Trial Attorney · MA & NY Bars",
+      "years": 26,
+      "bar": "Massachusetts Bar (2000)|New York Bar (2000)",
+      "highlights": "Dual-licensed in Massachusetts and New York handling interstate commercial tractor-trailer crashes and vehicle defect litigation|Principal at historic Boston plaintiff trial firm representing catastrophically injured victims across New England",
+      "memberships": "Massachusetts Academy of Trial Attorneys (MATA)|American Association for Justice (AAJ)|Boston Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "31 St. James Avenue, 10th Floor, Boston, MA 02116",
+      "hue": "#1E3A5F",
+      "bio": "Benjamin R. Zimmermann is a principal at Sugarman and Sugarman, P.C. in Boston's Back Bay. Admitted in both Massachusetts and New York in 2000, he represents injured plaintiffs in complex commercial truck accidents, highway collisions, and wrongful death lawsuits across New England."
+    },
+    {
+      "slug": "douglas-sheff-boston",
+      "name": "Douglas K. \"Doug\" Sheff",
+      "firm": "Sheff & Cook (Sheff Law)",
+      "credentials": "J.D. · Senior Partner · Past President, MATA",
+      "years": 42,
+      "bar": "Massachusetts Bar (1984)|U.S. District Court, D. Massachusetts",
+      "highlights": "More than four decades litigating catastrophic commercial trucking, traumatic brain injury, and wrongful death lawsuits in Boston|Leads a dedicated plaintiff trial team focused on carrier accountability across the Mass Pike, I-93, and Port of Boston freight corridors",
+      "memberships": "Massachusetts Academy of Trial Attorneys (MATA)|American Association for Justice (AAJ)|Boston Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "10 Tremont Street, 7th Floor, Boston, MA 02108",
+      "hue": "#2B4C3F",
+      "bio": "Douglas K. 'Doug' Sheff leads Sheff & Cook (Sheff Law) on Tremont Street in downtown Boston. Admitted to the Massachusetts Bar in 1984, he brings over four decades of plaintiff trial advocacy in severe trucking accidents, brain and spinal injuries, and wrongful death litigation."
+    },
+    {
+      "slug": "leo-boyle-boston",
+      "name": "Leo V. Boyle",
+      "firm": "Meehan, Boyle, Black & Bogdanow, P.C.",
+      "credentials": "J.D. · Senior Trial Counsel · Past President, AAJ",
+      "years": 55,
+      "bar": "Massachusetts Bar (1971)|U.S. District Court, D. Massachusetts",
+      "highlights": "Over five decades of distinguished plaintiff courtroom leadership in catastrophic commercial vehicle and complex tort litigation|Past President of the American Association for Justice serving injured families across Greater Boston and Massachusetts",
+      "memberships": "American Association for Justice (AAJ) — Past President|Massachusetts Academy of Trial Attorneys (MATA)|Boston Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "100 Cambridge Street, Suite 2101, Boston, MA 02114",
+      "hue": "#334155",
+      "bio": "Leo V. Boyle is senior trial counsel with Meehan, Boyle, Black & Bogdanow, P.C. in downtown Boston. Admitted to the Massachusetts Bar in 1971, he has spent more than five decades trying catastrophic personal injury, commercial highway collision, and wrongful death cases."
+    },
+    {
+      "slug": "peter-merrigan-boston",
+      "name": "Peter M. Merrigan",
+      "firm": "Sweeney Merrigan Law, LLP",
+      "credentials": "J.D. · Co-Managing Partner · Commercial Trucking Trial Lawyer",
+      "years": 18,
+      "bar": "Massachusetts Bar (2008)|U.S. District Court, D. Massachusetts",
+      "highlights": "Co-managing partner of Boston plaintiff trial firm concentrating heavily on commercial semi-truck crashes and catastrophic injury|Focuses on immediate ECM black-box preservation, FMCSA compliance audits, and multi-party freight liability across Massachusetts",
+      "memberships": "Massachusetts Academy of Trial Attorneys (MATA)|American Association for Justice (AAJ)|Massachusetts Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "268 Summer St, LL, Boston, MA 02210",
+      "hue": "#5C3A21",
+      "bio": "Peter M. Merrigan is co-managing partner of Sweeney Merrigan Law, LLP in Boston. Admitted to the Massachusetts Bar in 2008, he represents injured victims exclusively on the plaintiff side in serious semi-truck collisions, commercial fleet negligence, and wrongful death cases."
+    }
+  ]
+}

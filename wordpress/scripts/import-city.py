@@ -70,12 +70,16 @@ class McpClient:
 
 
 def ensure_term(client: McpClient, taxonomy: str, name: str, slug: str, parent: int = 0) -> int:
-    existing = client.call("wp_list_terms", {"taxonomy": taxonomy, "per_page": 100})
-    terms = existing.get("terms", existing) if isinstance(existing, dict) else []
-    if isinstance(terms, list):
+    for pg in range(1, 6):
+        existing = client.call("wp_list_terms", {"taxonomy": taxonomy, "per_page": 100, "page": pg})
+        terms = existing.get("terms", existing) if isinstance(existing, dict) else []
+        if not isinstance(terms, list) or not terms:
+            break
         for t in terms:
             if isinstance(t, dict) and t.get("slug") == slug:
                 return int(t["id"])
+        if len(terms) < 100:
+            break
     args = {"taxonomy": taxonomy, "name": name, "slug": slug}
     if parent:
         args["parent"] = parent
@@ -196,9 +200,17 @@ def main() -> int:
     }, ensure_ascii=False)
     block_content = f"<!-- wp:tald/city-directory {block_attrs} /-->"
 
-    pages = client.call("wp_list_pages", {"per_page": 100, "status": "any"})
-    page_list = pages.get("pages", pages) if isinstance(pages, dict) else []
-    by_slug = {p.get("slug"): p.get("id") for p in (page_list if isinstance(page_list, list) else []) if isinstance(p, dict)}
+    by_slug = {}
+    for pg in range(1, 6):
+        pages = client.call("wp_list_pages", {"per_page": 100, "page": pg, "status": "any"})
+        page_list = pages.get("pages", pages) if isinstance(pages, dict) else []
+        if not isinstance(page_list, list) or not page_list:
+            break
+        for p in page_list:
+            if isinstance(p, dict) and p.get("slug"):
+                by_slug[p.get("slug")] = p.get("id")
+        if len(page_list) < 100:
+            break
 
     if city["page_slug"] in by_slug:
         pid = by_slug[city["page_slug"]]

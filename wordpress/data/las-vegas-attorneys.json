@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Nevada", "slug": "nevada", "code": "NV" },
+  "city": {
+    "name": "Las Vegas",
+    "slug": "las-vegas",
+    "label": "Las Vegas, NV",
+    "page_slug": "las-vegas-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Las Vegas, NV",
+    "corridor": "I-15 / US-95 / I-215 Southwest Desert Freight Corridor",
+    "deadline_note": "Nevada enforces a 2-year statute of limitations for personal injury and wrongful death claims (NRS 11.190(4)(e)) and applies a 51% modified comparative fault bar—preserving I-15 interstate carrier ELD logs, dispatch telemetry, and ECM black-box data before routine 6-month overwrites is critical."
+  },
+  "attorneys": [
+    {
+      "slug": "robert-eglet-las-vegas",
+      "name": "Robert T. Eglet",
+      "firm": "Eglet Adams (Eglet Law)",
+      "credentials": "J.D. · Founding Partner · Catastrophic Trial Lawyer",
+      "years": 38,
+      "bar": "State Bar of Nevada (1988)|U.S. District Court, D. Nevada",
+      "highlights": "Nearly four decades leading one of Nevada's premier plaintiff trial teams in catastrophic interstate trucking and wrongful death trials|Downtown Las Vegas courtroom practice taking high-exposure commercial motor carrier cases to jury verdict",
+      "memberships": "Nevada Justice Association (NJA)|American Association for Justice (AAJ)|Inner Circle of Advocates",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "400 South 7th Street, 4th Floor, Las Vegas, NV 89101",
+      "hue": "#0F4C5C",
+      "bio": "Robert T. Eglet is founding partner of Eglet Adams (Eglet Law) in downtown Las Vegas. Admitted to the State Bar of Nevada in 1988, he leads a courtroom-focused plaintiff trial firm representing victims of catastrophic interstate tractor-trailer collisions and wrongful death across Nevada."
+    },
+    {
+      "slug": "sean-claggett-las-vegas",
+      "name": "Sean K. Claggett",
+      "firm": "Claggett & Sykes Trial Lawyers",
+      "credentials": "J.D. · Founding Partner · Plaintiff Trial Specialist",
+      "years": 23,
+      "bar": "State Bar of Nevada (2003)|U.S. District Court, D. Nevada",
+      "highlights": "More than two decades trying catastrophic personal injury, commercial semi-truck crash, and wrongful death lawsuits in Clark County|Leads a dedicated Las Vegas trial firm focused on rapid evidence preservation along the I-15 and US-95 freight corridors",
+      "memberships": "Nevada Justice Association (NJA)|American Association for Justice (AAJ)|Clark County Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "4101 Meadows Lane, Suite 100, Las Vegas, NV 89107",
+      "hue": "#1E3A5F",
+      "bio": "Sean K. Claggett is founding partner of Claggett & Sykes Trial Lawyers in Las Vegas. Admitted to the State Bar of Nevada in 2003, he focuses exclusively on representing catastrophically injured plaintiffs and grieving families in commercial truck collisions and high-stakes jury trials."
+    },
+    {
+      "slug": "peter-christiansen-las-vegas",
+      "name": "Peter S. Christiansen",
+      "firm": "Christiansen Trial Lawyers",
+      "credentials": "J.D. · Founding Trial Attorney · ACTL Fellow",
+      "years": 32,
+      "bar": "State Bar of Nevada (1994)|U.S. District Court, D. Nevada (1994)",
+      "highlights": "Over three decades handling catastrophic commercial carrier, multi-vehicle highway, and insurance bad faith litigation in Nevada|Downtown Las Vegas trial attorney representing severely injured victims in state and federal courts",
+      "memberships": "American College of Trial Lawyers|Nevada Justice Association (NJA)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "710 S. 7th Street, Suite B, Las Vegas, NV 89101",
+      "hue": "#2B4C3F",
+      "bio": "Peter S. Christiansen founded Christiansen Trial Lawyers in downtown Las Vegas. Admitted to the State Bar of Nevada and federal court in 1994, he represents injured plaintiffs in complex commercial trucking, highway collision, and catastrophic injury trials."
+    },
+    {
+      "slug": "ramzy-ladah-las-vegas",
+      "name": "Ramzy Ladah",
+      "firm": "Ladah Law Firm",
+      "credentials": "J.D. · Founding Partner · Commercial Trucking Trial Lawyer",
+      "years": 18,
+      "bar": "State Bar of Nevada (2008)|State Bar of California",
+      "highlights": "Dedicated Las Vegas plaintiff practice focusing extensively on 18-wheeler, semi-truck, and commercial fleet collisions across I-15|Investigates FMCSA hours-of-service violations, negligent maintenance, and interstate carrier insurance layers",
+      "memberships": "Nevada Justice Association (NJA)|American Association for Justice (AAJ)|State Bar of Nevada",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "517 S. 3rd Street, Las Vegas, NV 89101",
+      "hue": "#334155",
+      "bio": "Ramzy Ladah is founder of Ladah Law Firm in downtown Las Vegas. Admitted in 2008, he represents injured motorists exclusively on the plaintiff side in serious tractor-trailer crashes, commercial vehicle collisions, and catastrophic personal injury litigation across Southern Nevada."
+    },
+    {
+      "slug": "farhan-naqvi-las-vegas",
+      "name": "Farhan Naqvi",
+      "firm": "Naqvi Injury Law",
+      "credentials": "J.D. · Founding Trial Attorney",
+      "years": 23,
+      "bar": "State Bar of Nevada (2003)",
+      "highlights": "Over two decades representing Las Vegas and Clark County plaintiffs in severe commercial truck and interstate highway crashes|Focuses on immediate carrier spoliation notices, driver qualification audits, and full catastrophic injury recovery",
+      "memberships": "Nevada Justice Association (NJA)|American Association for Justice (AAJ)|Clark County Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "9500 W. Flamingo Rd, Suite 104, Las Vegas, NV 89147",
+      "hue": "#5C3A21",
+      "bio": "Farhan Naqvi is founder of Naqvi Injury Law in Las Vegas. Admitted to the State Bar of Nevada in 2003, he leads a plaintiff-only personal injury firm handling commercial semi-truck collisions, serious highway crashes, and wrongful death claims across Clark County."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Maryland", "slug": "maryland", "code": "MD" },
+  "city": {
+    "name": "Baltimore",
+    "slug": "baltimore",
+    "label": "Baltimore, MD",
+    "page_slug": "baltimore-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Baltimore, MD",
+    "corridor": "I-95 / I-695 Beltway / I-83 / Port of Baltimore Drayage Corridor",
+    "deadline_note": "Maryland allows 3 years for personal injury and wrongful death (Md. Cts. & Jud. Proc. § 5-101), with a 1-year written notice rule for state/local government vehicles—because Maryland enforces strict contributory negligence (1% bar), immediate preservation of Port of Baltimore drayage, dashcam, and ECM black-box data is critical."
+  },
+  "attorneys": [
+    {
+      "slug": "ronald-miller-baltimore",
+      "name": "Ronald V. Miller Jr.",
+      "firm": "Miller & Zois, LLC",
+      "credentials": "J.D. · Managing Partner · Commercial Trucking Litigator",
+      "years": 31,
+      "bar": "Maryland Bar (1995)|U.S. District Court, D. Maryland",
+      "highlights": "More than three decades representing injured Maryland plaintiffs in severe 18-wheeler collisions, Port of Baltimore freight crashes, and wrongful death|Co-founder of prominent Baltimore trial firm focused on rapid spoliation demands and overcoming contributory negligence defenses",
+      "memberships": "Maryland Association for Justice (MAJ)|American Association for Justice (AAJ)|Maryland State Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "1 South St., Suite 2450, Baltimore, MD 21202",
+      "hue": "#0F4C5C",
+      "bio": "Ronald V. Miller Jr. is managing partner of Miller & Zois, LLC in downtown Baltimore. Admitted to the Maryland Bar in 1995, he represents injured victims exclusively on the plaintiff side in serious tractor-trailer crashes, commercial vehicle collisions, and wrongful death trials across Maryland."
+    },
+    {
+      "slug": "andrew-slutkin-baltimore",
+      "name": "Andrew G. Slutkin",
+      "firm": "Silverman Thompson Slutkin & White LLC",
+      "credentials": "J.D. · Senior Partner · Catastrophic Trial Lawyer",
+      "years": 35,
+      "bar": "Maryland Bar (1991)|U.S. District Court, D. Maryland",
+      "highlights": "35 years trying catastrophic personal injury, major commercial truck collision, and wrongful death cases across Baltimore and Maryland|Leads complex plaintiff trial teams litigating high-exposure highway and interstate carrier negligence along I-95 and I-695",
+      "memberships": "Maryland Association for Justice (MAJ)|American Association for Justice (AAJ)|Bar Association of Baltimore City",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "400 E. Pratt St., Suite 900, Baltimore, MD 21202",
+      "hue": "#1E3A5F",
+      "bio": "Andrew G. Slutkin is a senior partner at Silverman Thompson Slutkin & White LLC on East Pratt Street in downtown Baltimore. Admitted in Maryland since 1991, he handles catastrophic personal injury, commercial trucking collisions, and wrongful death litigation throughout Maryland."
+    },
+    {
+      "slug": "hassan-murphy-baltimore",
+      "name": "Hassan Murphy",
+      "firm": "Murphy, Falcon & Murphy, P.A.",
+      "credentials": "J.D. · Managing Partner · Complex Trial Attorney",
+      "years": 32,
+      "bar": "Maryland Bar (1994)|U.S. District Court, D. Maryland",
+      "highlights": "Managing partner of historic downtown Baltimore plaintiff trial firm handling catastrophic injury, wrongful death, and high-stakes commercial litigation|More than three decades representing Baltimore families in state and federal jury trials",
+      "memberships": "Maryland Association for Justice (MAJ)|American Association for Justice (AAJ)|Bar Association of Baltimore City",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "FMCSA / ELD Violations"],
+      "languages": "English",
+      "office_address": "1 South Street, Suite 3000, Baltimore, MD 21202",
+      "hue": "#2B4C3F",
+      "bio": "Hassan Murphy is managing partner of Murphy, Falcon & Murphy, P.A. in downtown Baltimore. Practicing since 1994, he tries catastrophic personal injury, commercial transportation, and wrongful death cases in Maryland state and federal courts."
+    },
+    {
+      "slug": "paul-damore-baltimore",
+      "name": "Paul M. D'Amore",
+      "firm": "D'Amore Personal Injury Law, LLC",
+      "credentials": "J.D. · Founder & Managing Trial Attorney · MD & DC Bars",
+      "years": 29,
+      "bar": "Maryland Bar (1997)|District of Columbia Bar|U.S. District Court, D. Maryland",
+      "highlights": "Dual-licensed in Maryland and Washington, D.C., focusing on catastrophic brain injury, spinal trauma, and serious commercial truck crashes|Over 25 years litigating complex plaintiff negligence and wrongful death claims across the I-95 Baltimore–Washington corridor",
+      "memberships": "Maryland Association for Justice (MAJ)|American Association for Justice (AAJ)|Maryland State Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "145 W Ostend St, Suite 600, Baltimore, MD 21230",
+      "hue": "#334155",
+      "bio": "Paul M. D'Amore is founder and managing trial attorney of D'Amore Personal Injury Law, LLC in Baltimore. Admitted in Maryland and Washington, D.C., he brings over 25 years of plaintiff trial experience in catastrophic commercial truck collisions, traumatic brain injury, and wrongful death."
+    },
+    {
+      "slug": "robert-zirkin-baltimore",
+      "name": "Robert A. \"Bobby\" Zirkin",
+      "firm": "Zirkin & Schmerling Law",
+      "credentials": "J.D. · Founding Partner · Former Maryland State Senator",
+      "years": 26,
+      "bar": "Maryland Bar (2000)",
+      "highlights": "More than 25 years representing Maryland plaintiffs in serious semi-truck, commercial vehicle, and highway collision claims|Former Chair of the Maryland Senate Judicial Proceedings Committee bringing deep statutory insight to Baltimore-area trucking cases",
+      "memberships": "Maryland Association for Justice (MAJ)|Maryland State Bar Association|Baltimore County Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "1852 Reisterstown Road, Suite 203, Pikesville, MD 21208",
+      "hue": "#5C3A21",
+      "bio": "Robert A. 'Bobby' Zirkin is founding partner of Zirkin & Schmerling Law serving Greater Baltimore. Admitted to the Maryland Bar in 2000, he focuses on plaintiff personal injury, commercial tractor-trailer collisions, and serious motor vehicle litigation across Maryland."
+    }
+  ]
+}

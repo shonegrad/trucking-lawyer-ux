@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Minnesota", "slug": "minnesota", "code": "MN" },
+  "city": {
+    "name": "Minneapolis",
+    "slug": "minneapolis",
+    "label": "Minneapolis, MN",
+    "page_slug": "minneapolis-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Minneapolis, MN",
+    "corridor": "I-94 / I-35W / I-35E / I-494 / I-694 Twin Cities Freight Hub",
+    "deadline_note": "Minnesota allows 6 years for general negligence personal injury claims (Minn. Stat. § 541.05) and 3 years for wrongful death, while government-entity claims require 180-day written notice—regardless of the longer state clock, federal FMCSA rules only require 6-month ELD log retention, making early preservation critical."
+  },
+  "attorneys": [
+    {
+      "slug": "william-sieben-minneapolis",
+      "name": "William R. \"Bill\" Sieben",
+      "firm": "Schwebel, Goetz & Sieben, P.A.",
+      "credentials": "J.D. · Senior Shareholder · Commercial Trucking Trial Lawyer",
+      "years": 49,
+      "bar": "Minnesota Bar (1977)",
+      "highlights": "Nearly five decades representing injured Minnesotans exclusively on the plaintiff side in catastrophic semi-truck and highway crashes|Senior partner at Minnesota's largest dedicated personal injury firm in downtown Minneapolis's IDS Center",
+      "memberships": "Minnesota Association for Justice (MAJ)|American Association for Justice (AAJ)|Hennepin County Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "IDS Center, 80 S. 8th Street, Suite 5120, Minneapolis, MN 55402",
+      "hue": "#0F4C5C",
+      "bio": "William R. 'Bill' Sieben is a senior partner at Schwebel, Goetz & Sieben, P.A. in downtown Minneapolis. Admitted to the Minnesota Bar in 1977, he brings nearly five decades of plaintiff trial advocacy in severe tractor-trailer collisions, catastrophic injury, and wrongful death litigation."
+    },
+    {
+      "slug": "chris-messerly-minneapolis",
+      "name": "Chris A. Messerly",
+      "firm": "Robins Kaplan LLP",
+      "credentials": "J.D. · Partner · Catastrophic Trial Attorney",
+      "years": 40,
+      "bar": "Minnesota Bar (1986)|U.S. District Court, D. Minnesota",
+      "highlights": "Four decades trying high-stakes catastrophic personal injury, wrongful death, and complex commercial liability cases in Minnesota|Senior plaintiff trial partner at downtown Minneapolis litigation firm Robins Kaplan LLP",
+      "memberships": "Minnesota Association for Justice (MAJ)|American Association for Justice (AAJ)|Minnesota State Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "800 LaSalle Ave, Suite 2800, Minneapolis, MN 55402",
+      "hue": "#1E3A5F",
+      "bio": "Chris A. Messerly is a partner at Robins Kaplan LLP in downtown Minneapolis. Admitted to the Minnesota Bar in 1986, he represents catastrophically injured plaintiffs and families in complex commercial vehicle, highway collision, and wrongful death litigation across the Upper Midwest."
+    },
+    {
+      "slug": "tony-nemo-minneapolis",
+      "name": "Anthony J. \"Tony\" Nemo",
+      "firm": "Meshbesher & Spence, Ltd.",
+      "credentials": "J.D. · Shareholder · Board of Directors",
+      "years": 35,
+      "bar": "Minnesota Bar (1991)|U.S. District Court, D. Minnesota",
+      "highlights": "35 years representing injured plaintiffs in catastrophic tractor-trailer collisions, product defects, and wrongful death across the Twin Cities|Shareholder at historic Minneapolis plaintiff trial firm serving I-94, I-35, and I-494/I-694 corridors",
+      "memberships": "Minnesota Association for Justice (MAJ)|American Association for Justice (AAJ)|Hennepin County Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "1616 Park Avenue, Minneapolis, MN 55404",
+      "hue": "#2B4C3F",
+      "bio": "Anthony J. 'Tony' Nemo is a shareholder and board member at Meshbesher & Spence, Ltd. in Minneapolis. Admitted to the Minnesota Supreme Court in 1991, he represents seriously injured motorists in commercial semi-truck crashes, wrongful death, and complex civil litigation."
+    },
+    {
+      "slug": "jeffrey-sieben-minneapolis",
+      "name": "Jeffrey S. Sieben",
+      "firm": "SiebenCarey",
+      "credentials": "J.D. · Partner · Civil Trial Attorney",
+      "years": 25,
+      "bar": "Minnesota Bar (2001)",
+      "highlights": "25 years representing injured Minnesota families exclusively on the plaintiff side in serious commercial vehicle and wrongful death claims|Partner at longstanding downtown Minneapolis plaintiff trial firm SiebenCarey",
+      "memberships": "Minnesota Association for Justice (MAJ)|American Association for Justice (AAJ)|Minnesota State Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "901 Marquette Ave, Suite 1900, Minneapolis, MN 55402",
+      "hue": "#334155",
+      "bio": "Jeffrey S. Sieben is a partner at SiebenCarey on Marquette Avenue in downtown Minneapolis. Admitted to the Minnesota Bar in 2001, he focuses on civil trial representation for victims of catastrophic commercial truck crashes, serious highway collisions, and wrongful death."
+    },
+    {
+      "slug": "rich-ruohonen-minneapolis",
+      "name": "Richard A. \"Rich\" Ruohonen",
+      "firm": "TSR Injury Law",
+      "credentials": "J.D. · Partner · Commercial Trucking & TBI Trial Lawyer",
+      "years": 30,
+      "bar": "Minnesota Bar (1996)",
+      "highlights": "Three decades litigating semi-truck collisions, traumatic brain injuries, and catastrophic highway crashes across Minneapolis–St. Paul|Focuses on immediate ECM black-box downloads, FMCSA driver-log audits, and corporate carrier accountability",
+      "memberships": "Minnesota Association for Justice (MAJ)|American Association for Justice (AAJ)|Minnesota State Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "8300 Norman Center Drive, Suite 1275, Bloomington, MN 55437",
+      "hue": "#5C3A21",
+      "bio": "Richard A. 'Rich' Ruohonen is a trial partner at TSR Injury Law serving Minneapolis–St. Paul and Greater Minnesota. Admitted to the Minnesota Bar in 1996, he represents seriously injured plaintiffs in commercial tractor-trailer crashes, brain injury claims, and wrongful death litigation."
+    }
+  ]
+}
