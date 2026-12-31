@@ -736,7 +736,7 @@ body.tald-body .tald-btn--secondary:hover {
   font-size: 0.875rem;
   font-weight: 600;
   color: var(--tald-ink-primary);
-  margin-bottom: 4px;
+  margin-bottom: 10px;
 }
 
 .tald-search-hint {

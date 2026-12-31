@@ -219,9 +219,6 @@ final class DirectoryRenderer
             <label for="tald-location-input" class="tald-search-label">
                 Where did the truck accident happen?
             </label>
-            <span id="tald-location-hint" class="tald-search-hint">
-                Type a Tennessee, US, or Canadian city, ZIP/postal prefix (e.g., 37201 or 75201), or interstate (I-40, I-65) — typos are handled automatically.
-            </span>
 
             <div class="tald-search-row">
                 <div class="tald-search-input-wrap">
@@ -230,8 +227,7 @@ final class DirectoryRenderer
                         id="tald-location-input"
                         type="text"
                         class="tald-search-input"
-                        placeholder="Try “Nashville”, “Houston”, “Atlanta”, “Toronto”, “37201”, or “I-40”"
-                        aria-describedby="tald-location-hint"
+                        placeholder="City, ZIP/postal code, or highway (e.g., Nashville, 37201, I-40)"
                         aria-expanded="false"
                         aria-controls="tald-location-listbox"
                         aria-autocomplete="list"
