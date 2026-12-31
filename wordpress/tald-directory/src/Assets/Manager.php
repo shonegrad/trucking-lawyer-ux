@@ -14,8 +14,18 @@ final class Manager
 {
     public function init(): void
     {
+        add_action('wp_head', [$this, 'outputFontPreconnects'], 1);
         add_action('wp_enqueue_scripts', [$this, 'enqueue'], 25);
         add_action('wp_enqueue_scripts', [$this, 'dequeueConflictingAssets'], 100);
+    }
+
+    public function outputFontPreconnects(): void
+    {
+        if (!TemplateLoader::isTaldPage()) {
+            return;
+        }
+        echo '<link rel="preconnect" href="https://fonts.googleapis.com">' . "\n";
+        echo '<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>' . "\n";
     }
 
     public function dequeueConflictingAssets(): void
@@ -29,7 +39,17 @@ final class Manager
             return;
         }
         // Keep TALD directory pages & legal guides free of Astra (yellow #ffd019 links), Elementor, Easy Accordion, and Forminator CSS bloat
-        foreach (['astra-theme-css', 'astra-google-fonts', 'astra-addon-css', 'elementor-frontend', 'sp-ea-style'] as $handle) {
+        foreach ([
+            'astra-theme-css',
+            'astra-google-fonts',
+            'astra-addon-css',
+            'elementor-frontend',
+            'sp-ea-style',
+            'sp_eab_fontello_style',
+            'sp_eab_main_css',
+            'sp-ea-animation',
+            'jquery-lazyloadxt-spinner-css',
+        ] as $handle) {
             wp_dequeue_style($handle);
             wp_deregister_style($handle);
         }

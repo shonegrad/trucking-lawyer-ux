@@ -79,7 +79,7 @@ final class DirectoryRenderer
                                 >
                             </div>
                             <figcaption class="tald-hero__caption">
-                                <span><strong>Active coverage:</strong> <?php echo count($attorneys); ?> verified plaintiff firms across 36 US &amp; Canadian freight corridors</span>
+                                <span><strong>Active coverage:</strong> <?php echo count($attorneys); ?> verified plaintiff firms across <?php echo count(Locations::liveCityDirectories()); ?> US &amp; Canadian freight corridors</span>
                                 <span class="tald-tag tald-tag--teal">US &amp; CA</span>
                             </figcaption>
                         </figure>
