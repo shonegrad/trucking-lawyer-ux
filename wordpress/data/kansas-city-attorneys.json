@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Missouri", "slug": "missouri", "code": "MO" },
+  "city": {
+    "name": "Kansas City",
+    "slug": "kansas-city",
+    "label": "Kansas City, MO",
+    "page_slug": "kansas-city-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Kansas City, MO",
+    "corridor": "I-70 / I-35 / I-29 / I-435 Crossroads Intermodal Freight Hub",
+    "deadline_note": "Missouri allows 5 years for personal injury (RSMo § 516.120) and 3 years for wrongful death (RSMo § 537.100), while crashes on the Kansas side of the metro fall under Kansas's stricter 2-year statute of limitations (K.S.A. § 60-513)—immediate bi-state jurisdictional review and ELD preservation are essential."
+  },
+  "attorneys": [
+    {
+      "slug": "tim-dollar-kansas-city",
+      "name": "Tim E. Dollar",
+      "firm": "Dollar, Burns, Becker & Hershewe, LC",
+      "credentials": "J.D. · Founding Partner · Trucking Trial Specialist",
+      "years": 42,
+      "bar": "The Missouri Bar (1984)",
+      "highlights": "Over four decades focused prominently on plaintiff-side commercial trucking litigation, catastrophic highway verdicts, and carrier bad faith|Downtown Kansas City trial partner representing crash victims across I-70, I-35, I-29, and the bi-state Kansas City freight hub",
+      "memberships": "Missouri Association of Trial Attorneys (MATA)|American Association for Justice (AAJ)|Kansas City Metropolitan Bar Association (KCMBA)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "1100 Main Street, Suite 2600, Kansas City, MO 64105",
+      "hue": "#0F4C5C",
+      "bio": "Tim E. Dollar is a founding partner of Dollar, Burns, Becker & Hershewe, LC in downtown Kansas City. Admitted to The Missouri Bar in 1984, he is widely recognized for trying high-stakes commercial tractor-trailer collisions, wrongful death, and bad faith insurance cases across Missouri and Kansas."
+    },
+    {
+      "slug": "brett-emison-kansas-city",
+      "name": "Brett A. Emison",
+      "firm": "Langdon & Emison",
+      "credentials": "J.D. · Partner · Commercial Trucking & Product Defect Litigator",
+      "years": 24,
+      "bar": "The Missouri Bar (2002)|Kansas Bar|Illinois Bar",
+      "highlights": "Licensed across Missouri, Kansas, and Illinois for multi-state I-70 and I-35 commercial semi-truck and underride crash litigation|Partner at nationally recognized plaintiff trial firm Langdon & Emison handling catastrophic trucking and vehicle defect trials",
+      "memberships": "Missouri Association of Trial Attorneys (MATA)|American Association for Justice (AAJ)|Kansas City Metropolitan Bar Association (KCMBA)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "FMCSA / ELD Violations"],
+      "languages": "English",
+      "office_address": "1828 Swift Street, Suite 302, North Kansas City, MO 64116",
+      "hue": "#1E3A5F",
+      "bio": "Brett A. Emison is a trial partner at Langdon & Emison in Greater Kansas City. Admitted to The Missouri Bar in 2002 and also licensed in Kansas and Illinois, he represents catastrophically injured victims in commercial tractor-trailer collisions, underride crashes, and defective equipment litigation."
+    },
+    {
+      "slug": "lynn-johnson-kansas-city",
+      "name": "Lynn R. Johnson",
+      "firm": "Shamberg, Johnson & Bergman, Chtd.",
+      "credentials": "J.D. · Senior Partner · MO & KS Trial Counsel",
+      "years": 56,
+      "bar": "Kansas Bar (1970)|The Missouri Bar (1991)",
+      "highlights": "Dual-licensed in Kansas and Missouri with more than five decades of catastrophic plaintiff trial experience across both sides of the state line|Senior partner at downtown Kansas City trial firm representing victims of severe highway and wrongful death cases",
+      "memberships": "Missouri Association of Trial Attorneys (MATA)|American Association for Justice (AAJ)|Kansas City Metropolitan Bar Association (KCMBA)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "2600 Grand Boulevard, Suite 550, Kansas City, MO 64108",
+      "hue": "#2B4C3F",
+      "bio": "Lynn R. Johnson is a senior partner at Shamberg, Johnson & Bergman, Chtd. on Grand Boulevard in Kansas City. Dual-licensed in Kansas since 1970 and Missouri since 1991, he brings decades of plaintiff-only courtroom advocacy in catastrophic injury, commercial collision, and wrongful death cases."
+    },
+    {
+      "slug": "grant-davis-kansas-city",
+      "name": "Grant L. Davis",
+      "firm": "Davis, Bethune & Jones, LLC",
+      "credentials": "J.D. · Managing Partner · Catastrophic Trial Lawyer",
+      "years": 39,
+      "bar": "The Missouri Bar (1987)",
+      "highlights": "Nearly four decades handling catastrophic personal injury, product liability, and commercial tractor-trailer trials in Kansas City|Downtown Kansas City plaintiff trial firm representing severely injured motorists across the I-70/I-35/I-435 freight network",
+      "memberships": "Missouri Association of Trial Attorneys (MATA)|American Association for Justice (AAJ)|Kansas City Metropolitan Bar Association (KCMBA)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "1100 Main St, Suite 2930, Kansas City, MO 64105",
+      "hue": "#334155",
+      "bio": "Grant L. Davis is managing partner of Davis, Bethune & Jones, LLC in downtown Kansas City. Admitted to The Missouri Bar in 1987, he represents plaintiffs exclusively in high-exposure commercial motor vehicle collisions, product liability, and catastrophic wrongful death litigation."
+    },
+    {
+      "slug": "james-bartimus-kansas-city",
+      "name": "James R. \"Jim\" Bartimus",
+      "firm": "Bartimus Frickleton Robertson Rader, P.C.",
+      "credentials": "J.D. · Senior Partner · Catastrophic Litigation Counsel",
+      "years": 49,
+      "bar": "The Missouri Bar (1977)",
+      "highlights": "Nearly five decades trying complex catastrophic injury, wrongful death, and commercial transit cases across Greater Kansas City|Serves injured families throughout both Missouri and Kansas state and federal courts across the KC metropolitan area",
+      "memberships": "Missouri Association of Trial Attorneys (MATA)|American Association for Justice (AAJ)|Kansas City Metropolitan Bar Association (KCMBA)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "4000 W. 114th Street, Suite 310, Leawood, KS 66211",
+      "hue": "#5C3A21",
+      "bio": "James R. 'Jim' Bartimus is senior partner at Bartimus Frickleton Robertson Rader, P.C., serving the Greater Kansas City metropolitan area across Missouri and Kansas courts. Admitted to The Missouri Bar in 1977, he handles catastrophic personal injury, wrongful death, and commercial crash litigation."
+    }
+  ]
+}

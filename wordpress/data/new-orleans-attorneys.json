@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Louisiana", "slug": "louisiana", "code": "LA" },
+  "city": {
+    "name": "New Orleans",
+    "slug": "new-orleans",
+    "label": "New Orleans, LA",
+    "page_slug": "new-orleans-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in New Orleans, LA",
+    "corridor": "I-10 / I-12 / US-90 / Port of New Orleans & Port of South Louisiana Corridor",
+    "deadline_note": "Louisiana enforces a 2-year prescriptive period for personal injury and tort claims occurring on or after July 1, 2024 (La. Civ. Code Art. 3493.1; 1 year for earlier incidents)—preserving Port of New Orleans drayage logs, ELD hours-of-service data, and I-10/I-12 carrier records immediately is critical."
+  },
+  "attorneys": [
+    {
+      "slug": "soren-gisleson-new-orleans",
+      "name": "Soren E. Gisleson",
+      "firm": "Herman, Katz, Gisleson & Cain, L.L.C.",
+      "credentials": "J.D. · Partner · Plaintiff Civil Trial Lawyer",
+      "years": 27,
+      "bar": "Louisiana State Bar (1999)|U.S. District Court, E.D. Louisiana",
+      "highlights": "Partner at one of New Orleans's premier plaintiff trial firms handling catastrophic injury, commercial truck crashes, and mass torts|Over two decades trying complex liability cases across Orleans Parish and Louisiana federal courts",
+      "memberships": "Louisiana Association for Justice (LAJ)|American Association for Justice (AAJ)|New Orleans Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "909 Poydras St, Suite 1860, New Orleans, LA 70112",
+      "hue": "#0F4C5C",
+      "bio": "Soren E. Gisleson is a partner at Herman, Katz, Gisleson & Cain, L.L.C. in downtown New Orleans. Admitted to the Louisiana State Bar in 1999 following a federal judicial clerkship, he represents injured victims in catastrophic highway, commercial tractor-trailer, and complex civil trial litigation."
+    },
+    {
+      "slug": "gerald-meunier-new-orleans",
+      "name": "Gerald E. Meunier",
+      "firm": "Gainsburgh, Benjamin, David, Meunier & Warshauer, L.L.C.",
+      "credentials": "J.D. · Senior Partner · Complex Tort Trial Counsel",
+      "years": 52,
+      "bar": "Louisiana State Bar (1974)|U.S. District Court, E.D. Louisiana",
+      "highlights": "Over five decades of plaintiff courtroom advocacy in complex transportation, catastrophic injury, and wrongful death litigation|Senior leader at a historic New Orleans plaintiff trial firm serving Greater New Orleans and the I-10 Gulf Coast corridor",
+      "memberships": "Louisiana Association for Justice (LAJ)|American Association for Justice (AAJ)|New Orleans Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "601 Poydras St, Suite 2355, New Orleans, LA 70130",
+      "hue": "#1E3A5F",
+      "bio": "Gerald E. Meunier is a senior partner at Gainsburgh, Benjamin, David, Meunier & Warshauer, L.L.C. in New Orleans. Admitted to the Louisiana State Bar in 1974, he brings more than five decades of plaintiff-side trial experience in catastrophic personal injury, wrongful death, and commercial vehicle litigation."
+    },
+    {
+      "slug": "hugh-lambert-new-orleans",
+      "name": "Hugh P. \"Skip\" Lambert",
+      "firm": "Lambert Zainey Smith & Soso, PLC",
+      "credentials": "J.D. · Founding Partner · Maritime & Trucking Trial Lawyer",
+      "years": 53,
+      "bar": "Louisiana State Bar (1973)|U.S. District Court, E.D. Louisiana",
+      "highlights": "Founded his New Orleans plaintiff trial firm in 1977 after serving as a federal law clerk in the Eastern District of Louisiana|Five decades representing severely injured victims in 18-wheeler highway crashes, port/maritime freight, and wrongful death claims",
+      "memberships": "Louisiana Association for Justice (LAJ)|American Association for Justice (AAJ)|The National Trial Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "701 Magazine St, New Orleans, LA 70130",
+      "hue": "#2B4C3F",
+      "bio": "Hugh P. 'Skip' Lambert is founding partner of Lambert Zainey Smith & Soso, PLC on Magazine Street in New Orleans. Admitted to the Louisiana State Bar in 1973, he has spent over five decades litigating complex commercial trucking, maritime, and catastrophic injury claims across South Louisiana."
+    },
+    {
+      "slug": "morris-bart-new-orleans",
+      "name": "Morris Bart",
+      "firm": "Morris Bart, LLC",
+      "credentials": "J.D. · Founding Trial Attorney",
+      "years": 48,
+      "bar": "Louisiana State Bar (1978)",
+      "highlights": "Nearly five decades representing injured plaintiffs exclusively in 18-wheeler, commercial fleet, and serious highway crashes|Leads one of the Gulf South's largest plaintiff-only personal injury trial practices headquartered in downtown New Orleans",
+      "memberships": "Louisiana Association for Justice (LAJ)|American Association for Justice (AAJ)|Louisiana State Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "601 Poydras St, 24th Floor, New Orleans, LA 70130",
+      "hue": "#334155",
+      "bio": "Morris Bart is founder of Morris Bart, LLC in downtown New Orleans. Admitted to the Louisiana State Bar in 1978, he leads a plaintiff-only personal injury practice representing victims of commercial 18-wheeler collisions and severe highway accidents across the I-10/I-12 corridor and the Gulf South."
+    },
+    {
+      "slug": "blake-jones-new-orleans",
+      "name": "L. Blake Jones",
+      "firm": "Blake Jones Law Firm, LLC",
+      "credentials": "J.D. · Founding Trial Attorney",
+      "years": 54,
+      "bar": "Louisiana State Bar (1972)|U.S. District Court, E.D. Louisiana",
+      "highlights": "Over five decades of plaintiff trial advocacy in commercial 18-wheeler collisions, maritime freight, and catastrophic injury litigation|Focuses on immediate spoliation demands, ECM data preservation, and corporate carrier liability across South Louisiana",
+      "memberships": "Louisiana Association for Justice (LAJ)|American Association for Justice (AAJ)|Louisiana State Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "701 Poydras St, Suite 4100, New Orleans, LA 70139",
+      "hue": "#5C3A21",
+      "bio": "L. Blake Jones is founder of Blake Jones Law Firm, LLC in the Hancock Whitney Center in downtown New Orleans. Admitted to the Louisiana Bar in 1972 after graduating from Tulane Law School, he represents injured motorists in major 18-wheeler, delivery fleet, and catastrophic injury cases across Louisiana."
+    }
+  ]
+}

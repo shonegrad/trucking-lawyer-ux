@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Missouri", "slug": "missouri", "code": "MO" },
+  "city": {
+    "name": "St. Louis",
+    "slug": "st-louis",
+    "label": "St. Louis, MO",
+    "page_slug": "st-louis-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in St. Louis, MO",
+    "corridor": "I-70 / I-55 / I-44 / I-64 Mississippi River Freight Hub",
+    "deadline_note": "Missouri allows 5 years for personal injury claims (RSMo § 516.120) and 3 years for wrongful death (RSMo § 537.100)—however, crashes crossing into Metro East Illinois on I-70/I-55/I-64 trigger Illinois's stricter 2-year statute (735 ILCS 5/13-202), and FMCSA only requires 6-month ELD retention."
+  },
+  "attorneys": [
+    {
+      "slug": "john-simon-st-louis",
+      "name": "John G. Simon",
+      "firm": "The Simon Law Firm, P.C.",
+      "credentials": "J.D. · Founder & Managing Partner · Trial Lawyer",
+      "years": 40,
+      "bar": "The Missouri Bar (#35231, 1986)",
+      "highlights": "Four decades trying catastrophic injury, commercial tractor-trailer, and wrongful death cases across St. Louis City and County|Adjunct trial advocacy educator at Saint Louis University School of Law and founder of The Simon Law Firm, P.C.",
+      "memberships": "Missouri Association of Trial Attorneys (MATA)|American Association for Justice (AAJ)|Bar Association of Metropolitan St. Louis (BAMSL)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "1001 Highlands Plaza Dr. W, Suite 300, St. Louis, MO 63110",
+      "hue": "#0F4C5C",
+      "bio": "John G. Simon is founder and managing partner of The Simon Law Firm, P.C. in St. Louis. Admitted to The Missouri Bar in 1986, he has spent four decades trying catastrophic personal injury, commercial trucking, and wrongful death lawsuits across Missouri and the St. Louis bi-state metro."
+    },
+    {
+      "slug": "eric-holland-st-louis",
+      "name": "Eric D. Holland",
+      "firm": "Holland Law Firm",
+      "credentials": "J.D. · Founding Trial Attorney · Transportation Litigator",
+      "years": 34,
+      "bar": "The Missouri Bar (#39935, 1992)",
+      "highlights": "More than three decades handling complex commercial transportation, 18-wheeler collisions, and catastrophic injury trials|Downtown St. Louis plaintiff trial practice litigating severe highway crashes across the I-70, I-55, I-44, and I-64 river crossings",
+      "memberships": "Missouri Association of Trial Attorneys (MATA)|American Association for Justice (AAJ)|Bar Association of Metropolitan St. Louis (BAMSL)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "211 N. Broadway, Suite 2625, St. Louis, MO 63102",
+      "hue": "#1E3A5F",
+      "bio": "Eric D. Holland is founder of Holland Law Firm in downtown St. Louis. Admitted to The Missouri Bar in 1992, he represents plaintiffs in catastrophic commercial trucking, interstate transportation, and wrongful death litigation throughout Missouri and Metro East Illinois."
+    },
+    {
+      "slug": "mark-niemeyer-st-louis",
+      "name": "Mark R. Niemeyer",
+      "firm": "Niemeyer, Grebel & Kruse, LLC",
+      "credentials": "J.D. · Founding Partner · Catastrophic Injury Litigator",
+      "years": 34,
+      "bar": "The Missouri Bar (1992)",
+      "highlights": "Over three decades representing severely injured plaintiffs in semi-truck collisions, product defect, and catastrophic highway litigation|Downtown St. Louis trial firm investigating commercial carrier negligence, cargo shifts, and federal safety violations",
+      "memberships": "Missouri Association of Trial Attorneys (MATA)|American Association for Justice (AAJ)|Bar Association of Metropolitan St. Louis (BAMSL)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "211 N. Broadway, Suite 2950, St. Louis, MO 63102",
+      "hue": "#2B4C3F",
+      "bio": "Mark R. Niemeyer is a founding partner of Niemeyer, Grebel & Kruse, LLC (NGK Law Firm) in downtown St. Louis. Admitted to The Missouri Bar in 1992, he represents seriously injured victims in commercial tractor-trailer crashes, defective equipment claims, and wrongful death trials."
+    },
+    {
+      "slug": "gary-burger-st-louis",
+      "name": "Gary K. Burger Jr.",
+      "firm": "Burger Law LLC",
+      "credentials": "J.D. · Founding Trial Attorney",
+      "years": 34,
+      "bar": "The Missouri Bar (#43478, 1992)",
+      "highlights": "More than 30 years of plaintiff trial experience litigating commercial semi-truck, delivery fleet, and highway crash claims|Focuses on immediate spoliation letters, ECM black-box preservation, and driver fatigue audits across Missouri and Southern Illinois",
+      "memberships": "Missouri Association of Trial Attorneys (MATA)|American Association for Justice (AAJ)|Bar Association of Metropolitan St. Louis (BAMSL)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "500 N. Broadway, Suite 1860, St. Louis, MO 63102",
+      "hue": "#334155",
+      "bio": "Gary K. Burger Jr. is founder of Burger Law LLC on North Broadway in downtown St. Louis. Admitted to The Missouri Bar in 1992, he represents injured motorists and families exclusively on the plaintiff side in 18-wheeler collisions, commercial vehicle crashes, and wrongful death lawsuits."
+    },
+    {
+      "slug": "chris-finney-st-louis",
+      "name": "Christopher J. Finney",
+      "firm": "Finney Injury Law",
+      "credentials": "J.D. · Founding Trial Attorney",
+      "years": 16,
+      "bar": "The Missouri Bar (#62888, 2010)",
+      "highlights": "Dedicated St. Louis plaintiff trial practice focused on commercial tractor-trailer collisions, catastrophic injury, and wrongful death|Litigates complex FMCSA hours-of-service, negligent hiring, and multi-party freight broker claims across Greater St. Louis",
+      "memberships": "Missouri Association of Trial Attorneys (MATA)|American Association for Justice (AAJ)|Bar Association of Metropolitan St. Louis (BAMSL)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "12444 Powerscourt Drive, Suite 300, St. Louis, MO 63131",
+      "hue": "#5C3A21",
+      "bio": "Christopher J. Finney is founder of Finney Injury Law in St. Louis. Admitted to The Missouri Bar in 2010, he represents injured victims and grieving families in complex commercial truck accidents, catastrophic highway collisions, and wrongful death cases across Eastern Missouri."
+    }
+  ]
+}

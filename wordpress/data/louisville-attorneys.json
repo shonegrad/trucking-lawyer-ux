@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Kentucky", "slug": "kentucky", "code": "KY" },
+  "city": {
+    "name": "Louisville",
+    "slug": "louisville",
+    "label": "Louisville, KY",
+    "page_slug": "louisville-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Louisville, KY",
+    "corridor": "I-65 / I-64 / I-71 / I-265 & UPS Worldport Freight Hub",
+    "deadline_note": "Under Kentucky's Motor Vehicle Reparations Act (KRS 304.39-230), motor vehicle injury claims generally allow 2 years from the crash or last basic/added PIP payment, whereas non-MVRA torts and certain wrongful death deadlines can be as short as 1 year (KRS 413.140)—preserving I-65/I-64 carrier logs and ECM data immediately is critical."
+  },
+  "attorneys": [
+    {
+      "slug": "tyler-thompson-louisville",
+      "name": "Tyler Smyth Thompson",
+      "firm": "Dolt, Thompson, Shepherd, Conway & Stanton, PSC",
+      "credentials": "J.D. · Senior Partner · Inner Circle of Advocates",
+      "years": 40,
+      "bar": "Kentucky Bar (1986)|U.S. District Court, W.D. Kentucky",
+      "highlights": "Member of the invitation-only Inner Circle of Advocates with four decades trying catastrophic truck and wrongful death lawsuits|Senior trial partner representing severely injured plaintiffs across Jefferson County, I-65, I-64, and Kentucky federal courts",
+      "memberships": "Inner Circle of Advocates|Kentucky Justice Association (KJA)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "13800 Lake Point Circle, Louisville, KY 40223",
+      "hue": "#0F4C5C",
+      "bio": "Tyler Smyth Thompson is a senior partner at Dolt, Thompson, Shepherd, Conway & Stanton, PSC in Louisville and a member of the Inner Circle of Advocates. Admitted to the Kentucky Bar in 1986, he tries high-stakes catastrophic personal injury, 18-wheeler crash, and wrongful death cases across Kentucky."
+    },
+    {
+      "slug": "sam-aguiar-louisville",
+      "name": "Sam Aguiar",
+      "firm": "Sam Aguiar Injury Lawyers",
+      "credentials": "J.D. · Founding Trial Attorney · Trucking Trial Specialist",
+      "years": 18,
+      "bar": "Kentucky Bar (2008)",
+      "highlights": "Dedicated Kentucky plaintiff firm focusing extensively on 18-wheeler collisions, UPS Worldport freight traffic, and FMCSA safety violations|Recognized by the Trucking Trial Lawyers Association for commercial vehicle litigation across Louisville and Kentuckiana",
+      "memberships": "Kentucky Justice Association (KJA)|American Association for Justice (AAJ)|Louisville Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "1900 Plantside Drive, Louisville, KY 40299",
+      "hue": "#1E3A5F",
+      "bio": "Sam Aguiar is founder and lead trial attorney at Sam Aguiar Injury Lawyers in Louisville. Admitted to the Kentucky Bar in 2008, he represents injured victims exclusively in catastrophic tractor-trailer collisions, commercial fleet crashes, and wrongful death litigation across Louisville and Kentucky."
+    },
+    {
+      "slug": "hans-poppe-louisville",
+      "name": "Hans G. Poppe Jr.",
+      "firm": "The Poppe Law Firm",
+      "credentials": "J.D. · Founding Trial Attorney",
+      "years": 26,
+      "bar": "Kentucky Bar (2000)",
+      "highlights": "More than 25 years of plaintiff courtroom experience in catastrophic injury, semi-truck collisions, and wrongful death litigation|Handles rapid preservation of carrier ELD logs, dispatch files, and black-box downloads on the I-65, I-64, and I-71 corridors",
+      "memberships": "Kentucky Justice Association (KJA)|American Association for Justice (AAJ)|Louisville Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "8700 Westport Rd, Suite 201, Louisville, KY 40242",
+      "hue": "#2B4C3F",
+      "bio": "Hans G. Poppe Jr. founded The Poppe Law Firm in Louisville after his 2000 admission to the Kentucky Bar. He focuses strictly on plaintiff-side catastrophic personal injury, commercial tractor-trailer accidents, and wrongful death trials across Jefferson County and Southern Indiana."
+    },
+    {
+      "slug": "mark-gray-louisville",
+      "name": "Mark K. Gray",
+      "firm": "Gray and White Law",
+      "credentials": "J.D. · Founding Partner · Catastrophic Trial Lawyer",
+      "years": 36,
+      "bar": "Kentucky Bar (1990)",
+      "highlights": "More than three decades representing seriously injured plaintiffs in complex 18-wheeler, commercial fleet, and wrongful death litigation|Co-founder of Louisville trial firm Gray and White Law litigating high-exposure trucking cases throughout Kentucky",
+      "memberships": "Kentucky Justice Association (KJA)|American Association for Justice (AAJ)|Louisville Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "2301 River Road, Suite 300, Louisville, KY 40206",
+      "hue": "#334155",
+      "bio": "Mark K. Gray is a founding partner at Gray and White Law on River Road in Louisville. Admitted to the Kentucky Bar in 1990, he has spent over 35 years representing injured motorists and grieving families in catastrophic commercial truck accidents and complex civil litigation."
+    },
+    {
+      "slug": "seth-gladstein-louisville",
+      "name": "Seth Gladstein",
+      "firm": "Gladstein Law Firm, PLLC",
+      "credentials": "J.D. · Founding Attorney · Former President, Louisville Bar Association",
+      "years": 21,
+      "bar": "Kentucky Bar (2005)",
+      "highlights": "Former President of the Louisville Bar Association representing injured plaintiffs in severe semi-truck and traumatic brain injury claims|Dedicated plaintiff trial practice investigating FMCSA hours-of-service violations and negligent carrier maintenance across Louisville",
+      "memberships": "Louisville Bar Association (Former President)|Kentucky Justice Association (KJA)|The National Trial Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "2000 Warrington Way, Suite 170A, Louisville, KY 40222",
+      "hue": "#5C3A21",
+      "bio": "Seth Gladstein is founder of Gladstein Law Firm, PLLC in Louisville and a former President of the Louisville Bar Association. Admitted to the Kentucky Bar in 2005, he focuses on serious personal injury, commercial tractor-trailer crashes, traumatic brain injury, and wrongful death cases."
+    }
+  ]
+}
