@@ -1048,4 +1048,76 @@
       }
     });
   }
+
+  /* ---------------------------------------------------------
+     Scalable Top Navigation Mega-Menus & Mobile Drawer
+     --------------------------------------------------------- */
+  const navTriggers = Array.from(document.querySelectorAll('[data-tald-menu-trigger]'));
+  const closeAllMenus = (restoreFocusBtn) => {
+    navTriggers.forEach((btn) => {
+      const panelId = btn.dataset.taldMenuTrigger;
+      const panel = panelId ? document.getElementById(panelId) : null;
+      btn.setAttribute('aria-expanded', 'false');
+      if (panel) panel.hidden = true;
+    });
+    if (restoreFocusBtn) restoreFocusBtn.focus();
+  };
+
+  navTriggers.forEach((btn) => {
+    const panelId = btn.dataset.taldMenuTrigger;
+    const panel = panelId ? document.getElementById(panelId) : null;
+    if (!panel) return;
+
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const willOpen = btn.getAttribute('aria-expanded') !== 'true';
+      closeAllMenus();
+      if (willOpen) {
+        btn.setAttribute('aria-expanded', 'true');
+        panel.hidden = false;
+      }
+    });
+
+    btn.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowDown') {
+        e.preventDefault();
+        closeAllMenus();
+        btn.setAttribute('aria-expanded', 'true');
+        panel.hidden = false;
+        const firstLink = panel.querySelector('a');
+        if (firstLink) firstLink.focus();
+      }
+    });
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.tald-nav-group')) {
+      closeAllMenus();
+    }
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      const activeTrigger = navTriggers.find((b) => b.getAttribute('aria-expanded') === 'true');
+      if (activeTrigger) {
+        closeAllMenus(activeTrigger);
+      }
+    }
+  });
+
+  const mobileNavDialog = document.getElementById('tald-mobile-nav-dialog');
+  if (mobileNavDialog) {
+    wireDialog(mobileNavDialog);
+    document.querySelectorAll('[data-tald-open-mobile-nav]').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        if (!mobileNavDialog.open) mobileNavDialog.showModal();
+      });
+    });
+    mobileNavDialog.addEventListener('click', (e) => {
+      if (e.target.closest('[data-tald-close-mobile-nav]')) {
+        mobileNavDialog.close();
+      }
+    });
+  }
 })();

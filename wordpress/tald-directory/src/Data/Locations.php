@@ -701,33 +701,178 @@ final class Locations
     }
 
     /**
-     * Returns published regional/state hub directories (auto-filtered so unbuilt hubs never 404).
+     * Returns ALL published regional/state hub directories.
+     * Combines curated ordering with automatic discovery of any future published `wp:tald/state-hub` page
+     * so newly added state/provincial hubs appear automatically in top nav, mobile drawer, /locations/, and footer.
      *
      * @return array<int, array<string, mixed>>
      */
     public static function stateHubs(): array
     {
+        static $cached = null;
+        if (is_array($cached)) {
+            return $cached;
+        }
+
         $defs = [
-            ['slug' => 'tennessee-truck-accident-lawyers', 'label' => 'Tennessee', 'code' => 'TN', 'country' => 'US', 'corridor' => 'I-40, I-65, I-24, I-75 & I-55'],
-            ['slug' => 'texas-truck-accident-lawyers', 'label' => 'Texas', 'code' => 'TX', 'country' => 'US', 'corridor' => 'I-10, I-20, I-35, I-45 & Permian Basin'],
-            ['slug' => 'california-truck-accident-lawyers', 'label' => 'California', 'code' => 'CA', 'country' => 'US', 'corridor' => 'I-5, CA-99, I-10, I-80 & Major Ports'],
-            ['slug' => 'florida-truck-accident-lawyers', 'label' => 'Florida', 'code' => 'FL', 'country' => 'US', 'corridor' => 'I-95, I-75, I-4 & I-10 Freight Corridors'],
-            ['slug' => 'georgia-truck-accident-lawyers', 'label' => 'Georgia', 'code' => 'GA', 'country' => 'US', 'corridor' => 'I-75, I-85, I-285, I-16 & Port of Savannah'],
-            ['slug' => 'pennsylvania-truck-accident-lawyers', 'label' => 'Pennsylvania', 'code' => 'PA', 'country' => 'US', 'corridor' => 'I-81, I-76 PA Turnpike, I-78 & I-95'],
-            ['slug' => 'ohio-truck-accident-lawyers', 'label' => 'Ohio', 'code' => 'OH', 'country' => 'US', 'corridor' => 'I-70, I-71, I-75 & I-80 Ohio Turnpike'],
-            ['slug' => 'new-york-state-truck-accident-lawyers', 'label' => 'New York State', 'code' => 'NY', 'country' => 'US', 'corridor' => 'I-95, I-90 NYS Thruway & Peace Bridge'],
-            ['slug' => 'canada-truck-accident-lawyers', 'label' => 'Canada & Cross-Border', 'code' => 'CA', 'country' => 'CA', 'corridor' => 'Hwy 401, QEW, Hwy 1, A-40 & US Borders'],
+            'tennessee-truck-accident-lawyers'      => ['label' => 'Tennessee', 'code' => 'TN', 'country' => 'US', 'corridor' => 'I-40, I-65, I-24, I-75 & I-55'],
+            'texas-truck-accident-lawyers'          => ['label' => 'Texas', 'code' => 'TX', 'country' => 'US', 'corridor' => 'I-10, I-20, I-35, I-45 & Permian Basin'],
+            'california-truck-accident-lawyers'     => ['label' => 'California', 'code' => 'CA', 'country' => 'US', 'corridor' => 'I-5, CA-99, I-10, I-80 & Major Ports'],
+            'florida-truck-accident-lawyers'        => ['label' => 'Florida', 'code' => 'FL', 'country' => 'US', 'corridor' => 'I-95, I-75, I-4 & I-10 Freight Corridors'],
+            'georgia-truck-accident-lawyers'        => ['label' => 'Georgia', 'code' => 'GA', 'country' => 'US', 'corridor' => 'I-75, I-85, I-285, I-16 & Port of Savannah'],
+            'pennsylvania-truck-accident-lawyers'   => ['label' => 'Pennsylvania', 'code' => 'PA', 'country' => 'US', 'corridor' => 'I-81, I-76 PA Turnpike, I-78 & I-95'],
+            'ohio-truck-accident-lawyers'           => ['label' => 'Ohio', 'code' => 'OH', 'country' => 'US', 'corridor' => 'I-70, I-71, I-75 & I-80 Ohio Turnpike'],
+            'new-york-state-truck-accident-lawyers' => ['label' => 'New York State', 'code' => 'NY', 'country' => 'US', 'corridor' => 'I-95, I-90 NYS Thruway & Peace Bridge'],
+            'canada-truck-accident-lawyers'         => ['label' => 'Canada & Cross-Border', 'code' => 'CA', 'country' => 'CA', 'corridor' => 'Hwy 401, QEW, Hwy 1, A-40 & US Borders'],
         ];
 
+        $pages = get_posts([
+            'post_type'      => 'page',
+            'post_status'    => 'publish',
+            'posts_per_page' => 200,
+            's'              => 'tald/state-hub',
+        ]);
+
+        $discovered = [];
+        foreach ($pages as $page) {
+            if (!$page instanceof \WP_Post || !str_contains($page->post_content, 'tald/state-hub')) {
+                continue;
+            }
+            $slug  = $page->post_name;
+            $attrs = [];
+            if (preg_match('/<!--\s*wp:tald\/state-hub\s+(\{.*?\})\s*\/-->/s', $page->post_content, $m)) {
+                $decoded = json_decode($m[1], true);
+                if (is_array($decoded)) {
+                    $attrs = $decoded;
+                }
+            }
+            $base = $defs[$slug] ?? [];
+            $code = strtoupper((string) ($attrs['state_code'] ?? $base['code'] ?? ''));
+            $isCa = ($slug === 'canada-truck-accident-lawyers') || (strtolower((string) ($attrs['state'] ?? '')) === 'canada');
+            $discovered[$slug] = [
+                'slug'     => $slug,
+                'label'    => (string) ($base['label'] ?? $attrs['state_label'] ?? $page->post_title),
+                'code'     => $code,
+                'country'  => $isCa ? 'CA' : (string) ($base['country'] ?? 'US'),
+                'corridor' => (string) ($base['corridor'] ?? $attrs['corridor'] ?? ''),
+                'url'      => get_permalink($page),
+            ];
+        }
+
+        // Preserve curated order first, then append any newly published future hubs alphabetically
         $live = [];
-        foreach ($defs as $hub) {
-            $page = get_page_by_path($hub['slug'], OBJECT, 'page');
-            if ($page instanceof \WP_Post && $page->post_status === 'publish') {
-                $hub['url'] = get_permalink($page);
-                $live[]     = $hub;
+        foreach (array_keys($defs) as $slug) {
+            if (isset($discovered[$slug])) {
+                $live[] = $discovered[$slug];
+                unset($discovered[$slug]);
             }
         }
-        return $live;
+        if (!empty($discovered)) {
+            usort($discovered, static fn(array $a, array $b): int => strcmp((string) $a['label'], (string) $b['label']));
+            foreach ($discovered as $extra) {
+                $live[] = $extra;
+            }
+        }
+
+        $cached = $live;
+        return $cached;
+    }
+
+    /**
+     * Returns ALL published city directory pages — combining registered Locations with
+     * automatic discovery of any future published `wp:tald/city-directory` page.
+     *
+     * @return array<int, array<string, mixed>>
+     */
+    public static function liveCityDirectories(): array
+    {
+        static $cached = null;
+        if (is_array($cached)) {
+            return $cached;
+        }
+
+        $bySlug = [];
+        foreach (self::all() as $loc) {
+            if (!empty($loc['hasLivePage']) && !empty($loc['url'])) {
+                $bySlug[(string) $loc['pageSlug']] = $loc;
+            }
+        }
+
+        $pages = get_posts([
+            'post_type'      => 'page',
+            'post_status'    => 'publish',
+            'posts_per_page' => 250,
+            's'              => 'tald/city-directory',
+        ]);
+
+        foreach ($pages as $page) {
+            if (!$page instanceof \WP_Post || !str_contains($page->post_content, 'tald/city-directory')) {
+                continue;
+            }
+            $slug = $page->post_name;
+            if (isset($bySlug[$slug])) {
+                continue;
+            }
+            $attrs = [];
+            if (preg_match('/<!--\s*wp:tald\/city-directory\s+(\{.*?\})\s*\/-->/s', $page->post_content, $m)) {
+                $decoded = json_decode($m[1], true);
+                if (is_array($decoded)) {
+                    $attrs = $decoded;
+                }
+            }
+            $label  = (string) ($attrs['city_label'] ?? $page->post_title);
+            $parts  = array_map('trim', explode(',', $label));
+            $city   = $parts[0] ?? $label;
+            $region = strtoupper($parts[1] ?? '');
+            $caProv = ['ON', 'QC', 'BC', 'AB', 'MB', 'SK', 'NS', 'NB', 'NL', 'PE'];
+            $bySlug[$slug] = [
+                'id'          => sanitize_title($slug),
+                'label'       => $label,
+                'city'        => $city,
+                'region'      => $region,
+                'country'     => in_array($region, $caProv, true) ? 'CA' : 'US',
+                'corridor'    => (string) ($attrs['corridor'] ?? ''),
+                'pageSlug'    => $slug,
+                'hasLivePage' => true,
+                'url'         => get_permalink($page),
+            ];
+        }
+
+        $cached = array_values($bySlug);
+        return $cached;
+    }
+
+    /**
+     * Returns live city directories whose state/country does not yet have a regional hub
+     * (e.g., Chicago IL, Newark NJ, Phoenix AZ, Charlotte NC, Indianapolis IN, Detroit MI).
+     *
+     * @return array<int, array<string, mixed>>
+     */
+    public static function standaloneCities(): array
+    {
+        $hubCodes = [];
+        $hasCaHub = false;
+        foreach (self::stateHubs() as $hub) {
+            if (($hub['country'] ?? 'US') === 'CA') {
+                $hasCaHub = true;
+            } elseif (!empty($hub['code'])) {
+                $hubCodes[strtoupper((string) $hub['code'])] = true;
+            }
+        }
+
+        $standalone = [];
+        foreach (self::liveCityDirectories() as $loc) {
+            $country = strtoupper((string) ($loc['country'] ?? 'US'));
+            $region  = strtoupper((string) ($loc['region'] ?? ''));
+            if ($country === 'CA' && $hasCaHub) {
+                continue;
+            }
+            if ($country === 'US' && isset($hubCodes[$region])) {
+                continue;
+            }
+            $standalone[] = $loc;
+        }
+        return $standalone;
     }
 
     /**

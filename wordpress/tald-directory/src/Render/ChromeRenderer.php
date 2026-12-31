@@ -21,10 +21,34 @@ final class ChromeRenderer
 
         $homeUrl      = home_url('/');
         $locUrl       = home_url('/locations/');
-        $tnUrl        = home_url('/tennessee-truck-accident-lawyers/');
-        $txUrl        = home_url('/texas-truck-accident-lawyers/');
-        $caUrl        = home_url('/canada-truck-accident-lawyers/');
         $guidesUrl    = home_url('/truck-accident-guides/');
+        $firmsUrl     = home_url('/for-law-firms/');
+        $reviewsUrl   = home_url((string) Settings::get('reviews_url', '/truck-accident-lawyers-reviews/'));
+        $privacyUrl   = home_url((string) Settings::get('privacy_url', '/privacy-policy-2/'));
+        $termsUrl     = home_url((string) Settings::get('terms_url', '/terms-of-service/'));
+        $cookieRaw    = (string) Settings::get('cookie_url', '/cookie-policy/');
+        if ($cookieRaw === '/elementor-597/') {
+            $cookieRaw = '/cookie-policy/';
+        }
+        $cookieUrl    = home_url($cookieRaw);
+
+        $hubs         = Locations::stateHubs();
+        $allLiveCities = Locations::liveCityDirectories();
+        $standalone   = Locations::standaloneCities();
+        $cityCount    = count($allLiveCities);
+        $hubCount     = count($hubs);
+
+        $recentGuides = get_posts([
+            'post_type'      => 'post',
+            'post_status'    => 'publish',
+            'posts_per_page' => 6,
+            'orderby'        => 'date',
+            'order'          => 'DESC',
+        ]);
+        $postCounts   = wp_count_posts('post');
+        $guideTotal   = isset($postCounts->publish) ? (int) $postCounts->publish : count($recentGuides);
+
+        $chevronSvg   = '<svg class="tald-nav-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
 
         ob_start();
         ?>
@@ -36,16 +60,102 @@ final class ChromeRenderer
                     </span>
                     <span class="tald-brand__text">
                         <span class="tald-brand__name">Truck Accident Lawyers</span>
-                        <span class="tald-brand__sub">Verified Directory · US &amp; North America</span>
+                        <span class="tald-brand__sub">Verified Directory · US &amp; Canada</span>
                     </span>
                 </a>
 
                 <nav class="tald-nav" aria-label="Primary navigation">
-                    <a href="<?php echo esc_url($locUrl); ?>">Locations</a>
-                    <a href="<?php echo esc_url($tnUrl); ?>">Tennessee</a>
-                    <a href="<?php echo esc_url($txUrl); ?>">Texas</a>
-                    <a href="<?php echo esc_url($caUrl); ?>">Canada</a>
-                    <a href="<?php echo esc_url($guidesUrl); ?>">Guides</a>
+                    <!-- Dynamic Locations Mega-Menu (scales automatically with all future hubs & corridors) -->
+                    <div class="tald-nav-group">
+                        <button
+                            type="button"
+                            class="tald-nav-trigger"
+                            data-tald-menu-trigger="tald-menu-locations"
+                            aria-expanded="false"
+                            aria-controls="tald-menu-locations"
+                        >
+                            Locations <?php echo $chevronSvg; ?>
+                        </button>
+                        <div id="tald-menu-locations" class="tald-nav-dropdown tald-nav-dropdown--wide" hidden>
+                            <div class="tald-nav-dropdown__cols">
+                                <div>
+                                    <p class="tald-nav-dropdown__heading">Regional &amp; State Hubs (<?php echo (int) $hubCount; ?>)</p>
+                                    <ul class="tald-nav-dropdown__list tald-nav-dropdown__list--two">
+                                        <?php foreach ($hubs as $hub) : ?>
+                                            <li>
+                                                <a href="<?php echo esc_url((string) $hub['url']); ?>">
+                                                    <strong><?php echo esc_html((string) $hub['label']); ?></strong>
+                                                    <?php if (!empty($hub['corridor'])) : ?>
+                                                        <span><?php echo esc_html((string) $hub['corridor']); ?></span>
+                                                    <?php endif; ?>
+                                                </a>
+                                            </li>
+                                        <?php endforeach; ?>
+                                    </ul>
+                                </div>
+
+                                <?php if (!empty($standalone)) : ?>
+                                    <div class="tald-nav-dropdown__aside">
+                                        <p class="tald-nav-dropdown__heading">Major Metro Corridors</p>
+                                        <ul class="tald-nav-dropdown__list">
+                                            <?php foreach ($standalone as $city) : ?>
+                                                <li>
+                                                    <a href="<?php echo esc_url((string) $city['url']); ?>">
+                                                        <strong><?php echo esc_html((string) $city['label']); ?></strong>
+                                                    </a>
+                                                </li>
+                                            <?php endforeach; ?>
+                                        </ul>
+                                    </div>
+                                <?php endif; ?>
+                            </div>
+
+                            <div class="tald-nav-dropdown__footer">
+                                <a href="<?php echo esc_url($locUrl); ?>" class="tald-nav-dropdown__all">
+                                    Browse all <?php echo (int) $cityCount; ?> city directories &amp; <?php echo (int) $hubCount; ?> hubs →
+                                </a>
+                                <a href="<?php echo esc_url($homeUrl . '#directory'); ?>" class="tald-nav-dropdown__sub">
+                                    Search by ZIP / GPS
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Dynamic Legal Guides Dropdown (auto-updates as new guides are published) -->
+                    <div class="tald-nav-group">
+                        <button
+                            type="button"
+                            class="tald-nav-trigger"
+                            data-tald-menu-trigger="tald-menu-guides"
+                            aria-expanded="false"
+                            aria-controls="tald-menu-guides"
+                        >
+                            Legal Guides <?php echo $chevronSvg; ?>
+                        </button>
+                        <div id="tald-menu-guides" class="tald-nav-dropdown tald-nav-dropdown--guides" hidden>
+                            <p class="tald-nav-dropdown__heading">Featured Trucking Legal Guides</p>
+                            <ul class="tald-nav-dropdown__list">
+                                <?php foreach ($recentGuides as $g) : ?>
+                                    <li>
+                                        <a href="<?php echo esc_url(get_permalink($g)); ?>">
+                                            <strong><?php echo esc_html(get_the_title($g)); ?></strong>
+                                        </a>
+                                    </li>
+                                <?php endforeach; ?>
+                            </ul>
+                            <div class="tald-nav-dropdown__footer">
+                                <a href="<?php echo esc_url($guidesUrl); ?>" class="tald-nav-dropdown__all">
+                                    View all <?php echo (int) $guideTotal; ?> legal guides →
+                                </a>
+                                <a href="<?php echo esc_url($homeUrl . '#evidence'); ?>" class="tald-nav-dropdown__sub">
+                                    72-Hour Evidence Checklist
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <a href="<?php echo esc_url($reviewsUrl); ?>">Reviews</a>
+                    <a href="<?php echo esc_url($firmsUrl); ?>">For Law Firms</a>
                 </nav>
 
                 <div class="tald-header__actions">
@@ -56,9 +166,77 @@ final class ChromeRenderer
                     <button type="button" class="tald-btn tald-btn--primary tald-btn--sm" data-tald-open-intake>
                         Free Case Review
                     </button>
+                    <button
+                        type="button"
+                        class="tald-menu-toggle"
+                        data-tald-open-mobile-nav
+                        aria-label="Open navigation menu"
+                        aria-controls="tald-mobile-nav-dialog"
+                    >
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
+                        <span>Menu</span>
+                    </button>
                 </div>
             </div>
         </header>
+
+        <!-- Accessible Native <dialog> Mobile Navigation Drawer (100% parity with desktop mega-menu) -->
+        <dialog id="tald-mobile-nav-dialog" class="tald-nav-drawer" closedby="any" aria-labelledby="tald-mobile-nav-title">
+            <div class="tald-nav-drawer__head">
+                <strong id="tald-mobile-nav-title">Directory Navigation</strong>
+                <button type="button" class="tald-dialog__close" data-tald-close-dialog aria-label="Close navigation menu">
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+                </button>
+            </div>
+            <div class="tald-nav-drawer__body">
+                <div class="tald-nav-drawer__quick">
+                    <a href="<?php echo esc_url($homeUrl); ?>">Directory Home</a>
+                    <a href="<?php echo esc_url($locUrl); ?>">All Locations (<?php echo (int) $cityCount; ?> Cities)</a>
+                    <a href="<?php echo esc_url($guidesUrl); ?>">All Legal Guides (<?php echo (int) $guideTotal; ?>)</a>
+                    <a href="<?php echo esc_url($reviewsUrl); ?>">Leave a Lawyer Review</a>
+                    <a href="<?php echo esc_url($firmsUrl); ?>">For Law Firms (Verify / Sponsor)</a>
+                </div>
+
+                <details class="tald-nav-drawer__section" open>
+                    <summary>Regional &amp; State Hubs (<?php echo (int) $hubCount; ?>)</summary>
+                    <ul>
+                        <?php foreach ($hubs as $hub) : ?>
+                            <li><a href="<?php echo esc_url((string) $hub['url']); ?>"><?php echo esc_html((string) $hub['label']); ?></a></li>
+                        <?php endforeach; ?>
+                    </ul>
+                </details>
+
+                <?php if (!empty($standalone)) : ?>
+                    <details class="tald-nav-drawer__section">
+                        <summary>Major Metro Corridors (<?php echo count($standalone); ?>)</summary>
+                        <ul>
+                            <?php foreach ($standalone as $city) : ?>
+                                <li><a href="<?php echo esc_url((string) $city['url']); ?>"><?php echo esc_html((string) $city['label']); ?></a></li>
+                            <?php endforeach; ?>
+                        </ul>
+                    </details>
+                <?php endif; ?>
+
+                <details class="tald-nav-drawer__section">
+                    <summary>Recent Legal Guides</summary>
+                    <ul>
+                        <?php foreach ($recentGuides as $g) : ?>
+                            <li><a href="<?php echo esc_url(get_permalink($g)); ?>"><?php echo esc_html(get_the_title($g)); ?></a></li>
+                        <?php endforeach; ?>
+                    </ul>
+                </details>
+
+                <div class="tald-nav-drawer__legal">
+                    <a href="<?php echo esc_url($privacyUrl); ?>">Privacy Policy</a>
+                    <a href="<?php echo esc_url($termsUrl); ?>">Terms</a>
+                    <a href="<?php echo esc_url($cookieUrl); ?>">Cookie Policy</a>
+                </div>
+
+                <button type="button" class="tald-btn tald-btn--primary" style="width:100%;" data-tald-open-intake data-tald-close-mobile-nav>
+                    Request Free Case Review
+                </button>
+            </div>
+        </dialog>
         <?php
         return (string) ob_get_clean();
     }

@@ -808,8 +808,7 @@ final class DirectoryRenderer
     public static function renderLocationsIndex(array $atts = []): string
     {
         $hubs       = Locations::stateHubs();
-        $allLocs    = Locations::all();
-        $liveCities = array_values(array_filter($allLocs, static fn(array $l): bool => !empty($l['hasLivePage']) && !empty($l['url'])));
+        $liveCities = Locations::liveCityDirectories();
         $usCities   = array_values(array_filter($liveCities, static fn(array $l): bool => ($l['country'] ?? 'US') === 'US'));
         $caCities   = array_values(array_filter($liveCities, static fn(array $l): bool => ($l['country'] ?? 'US') === 'CA'));
 
