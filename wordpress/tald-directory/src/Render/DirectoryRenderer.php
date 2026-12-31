@@ -1128,7 +1128,7 @@ final class DirectoryRenderer
                         Request a free case review
                     </h2>
                     <p class="tald-dialog__subtitle" data-tald-intake-subtitle>
-                        3 quick fields — your selected corridor and counsel carry over automatically.
+                        Confidential · 3 quick fields
                     </p>
                 </div>
                 <button type="button" class="tald-dialog__close" data-tald-close-dialog aria-label="Close case review dialog">
@@ -1178,8 +1178,13 @@ final class DirectoryRenderer
 
                     <!-- Field 1: Full Name -->
                     <div class="tald-field">
-                        <label for="tald-name">Full name</label>
-                        <span id="tald-name-hint" class="tald-field-hint">So counsel knows who to ask for when reaching out.</span>
+                        <div class="tald-field__head">
+                            <label for="tald-name">Full name</label>
+                            <span class="tald-tip">
+                                <button type="button" class="tald-tip__btn" data-tald-tip-btn aria-expanded="false" aria-describedby="tald-name-hint" aria-label="About full name">?</button>
+                                <span id="tald-name-hint" role="tooltip" class="tald-tip__bubble">So counsel knows who to ask for when reaching out.</span>
+                            </span>
+                        </div>
                         <input
                             id="tald-name"
                             name="name"
@@ -1187,6 +1192,7 @@ final class DirectoryRenderer
                             required
                             minlength="2"
                             autocomplete="name"
+                            placeholder="Your full name"
                             aria-describedby="tald-name-hint"
                         >
                         <div id="tald-name-error" class="tald-field-error" hidden></div>
@@ -1194,8 +1200,13 @@ final class DirectoryRenderer
 
                     <!-- Field 2: Phone Number -->
                     <div class="tald-field">
-                        <label for="tald-phone">Phone number</label>
-                        <span id="tald-phone-hint" class="tald-field-hint">10-digit US or Canadian number for a confidential callback.</span>
+                        <div class="tald-field__head">
+                            <label for="tald-phone">Phone number</label>
+                            <span class="tald-tip">
+                                <button type="button" class="tald-tip__btn" data-tald-tip-btn aria-expanded="false" aria-describedby="tald-phone-hint" aria-label="About phone number">?</button>
+                                <span id="tald-phone-hint" role="tooltip" class="tald-tip__bubble">10-digit US or Canadian number for a confidential callback.</span>
+                            </span>
+                        </div>
                         <input
                             id="tald-phone"
                             name="phone"
@@ -1211,8 +1222,13 @@ final class DirectoryRenderer
 
                     <!-- Field 3: Brief Note (Optional with 1-tap chips) -->
                     <div class="tald-field">
-                        <label for="tald-desc">Brief note on what happened (optional)</label>
-                        <span id="tald-desc-hint" class="tald-field-hint">A sentence or tap a quick prompt — you can share full details on the call.</span>
+                        <div class="tald-field__head">
+                            <label for="tald-desc">Brief note <span class="tald-field__opt">(optional)</span></label>
+                            <span class="tald-tip">
+                                <button type="button" class="tald-tip__btn" data-tald-tip-btn aria-expanded="false" aria-describedby="tald-desc-hint" aria-label="About brief note">?</button>
+                                <span id="tald-desc-hint" role="tooltip" class="tald-tip__bubble">A short sentence or quick tag is plenty — you can share full details later.</span>
+                            </span>
+                        </div>
                         <textarea
                             id="tald-desc"
                             name="description"
@@ -1221,9 +1237,9 @@ final class DirectoryRenderer
                             aria-describedby="tald-desc-hint"
                         ></textarea>
                         <div class="tald-quick-tags" aria-label="Quick incident phrases">
-                            <button type="button" class="tald-quick-tag-btn" data-tald-prompt="Highway collision with semi-truck">+ Highway semi-truck collision</button>
-                            <button type="button" class="tald-quick-tag-btn" data-tald-prompt="Rear-ended by commercial tractor-trailer">+ Rear-ended by tractor-trailer</button>
-                            <button type="button" class="tald-quick-tag-btn" data-tald-prompt="Injuries / ER visit">+ Injuries / ER visit</button>
+                            <button type="button" class="tald-quick-tag-btn" data-tald-prompt="Highway collision with semi-truck">+ Semi-truck collision</button>
+                            <button type="button" class="tald-quick-tag-btn" data-tald-prompt="Rear-ended by commercial tractor-trailer">+ Rear-ended by rig</button>
+                            <button type="button" class="tald-quick-tag-btn" data-tald-prompt="Injuries / ER visit">+ Injuries / ER</button>
                             <button type="button" class="tald-quick-tag-btn" data-tald-prompt="Interstate or out-of-state carrier">+ Out-of-state carrier</button>
                         </div>
                     </div>

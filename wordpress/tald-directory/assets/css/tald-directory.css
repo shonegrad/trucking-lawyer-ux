@@ -31,6 +31,11 @@
   --tald-font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
   --tald-font-serif: 'Newsreader', Georgia, 'Times New Roman', serif;
 
+  --tald-text-xs: 0.75rem;
+  --tald-text-sm: 0.875rem;
+  --tald-text-base: 1rem;
+  --tald-text-lg: 1.125rem;
+
   --tald-radius-sm: 6px;
   --tald-radius-md: 10px;
   --tald-radius-lg: 14px;
@@ -76,15 +81,12 @@ body.tald-body {
   height: auto;
 }
 
-.tald-body button,
-.tald-body input,
-.tald-body select,
-.tald-body textarea {
+:where(.tald-body) :where(button, input, select, textarea) {
   font: inherit;
   color: inherit;
 }
 
-.tald-body a {
+:where(.tald-body) a {
   color: var(--tald-accent);
   text-underline-offset: 3px;
 }
@@ -202,29 +204,31 @@ body.admin-bar .tald-header {
   gap: 6px;
 }
 
-.tald-nav > a,
-.tald-nav-trigger {
+body.tald-body .tald-nav > a,
+body.tald-body .tald-nav .tald-nav-trigger {
   display: inline-flex;
   align-items: center;
   gap: 5px;
   min-height: 40px;
-  padding: 6px 11px;
+  padding: 6px 12px;
   border-radius: var(--tald-radius-sm);
   border: 1px solid transparent;
   background: transparent;
   color: var(--tald-ink-secondary);
   text-decoration: none;
-  font-family: inherit;
-  font-size: 0.875rem;
+  font-family: var(--tald-font-sans);
+  font-size: var(--tald-text-sm);
   font-weight: 500;
+  line-height: 1.25;
+  letter-spacing: -0.005em;
   white-space: nowrap;
   cursor: pointer;
   transition: background-color 0.15s ease, color 0.15s ease;
 }
 
-.tald-nav > a:hover,
-.tald-nav-trigger:hover,
-.tald-nav-trigger[aria-expanded='true'] {
+body.tald-body .tald-nav > a:hover,
+body.tald-body .tald-nav .tald-nav-trigger:hover,
+body.tald-body .tald-nav .tald-nav-trigger[aria-expanded='true'] {
   color: var(--tald-ink-primary);
   background: var(--tald-bg-subtle);
   text-decoration: none;
@@ -2006,13 +2010,88 @@ dialog.tald-dialog::backdrop {
 
 .tald-field {
   display: grid;
-  gap: 4px;
+  gap: 6px;
+}
+
+.tald-field__head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
 }
 
 .tald-field label {
-  font-size: 0.9rem;
+  font-size: var(--tald-text-sm);
   font-weight: 600;
+  line-height: 1.3;
   color: var(--tald-ink-primary);
+}
+
+.tald-field__opt {
+  font-weight: 400;
+  color: var(--tald-ink-muted);
+}
+
+/* Compact accessible field info tooltip (hidden until hover, focus, or click) */
+.tald-tip {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.tald-tip__btn {
+  display: inline-grid;
+  place-items: center;
+  width: 20px;
+  height: 20px;
+  padding: 0;
+  border-radius: 50%;
+  border: 1px solid var(--tald-border-strong);
+  background: var(--tald-bg-canvas);
+  color: var(--tald-ink-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+}
+
+.tald-tip__btn:hover,
+.tald-tip__btn:focus-visible,
+.tald-tip__btn[aria-expanded='true'] {
+  border-color: var(--tald-accent);
+  background: var(--tald-accent-soft);
+  color: var(--tald-accent);
+}
+
+.tald-tip__bubble {
+  position: absolute;
+  left: 0;
+  top: calc(100% + 6px);
+  z-index: 80;
+  width: max-content;
+  max-width: min(260px, 70vw);
+  padding: 8px 11px;
+  border-radius: var(--tald-radius-sm);
+  background: var(--tald-ink-primary);
+  color: #ffffff;
+  font-size: var(--tald-text-xs);
+  font-weight: 400;
+  line-height: 1.45;
+  box-shadow: var(--tald-shadow-md);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(-4px);
+  transition: opacity 0.14s ease, transform 0.14s ease, visibility 0.14s ease;
+}
+
+.tald-tip:hover .tald-tip__bubble,
+.tald-tip:focus-within .tald-tip__bubble,
+.tald-tip.is-open .tald-tip__bubble {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
 }
 
 .tald-field-hint {

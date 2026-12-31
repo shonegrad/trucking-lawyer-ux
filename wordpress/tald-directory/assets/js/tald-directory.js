@@ -671,7 +671,7 @@
     if (intakeForm) intakeForm.hidden = false;
     if (intakeSuccess) intakeSuccess.hidden = true;
     if (intakeTitle) intakeTitle.textContent = 'Request a free case review';
-    if (intakeSubtitle) intakeSubtitle.textContent = '3 quick fields — your selected corridor and counsel carry over automatically.';
+    if (intakeSubtitle) intakeSubtitle.textContent = 'Confidential · 3 quick fields';
     if (serverErr) {
       serverErr.hidden = true;
       serverErr.textContent = '';
@@ -1120,4 +1120,35 @@
       }
     });
   }
+
+  /* ---------------------------------------------------------
+     Accessible Click / Escape Field Info Tooltips (Intake Modal)
+     --------------------------------------------------------- */
+  const tipBtns = Array.from(document.querySelectorAll('[data-tald-tip-btn]'));
+  const closeAllTips = () => {
+    tipBtns.forEach((b) => {
+      b.setAttribute('aria-expanded', 'false');
+      b.closest('.tald-tip')?.classList.remove('is-open');
+    });
+  };
+
+  tipBtns.forEach((btn) => {
+    btn.addEventListener('click', (e) => {
+      e.preventDefault();
+      e.stopPropagation();
+      const wrap = btn.closest('.tald-tip');
+      const willOpen = btn.getAttribute('aria-expanded') !== 'true';
+      closeAllTips();
+      if (willOpen && wrap) {
+        btn.setAttribute('aria-expanded', 'true');
+        wrap.classList.add('is-open');
+      }
+    });
+  });
+
+  document.addEventListener('click', (e) => {
+    if (!e.target.closest('.tald-tip')) {
+      closeAllTips();
+    }
+  });
 })();
