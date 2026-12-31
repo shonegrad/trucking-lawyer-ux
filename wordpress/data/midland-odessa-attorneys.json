@@ -1,0 +1,87 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Texas", "slug": "texas", "code": "TX" },
+  "city": {
+    "name": "Midland–Odessa",
+    "slug": "midland-odessa",
+    "label": "Midland–Odessa, TX",
+    "page_slug": "midland-odessa-truck-accident-lawyers",
+    "page_title": "Best Oilfield & Truck Accident Lawyers in Midland–Odessa, TX",
+    "corridor": "I-20 / US-285 / TX-302 Permian Basin Oilfield Corridor",
+    "deadline_note": "Permian Basin crashes involving frac-sand haulers, water trucks, and crude tankers on I-20 and US-285 involve rapid corporate defense response. Texas generally allows 2 years to file, but electronic truck logs and oilfield dispatch records must be preserved immediately."
+  },
+  "attorneys": [
+    {
+      "slug": "kevin-glasheen-midland-odessa",
+      "name": "Kevin Glasheen",
+      "firm": "Glasheen, Valles & Inderman, L.L.P.",
+      "credentials": "J.D. · Double TBLS Board Certified",
+      "years": 38,
+      "bar": "State Bar of Texas (1988)|New Mexico|Colorado|U.S. Supreme Court|5th Circuit",
+      "highlights": "Board Certified in both Personal Injury Trial Law & Civil Trial Law (TBLS)|Decades of West Texas and Permian Basin oilfield truck, 18-wheeler, and crossing litigation",
+      "memberships": "Texas Board of Legal Specialization (TBLS)|Martindale-Hubbell AV Preeminent|Texas Super Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Midland–Odessa / West Texas",
+      "hue": "#0F4C5C",
+      "bio": "Kevin Glasheen is a senior partner at Glasheen, Valles & Inderman, L.L.P., serving Midland, Odessa, and the Permian Basin. Dual Board Certified in Personal Injury Trial Law and Civil Trial Law by the Texas Board of Legal Specialization and licensed in Texas, New Mexico, and Colorado, he handles catastrophic oilfield truck and 18-wheeler litigation."
+    },
+    {
+      "slug": "gregory-allen-midland-odessa",
+      "name": "Gregory Allen",
+      "firm": "Hanna Allen, PLLC",
+      "credentials": "J.D. · TBLS Board Certified",
+      "years": 25,
+      "bar": "State Bar of Texas|Colorado",
+      "highlights": "Board Certified in Personal Injury Trial Law (TBLS) with dedicated Midland and Odessa offices|Focuses directly on Permian Basin oilfield rig trucks, water haulers, and fatigued-driver 18-wheeler wrecks",
+      "memberships": "Texas Board of Legal Specialization (TBLS)|Million Dollar Advocates Forum",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Odessa & Midland, TX",
+      "hue": "#1E3A5F",
+      "bio": "Gregory Allen is a founding partner at Hanna Allen, PLLC with offices in Odessa and Midland. Board Certified in Personal Injury Trial Law by the Texas Board of Legal Specialization, he focuses on representing West Texas workers and motorists injured in Permian Basin oilfield truck collisions and commercial carrier negligence cases."
+    },
+    {
+      "slug": "richard-hardy-midland-odessa",
+      "name": "Richard Hardy",
+      "firm": "Fadduol, Cluff, Hardy & Conaway, P.C.",
+      "credentials": "J.D. · Partner",
+      "years": 27,
+      "bar": "State Bar of Texas (#24012053, 1999)|New Mexico|U.S. District Courts",
+      "highlights": "Partner at a long-standing Odessa–Midland trial firm handling oilfield and commercial trucking litigation|Dual-licensed across the Texas–New Mexico Permian Basin (Odessa, Midland, Hobbs)",
+      "memberships": "Texas Trial Lawyers Association|Permian Basin Plaintiff Trial Counsel",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "Odessa, TX",
+      "hue": "#2B4C3F",
+      "bio": "Richard Hardy is a partner at Fadduol, Cluff, Hardy & Conaway, P.C., a West Texas plaintiff trial firm with offices in Odessa and New Mexico. Licensed in Texas since 1999 (State Bar #24012053) and New Mexico after graduating from Texas Tech University School of Law, he represents victims of catastrophic oilfield and commercial truck crashes across the Permian Basin."
+    },
+    {
+      "slug": "todd-clement-midland-odessa",
+      "name": "Todd Clement",
+      "firm": "Clement + Speer",
+      "credentials": "J.D. · Trial Attorney",
+      "years": 40,
+      "bar": "State Bar of Texas (1986)|Northern & Eastern Districts of Texas",
+      "highlights": "Former Supreme Court of Texas clerk focused on commercial truck wrecks and distracted-driving (DWD) litigation|Named to Texas Super Lawyers Top 100 and recipient of the Texas Watch Champion of Justice award",
+      "memberships": "Texas Super Lawyers Top 100|Texas Trial Lawyers Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations"],
+      "office_address": "West Texas & Statewide TX",
+      "hue": "#334155",
+      "bio": "Todd Clement graduated third in his class from Texas Tech University School of Law in 1986, clerked for the Supreme Court of Texas, and has dedicated his practice exclusively to injured plaintiffs since 1995. Recognized nationally for commercial trucking and distracted-driving crash litigation, he handles severe highway and oilfield truck cases across Texas."
+    },
+    {
+      "slug": "brian-chavez-midland-odessa",
+      "name": "Brian Chavez",
+      "firm": "The Chavez Law Firm",
+      "credentials": "J.D. · Local Trial Attorney",
+      "years": 30,
+      "bar": "State Bar of Texas (1996)|Texas State & Federal Courts",
+      "highlights": "Odessa native (Harvard B.A., Texas Tech Law J.D.) litigating severe personal injury and oilfield truck claims locally|Deep courtroom familiarity with Ector and Midland County venues",
+      "memberships": "State Bar of Texas|Ector County Local Trial Bar",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "Odessa, TX",
+      "hue": "#5C3A21",
+      "bio": "Brian Chavez practices in Odessa with The Chavez Law Firm after earning his undergraduate degree cum laude from Harvard University and his J.D. from Texas Tech University School of Law in 1996. Deeply rooted in Odessa and Ector County, he represents local motorists and energy-sector workers in serious commercial truck and oilfield injury litigation."
+    }
+  ]
+}

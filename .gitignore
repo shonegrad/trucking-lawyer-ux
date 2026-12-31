@@ -1,5 +1,7 @@
 node_modules/
 dist/
+wordpress/dist/
+backups/
 .DS_Store
 playwright-report/
 test-results/

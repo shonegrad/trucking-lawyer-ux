@@ -1,0 +1,90 @@
+{
+  "country": { "name": "Canada", "slug": "canada", "code": "CA" },
+  "region": { "name": "British Columbia", "slug": "british-columbia", "code": "BC" },
+  "city": {
+    "name": "Vancouver",
+    "slug": "vancouver",
+    "label": "Vancouver, BC",
+    "page_slug": "vancouver-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Vancouver, BC",
+    "corridor": "Highway 1 / Port of Vancouver / I-5 Cross-Border Corridor",
+    "deadline_note": "British Columbia’s Enhanced Care (no-fault) rules restrict most local auto lawsuits, but exceptions apply for out-of-province / US-domiciled commercial carriers, defective vehicle/part manufacturers, or criminal driving convictions—confirm your tort options within BC’s 2-year limitation period."
+  },
+  "attorneys": [
+    {
+      "slug": "anthony-vecchio-vancouver",
+      "name": "Anthony A. Vecchio, K.C.",
+      "firm": "Slater Vecchio LLP",
+      "credentials": "LL.B., K.C. · Founding Partner",
+      "years": 35,
+      "bar": "Law Society of British Columbia · King’s Counsel",
+      "highlights": "Past President & Governor of the Trial Lawyers Association of BC (TLABC) & former State Delegate for the AAJ|Fellow of the International Academy of Trial Lawyers handling catastrophic TBI, spinal, and cross-border truck crashes",
+      "memberships": "Past President, Trial Lawyers Association of BC (TLABC)|Fellow, International Academy of Trial Lawyers (IATL)|International Society of Barristers",
+      "specialties": ["18-Wheeler & Highway Crashes", "Cross-Border Freight", "Wrongful Death"],
+      "cross_border": true,
+      "office_address": "Vancouver, BC",
+      "hue": "#0F4C5C",
+      "bio": "Anthony A. Vecchio, K.C. is a founding partner of Slater Vecchio LLP in Vancouver, focusing on traumatic brain injury, spinal cord trauma, and complex cross-border commercial vehicle litigation. Appointed King’s Counsel and Past President of the Trial Lawyers Association of British Columbia, he has also served as a State Delegate for the American Association for Justice."
+    },
+    {
+      "slug": "michael-slater-vancouver",
+      "name": "Michael J. Slater, K.C.",
+      "firm": "Slater Vecchio LLP",
+      "credentials": "LL.B., K.C. · Founding Partner",
+      "years": 35,
+      "bar": "Law Society of British Columbia · King’s Counsel",
+      "highlights": "Multiple-time Best Lawyers Vancouver Personal Injury Lawyer of the Year & recipient of the TLABC Bar Award|Specializes in severe traumatic brain injury, spinal cord injury, and high-stakes commercial crash claims",
+      "memberships": "Trial Lawyers Association of BC (TLABC) Bar Award|Best Lawyers Vancouver Lawyer of the Year|King’s Counsel (BC)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Cross-Border Freight", "Wrongful Death"],
+      "cross_border": true,
+      "office_address": "Vancouver, BC",
+      "hue": "#1E3A5F",
+      "bio": "Michael J. Slater, K.C. co-founded Slater Vecchio LLP in Vancouver and has been repeatedly named Vancouver Personal Injury Lawyer of the Year by Best Lawyers. Appointed King’s Counsel and recipient of the TLABC Bar Award, he represents catastrophically injured clients in complex Highway 1, port drayage, and cross-border commercial vehicle collisions."
+    },
+    {
+      "slug": "marc-kazimirski-vancouver",
+      "name": "Marc Kazimirski, K.C.",
+      "firm": "KazLaw Injury Lawyers",
+      "credentials": "LL.B., K.C. · Founder & Managing Partner",
+      "years": 25,
+      "bar": "Law Society of British Columbia · King’s Counsel",
+      "highlights": "Past President of the Trial Lawyers Association of British Columbia (TLABC) & UBC Faculty of Law Adjunct Professor|Plaintiff-only boutique dedicated to catastrophic orthopedic, brain injury, and commercial vehicle claims",
+      "memberships": "Past President, Trial Lawyers Association of BC (TLABC)|King’s Counsel (BC)|UBC Faculty of Law Adjunct Professor",
+      "specialties": ["18-Wheeler & Highway Crashes", "Cross-Border Freight", "Wrongful Death"],
+      "cross_border": true,
+      "office_address": "Vancouver, BC",
+      "hue": "#2B4C3F",
+      "bio": "Marc Kazimirski, K.C. is the founder and managing partner of KazLaw Injury Lawyers, a strictly plaintiff-only personal injury firm in Vancouver. Appointed King’s Counsel, Past President of the Trial Lawyers Association of BC, and adjunct professor at UBC Faculty of Law, he focuses on severe trauma, brain injuries, and complex tort exceptions."
+    },
+    {
+      "slug": "scott-stanley-vancouver",
+      "name": "J. Scott Stanley",
+      "firm": "Murphy Battista LLP",
+      "credentials": "LL.B. · Senior Partner",
+      "years": 25,
+      "bar": "Law Society of British Columbia",
+      "highlights": "Senior trial partner at Murphy Battista LLP (est. 1982), ranked among Canada’s top personal injury boutiques|Handles high-value catastrophic orthopedic, brain injury, wrongful death, and commercial vehicle claims",
+      "memberships": "Trial Lawyers Association of BC (TLABC)|Canadian Lawyer Top Personal Injury Boutiques",
+      "specialties": ["18-Wheeler & Highway Crashes", "Cross-Border Freight", "Wrongful Death"],
+      "cross_border": true,
+      "office_address": "Vancouver, BC",
+      "hue": "#334155",
+      "bio": "J. Scott Stanley is a senior trial partner at Murphy Battista LLP in Vancouver, a Western Canadian personal injury boutique founded in 1982. He represents clients suffering catastrophic brain, spinal, and orthopedic injuries in complex commercial vehicle, highway, and cross-border negligence cases."
+    },
+    {
+      "slug": "paul-warnett-vancouver",
+      "name": "Paul Warnett",
+      "firm": "Warnett Hallen LLP",
+      "credentials": "LL.B. · Partner",
+      "years": 20,
+      "bar": "Law Society of British Columbia · BC Supreme Court & Court of Appeal",
+      "highlights": "Trial lawyer appearing before the BC Supreme Court and Court of Appeal for life-altering trauma & spinal claims|Active TLABC member and lecturer for the Continuing Legal Education Society of BC (CLEBC)",
+      "memberships": "Trial Lawyers Association of BC (TLABC)|Continuing Legal Education Society of BC (CLEBC) Lecturer",
+      "specialties": ["18-Wheeler & Highway Crashes", "Cross-Border Freight"],
+      "cross_border": true,
+      "office_address": "Vancouver, BC",
+      "hue": "#5C3A21",
+      "bio": "Paul Warnett is a founding partner of Warnett Hallen LLP in Vancouver, appearing before the BC Supreme Court and Court of Appeal on behalf of injured plaintiffs. An active TLABC member and CLEBC lecturer on trial preparation and damages, he focuses on serious motor vehicle, commercial carrier, and catastrophic injury litigation."
+    }
+  ]
+}

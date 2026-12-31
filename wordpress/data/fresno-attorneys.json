@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "California", "slug": "california", "code": "CA" },
+  "city": {
+    "name": "Fresno",
+    "slug": "fresno",
+    "label": "Fresno & Central Valley, CA",
+    "page_slug": "fresno-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Fresno & Central Valley, CA",
+    "corridor": "CA-99 / I-5 Central Valley Agricultural & Logistics Freight Spine",
+    "deadline_note": "Highway 99 and I-5 through Fresno and Bakersfield carry heavy agricultural and interstate freight traffic. California enforces a 2-year personal injury deadline (Cal. Civ. Proc. Code § 335.1), or 6 months for government-entity claims—act fast to preserve ELD and ECM black-box data."
+  },
+  "attorneys": [
+    {
+      "slug": "jason-helsel-fresno",
+      "name": "Jason A. Helsel",
+      "firm": "Fowler | Helsel | Vogt",
+      "credentials": "J.D. · Trial Partner",
+      "years": 25,
+      "bar": "State Bar of California (#214992)",
+      "highlights": "Multiple Fresno County Verdict of the Month honors in plaintiff catastrophic injury trials|Focuses on independent crash-scene reconstruction and FMCSA/state trucking compliance along CA-99 and I-5",
+      "memberships": "Consumer Attorneys of California (CAOC)|Fresno County Trial Lawyers Association|Gerry Spence Trial Lawyers College Graduate",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "1705 L Street, Fresno, CA 93721",
+      "hue": "#0F4C5C",
+      "bio": "Jason A. Helsel is a plaintiff trial partner at Fowler | Helsel | Vogt in Fresno representing victims of commercial tractor-trailer crashes, catastrophic injuries, and wrongful death across the Central Valley. Admitted to the State Bar of California in 2001, his firm maintains offices in Fresno and Bakersfield with bilingual English and Spanish client support."
+    },
+    {
+      "slug": "warren-paboojian-fresno",
+      "name": "Warren R. Paboojian",
+      "firm": "Paboojian & Bell, Inc.",
+      "credentials": "J.D. · Cal-ABOTA Trial Lawyer of the Year",
+      "years": 38,
+      "bar": "State Bar of California (#128462)",
+      "highlights": "Named Cal-ABOTA Trial Lawyer of the Year (2017) and CAOC Consumer Attorney of the Year (2008)|Litigated dozens of civil jury trials to verdict with multi-million-dollar recoveries in catastrophic trucking cases*",
+      "memberships": "American Board of Trial Advocates (ABOTA)|Consumer Attorneys of California (CAOC)|Fresno County Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English, Spanish",
+      "office_address": "720 W. Alluvial Avenue, Fresno, CA 93711",
+      "hue": "#1E3A5F",
+      "bio": "Warren R. Paboojian is a veteran Fresno plaintiff trial attorney at Paboojian & Bell, Inc. (formerly Baradat & Paboojian, Inc.), handling high-stakes commercial trucking collisions, catastrophic personal injury, and wrongful death litigation throughout the San Joaquin Valley. Admitted to the California Bar in 1987, he has earned both Cal-ABOTA Trial Lawyer of the Year and CAOC Consumer Attorney of the Year honors."
+    },
+    {
+      "slug": "rene-turner-sample-fresno",
+      "name": "René Turner Sample",
+      "firm": "Freedman Law",
+      "credentials": "J.D. · Fellow, ACTL & ABOTA",
+      "years": 37,
+      "bar": "State Bar of California (#138046)",
+      "highlights": "Tried over 50 civil jury trials to verdict across the San Joaquin Valley with multiple seven-figure recoveries*|First female ABOTA member in the San Joaquin Valley Chapter and ACTL Fellow handling big-rig crashes",
+      "memberships": "Fellow, American College of Trial Lawyers (ACTL)|American Board of Trial Advocates (ABOTA)|Consumer Attorneys of California (CAOC)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "FMCSA / ELD Violations"],
+      "languages": "English, Spanish",
+      "office_address": "1430 W. Herndon Avenue, Fresno, CA 93711",
+      "hue": "#2B4C3F",
+      "bio": "René Turner Sample is an owner and senior plaintiff trial partner at Freedman Law in Fresno, having previously co-founded Cornwell & Sample. Admitted to the State Bar of California in 1988, she focuses exclusively on plaintiff civil litigation including big-rig crashes, wrongful death, and severe personal injury across Central California."
+    },
+    {
+      "slug": "douglas-gordon-fresno",
+      "name": "Douglas L. Gordon",
+      "firm": "Miles, Sears & Eanni",
+      "credentials": "J.D. · Trial Partner · AV Preeminent",
+      "years": 32,
+      "bar": "State Bar of California (#163992)",
+      "highlights": "Secured a $9.55M commercial transit collision settlement (2024) ranked among Top California Settlements*|Co-counseled a $27.2M federal jury verdict in the Eastern District of California at a Fresno firm founded in 1956*",
+      "memberships": "State Bar of California|Fresno County Bar Association|Northern California Super Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "2844 Fresno Street, Fresno, CA 93721",
+      "hue": "#334155",
+      "bio": "Douglas L. Gordon is a plaintiff civil trial partner at Miles, Sears & Eanni in Fresno, a Central Valley trial firm founded in 1956. Admitted to the California Bar in 1993, he represents injured victims and families in commercial transportation crashes, wrongful death, catastrophic injury, and product liability actions in state and federal court."
+    },
+    {
+      "slug": "matthew-clark-fresno",
+      "name": "Matthew C. Clark",
+      "firm": "Chain | Cohn | Clark",
+      "credentials": "J.D. · Senior Trial Partner",
+      "years": 23,
+      "bar": "State Bar of California (#218784)",
+      "highlights": "Lead attorney on a $22.1M commercial truck-pedestrian settlement along the Central Valley corridor*|Bilingual English/Spanish trial team representing big-rig crash victims along CA-99 and I-5",
+      "memberships": "Consumer Attorneys of California (CAOC)|Consumer Attorneys Association of Los Angeles (CAALA)|Kern County Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "1731 Chester Ave., Suite 100, Bakersfield, CA 93301",
+      "hue": "#5C3A21",
+      "bio": "Matthew C. Clark is a senior partner at Chain | Cohn | Clark in Bakersfield, representing plaintiff victims of catastrophic commercial trucking and motor vehicle collisions throughout the southern Central Valley along CA-99 and I-5. Admitted to the State Bar of California in 2002, he served as lead counsel on a $22.1 million commercial truck settlement."
+    }
+  ]
+}

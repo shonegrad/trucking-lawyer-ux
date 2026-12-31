@@ -26,3 +26,7 @@ npm run dev      # Start local Vite dev server
 npm run build    # Type-check and build production bundle to dist/
 npm run preview  # Preview production build on http://localhost:4173
 ```
+
+## Documentation
+
+- [Monetization & Bar-Compliance Guide](docs/monetization-and-compliance.md) — US/Canada bar-compliance rules (ABA Model Rules 5.4 & 7.2(b)), 3-tier sponsorship pricing, Phase 2 pay-per-inquiry, phone-line setup, and 30-day launch sprint.

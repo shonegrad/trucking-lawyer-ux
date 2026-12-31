@@ -1,0 +1,99 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Tennessee", "slug": "tennessee", "code": "TN" },
+  "city": {
+    "name": "Knoxville",
+    "slug": "knoxville",
+    "label": "Knoxville, TN",
+    "page_slug": "knoxville-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Knoxville, TN",
+    "corridor": "I-40 / I-75 / I-640 East Tennessee Junction",
+    "deadline_note": "Tennessee enforces a strict 1-year statute of limitations for personal injury claims (Tenn. Code Ann. § 28-3-104)—preserving ECM black-box data and ELD logs early is critical on I-40 and I-75."
+  },
+  "attorneys": [
+    {
+      "slug": "sid-gilreath-knoxville",
+      "name": "Sid Gilreath",
+      "firm": "Gilreath & Associates",
+      "credentials": "J.D. · Certified Civil Trial Specialist",
+      "years": 60,
+      "bar": "Tennessee (1962)|Eastern District of TN|4th, 5th, 6th, 8th & 11th Circuits|U.S. Supreme Court",
+      "highlights": "Over five decades litigating catastrophic commercial truck wrecks, product liability, and wrongful death across East Tennessee|Certified Civil Trial Advocate (NBTA) and Tennessee Certified Civil Trial Specialist",
+      "memberships": "Past President, American Association for Justice (AAJ)|Past President, Tennessee Trial Lawyers Association|American College of Trial Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Knoxville, TN",
+      "hue": "#0F4C5C",
+      "bio": "Sid Gilreath founded Gilreath & Associates in Knoxville in 1973 and has practiced trial law in Tennessee since 1962. Certified as a Civil Trial Advocate by the National Board of Trial Advocacy and as a Civil Trial Specialist in Tennessee, he is a Past President of the Tennessee Bar Association, Tennessee Trial Lawyers Association, and the American Association for Justice, focusing on catastrophic commercial vehicle crashes and complex tort litigation."
+    },
+    {
+      "slug": "bruce-fox-knoxville",
+      "name": "Bruce D. Fox",
+      "firm": "Fox, Farley, Willis & Burnette",
+      "credentials": "J.D., LL.B. · Trial Attorney",
+      "years": 48,
+      "bar": "Tennessee State & Federal Courts",
+      "highlights": "Has tried over 125 jury trials in Tennessee; firm has recovered over $100M for injured clients*|Rapid evidence preservation for I-40 and I-75 tractor-trailer black-box and hours-of-service logs",
+      "memberships": "Past President & Paladin Lifetime Achievement Recipient, TTLA|American Board of Trial Advocates (ABOTA)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Knoxville / Clinton, TN",
+      "hue": "#1E3A5F",
+      "bio": "Bruce D. Fox is a co-founder of Fox, Farley, Willis & Burnette serving Knoxville and East Tennessee. A graduate of the University of Tennessee College of Law and Cambridge University, he has tried over 125 jury trials and received the Tennessee Trial Lawyers Association’s Paladin Lifetime Achievement Award. His firm moves quickly after commercial tractor-trailer wrecks to preserve electronic truck telemetry, driver logs, and carrier safety records."
+    },
+    {
+      "slug": "zachary-tenry-knoxville",
+      "name": "Zachary B. Tenry",
+      "firm": "Hotz & Associates, P.C.",
+      "credentials": "J.D. · Litigation Lead",
+      "years": 12,
+      "bar": "Tennessee Supreme Court · East Tennessee Courts",
+      "highlights": "Former insurance defense litigator now leading plaintiff personal injury and commercial truck litigation|Focuses on FMCSA violations, driver fatigue, cargo shift, and mechanical brake failures",
+      "memberships": "Tennessee Trial Lawyers Association (TTLA)|Tennessee Bar Association|Knoxville Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "FMCSA / ELD Violations"],
+      "office_address": "Knoxville, TN",
+      "hue": "#2B4C3F",
+      "bio": "Zachary B. Tenry leads litigation at Hotz & Associates, P.C. in Knoxville. A University of Tennessee graduate who began his career in insurance defense before dedicating his practice to injured plaintiffs, he brings firsthand insight into how commercial carriers and insurers defend 18-wheeler crash claims along I-40, I-75, and I-640."
+    },
+    {
+      "slug": "tony-farmer-john-dreiser-knoxville",
+      "name": "J. Anthony Farmer & John Dreiser",
+      "firm": "Law Offices of Tony Farmer & John Dreiser",
+      "credentials": "J.D. · Trial & Appellate Counsel",
+      "years": 50,
+      "bar": "Tennessee (1975)|Tennessee Court of Appeals & Supreme Court|U.S. Supreme Court",
+      "highlights": "Decades of East Tennessee personal injury, wrongful death, and complex overlapping insurance litigation|Extensive appellate advocacy before the Tennessee Court of Appeals and Supreme Court",
+      "memberships": "Best Lawyers in America Recognized|Tennessee Trial & Claimant Bar Associations",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death"],
+      "office_address": "Knoxville, TN",
+      "hue": "#334155",
+      "bio": "J. Anthony (Tony) Farmer, licensed in Tennessee since 1975 and admitted to the U.S. Supreme Court, practices alongside University of Tennessee Law cum laude graduate John Dreiser in Knoxville. Their firm handles severe personal injury, commercial transportation crashes, workers’ compensation overlaps, and wrongful death litigation across East Tennessee."
+    },
+    {
+      "slug": "andrew-roberto-knoxville",
+      "name": "Andrew J. Roberto",
+      "firm": "Brown & Roberto, PLLC",
+      "credentials": "J.D. · Founding Partner",
+      "years": 19,
+      "bar": "Tennessee Board of Professional Responsibility (#026554, 2007) · East Tennessee State & Federal Courts",
+      "highlights": "Founding partner of Brown & Roberto, PLLC with over 60 years of combined plaintiff trial experience in East Tennessee|Dedicated plaintiff representation for I-40, I-75, and I-640 commercial tractor-trailer crash victims",
+      "memberships": "Tennessee Trial Lawyers Association (TTLA)|Knoxville Bar Association|Tennessee Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death"],
+      "office_address": "8331 E. Walker Springs Ln, Suite 204, Knoxville, TN 37923",
+      "hue": "#5C3A21",
+      "bio": "Andrew J. Roberto is a founding partner of Brown & Roberto, PLLC in Knoxville, representing injured motorists and families in serious tractor-trailer collisions, catastrophic injury, and wrongful death claims across East Tennessee. Licensed by the Tennessee Board of Professional Responsibility (#026554) since 2007, his plaintiff-only firm brings decades of combined trial experience along the I-40 and I-75 corridors."
+    },
+    {
+      "slug": "marcos-garza-knoxville",
+      "name": "Marcos M. Garza",
+      "firm": "Garza Law Firm, PLLC",
+      "credentials": "J.D. · AV Preeminent",
+      "years": 25,
+      "bar": "Tennessee Board of Professional Responsibility (#021483)",
+      "highlights": "Combined Knoxville personal injury and trial practice (merged with Law Offices of G. Turner Howard III)|Former U.S. Marine Corps Captain and Judge Advocate with extensive jury trial training",
+      "memberships": "Martindale-Hubbell AV Preeminent|Gerry Spence Trial Lawyers College Graduate|Mid-South Super Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations"],
+      "office_address": "Knoxville, TN",
+      "hue": "#1D4E4F",
+      "bio": "Marcos M. Garza is the founder of Garza Law Firm, PLLC in Knoxville (which merged with the Law Offices of G. Turner Howard III to expand East Tennessee personal injury representation). A former U.S. Marine Corps Judge Advocate and graduate of the University of Tennessee College of Law and Gerry Spence Trial Lawyers College, he holds an AV Preeminent rating and handles serious motor vehicle and commercial truck crash litigation."
+    }
+  ]
+}

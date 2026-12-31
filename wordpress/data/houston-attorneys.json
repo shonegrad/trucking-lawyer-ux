@@ -1,0 +1,100 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Texas", "slug": "texas", "code": "TX" },
+  "city": {
+    "name": "Houston",
+    "slug": "houston",
+    "label": "Houston, TX",
+    "page_slug": "houston-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Houston, TX",
+    "corridor": "I-10 / I-45 / US-59 / Port of Houston Freight Hub",
+    "deadline_note": "Texas generally allows 2 years from the crash date to file a personal injury lawsuit (Tex. Civ. Prac. & Rem. Code § 16.003), but Port of Houston container carriers and interstate fleets can overwrite ECM black-box data and ELD logs within weeks."
+  },
+  "attorneys": [
+    {
+      "slug": "benny-agosto-houston",
+      "name": "Benny Agosto, Jr.",
+      "firm": "Abraham, Watkins, Nichols, Agosto, Aziz & Stogner",
+      "credentials": "J.D. · TBLS Board Certified",
+      "years": 31,
+      "bar": "State Bar of Texas (1995)|Federal District Courts",
+      "highlights": "Managing Partner at one of Houston’s oldest plaintiff trial firms; Board Certified in Personal Injury Trial Law (TBLS)|Former Board of Directors member, State Bar of Texas & Past President, Houston Bar Association",
+      "memberships": "Texas Board of Legal Specialization (TBLS)|Martindale-Hubbell AV Preeminent|Past President, Hispanic National Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "Houston, TX",
+      "hue": "#0F4C5C",
+      "bio": "Benny Agosto, Jr. is Managing Partner of Abraham, Watkins, Nichols, Agosto, Aziz & Stogner in Houston. Board Certified in Personal Injury Trial Law by the Texas Board of Legal Specialization and licensed since 1995, he handles catastrophic 18-wheeler collisions, industrial accidents, and wrongful death litigation across Houston and the Gulf Coast."
+    },
+    {
+      "slug": "vuk-vujasinovic-houston",
+      "name": "Vuk Vujasinovic",
+      "firm": "VB Attorneys",
+      "credentials": "J.D. · TBLS Board Certified",
+      "years": 31,
+      "bar": "State Bar of Texas (1995)|Federal Courts",
+      "highlights": "Board Certified in Personal Injury Trial Law (TBLS, since 2004); former corporate defense attorney at Shook, Hardy & Bacon|Active member of the Association of Plaintiff Interstate Trucking Lawyers of America",
+      "memberships": "Texas Board of Legal Specialization (TBLS)|Association of Plaintiff Interstate Trucking Lawyers of America|Texas Trial Lawyers Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Houston, TX",
+      "hue": "#1E3A5F",
+      "bio": "Vuk Vujasinovic is the founding partner of VB Attorneys in Houston and has been Board Certified in Personal Injury Trial Law by the Texas Board of Legal Specialization since 2004. Having begun his career defending major corporations, he now represents injured motorists in complex interstate 18-wheeler crashes and industrial litigation across Texas."
+    },
+    {
+      "slug": "steve-kherkher-houston",
+      "name": "Steve Kherkher",
+      "firm": "Kherkher Garcia, LLP",
+      "credentials": "J.D. · TBLS Board Certified",
+      "years": 36,
+      "bar": "State Bar of Texas (1990)|Arkansas|Missouri|Oklahoma|New York|Pennsylvania",
+      "highlights": "Board Certified in Personal Injury Trial Law (TBLS, since 1996) and elected member of ABOTA|Over 30 years litigating commercial trucking and catastrophic injury claims across 40+ states",
+      "memberships": "Texas Board of Legal Specialization (TBLS)|American Board of Trial Advocates (ABOTA)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Houston, TX",
+      "hue": "#2B4C3F",
+      "bio": "Steve Kherkher is a founding partner of Kherkher Garcia, LLP in Houston and has been Board Certified in Personal Injury Trial Law by the Texas Board of Legal Specialization since 1996. Elected to the American Board of Trial Advocates (ABOTA) and licensed across six states, he handles complex commercial tractor-trailer crashes, FMCSA safety violations, and catastrophic injury lawsuits."
+    },
+    {
+      "slug": "ryan-zehl-houston",
+      "name": "Ryan Zehl",
+      "firm": "Zehl & Associates, P.C.",
+      "credentials": "J.D. · Founding & Managing Partner",
+      "years": 22,
+      "bar": "State Bar of Texas (2004)|Pennsylvania",
+      "highlights": "Former briefing attorney for the Supreme Court of Texas focused on commercial 18-wheeler, bus, and oilfield fleet crashes|Lifetime member of the Multi-Million Dollar Advocates Forum and Houston Trial Lawyers Association",
+      "memberships": "Multi-Million Dollar Advocates Forum|The National Trial Lawyers Top 100|Houston Trial Lawyers Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Post Oak Blvd, Houston, TX",
+      "hue": "#334155",
+      "bio": "Ryan Zehl is the Founder and Managing Partner of Zehl & Associates, P.C. in Houston. A former briefing attorney for Justice Scott Brister of the Supreme Court of Texas, he focuses on catastrophic commercial truck wrecks, bus crashes, and major oilfield transportation cases along I-10, I-45, and Texas energy corridors."
+    },
+    {
+      "slug": "kurt-arnold-houston",
+      "name": "Kurt Arnold",
+      "firm": "Arnold & Itkin LLP",
+      "credentials": "J.D. · Co-Founder",
+      "years": 22,
+      "bar": "State Bar of Texas|Multi-State Federal & Trial Courts",
+      "highlights": "Member of The Inner Circle of Advocates (limited to top 100 US plaintiff trial lawyers)|Handles catastrophic I-10 / Port of Houston commercial truck, tanker, and industrial freight litigation",
+      "memberships": "The Inner Circle of Advocates|Lawdragon 500 Leading Lawyers|Best Lawyers in America",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "office_address": "Houston, TX",
+      "hue": "#5C3A21",
+      "bio": "Kurt Arnold co-founded Arnold & Itkin LLP in Houston after graduating from the University of Texas School of Law. Inducted into The Inner Circle of Advocates and recognized by Lawdragon 500, he represents catastrophically injured clients and families in major commercial trucking, tanker, and industrial transport cases nationwide."
+    },
+    {
+      "slug": "john-sheppard-houston",
+      "name": "John D. Sheppard",
+      "firm": "Morrow & Sheppard LLP",
+      "credentials": "J.D. · Co-Founder",
+      "years": 18,
+      "bar": "State Bar of Texas|U.S. Supreme Court|Federal Courts",
+      "highlights": "University of Texas School of Law honors graduate admitted to the U.S. Supreme Court|Boutique Houston trial practice handling catastrophic 18-wheeler, port-drayage, and Gulf Coast industrial crashes",
+      "memberships": "Texas Trial Lawyers Association|Houston Trial Lawyers Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Houston, TX",
+      "hue": "#1D4E4F",
+      "bio": "John D. Sheppard co-founded Morrow & Sheppard LLP in Houston after graduating with honors from the University of Texas School of Law. Admitted to the U.S. Supreme Court, he leads a boutique plaintiff trial team representing injured individuals in severe commercial truck collisions, maritime/port accidents, and multi-party industrial litigation."
+    }
+  ]
+}

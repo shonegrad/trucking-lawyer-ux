@@ -1,0 +1,101 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Florida", "slug": "florida", "code": "FL" },
+  "city": {
+    "name": "Miami",
+    "slug": "miami",
+    "label": "Miami, FL",
+    "page_slug": "miami-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Miami, FL",
+    "corridor": "I-95 / I-75 / Florida Turnpike / PortMiami Freight Corridor",
+    "deadline_note": "Florida enforces a 2-year statute of limitations for negligence claims (Fla. Stat. § 95.11) and modified comparative fault—early preservation of PortMiami drayage logs, ELD hours, and ECM black-box data is critical."
+  },
+  "attorneys": [
+    {
+      "slug": "manuel-dobrinsky-miami",
+      "name": "Manuel L. Dobrinsky",
+      "firm": "Dolan Dobrinsky Rosenblum Bluestein, LLP",
+      "credentials": "J.D. · Florida Bar Board Certified Civil Trial",
+      "years": 32,
+      "bar": "The Florida Bar · Board Certified Civil Trial Law",
+      "highlights": "Florida Bar Board Certified Civil Trial Lawyer focusing on catastrophic commercial truck crashes and wrongful death|Founding partner of a premier Miami trial boutique handling high-stakes I-95 and PortMiami litigation",
+      "memberships": "Florida Bar Board Certified Civil Trial|Florida Justice Association|Miami-Dade Trial Lawyers Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "Miami, FL",
+      "hue": "#0F4C5C",
+      "bio": "Manuel L. Dobrinsky is a founding partner at Dolan Dobrinsky Rosenblum Bluestein, LLP in Miami and is Board Certified in Civil Trial Law by The Florida Bar. He focuses exclusively on representing victims of catastrophic personal injury, commercial truck collisions, and wrongful death across South Florida."
+    },
+    {
+      "slug": "daniel-dolan-miami",
+      "name": "Daniel D. Dolan II",
+      "firm": "Dolan Dobrinsky Rosenblum Bluestein, LLP",
+      "credentials": "J.D. · Founding Trial Partner",
+      "years": 30,
+      "bar": "The Florida Bar|U.S. District Court, Southern District of Florida",
+      "highlights": "Past President of the Miami Chapter of the American Board of Trial Advocates (ABOTA)|Handles complex commercial tractor-trailer, catastrophic brain injury, and wrongful death jury trials",
+      "memberships": "Past President, ABOTA (Miami Chapter)|Florida Justice Association|Best Lawyers in America",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "office_address": "Miami, FL",
+      "hue": "#1E3A5F",
+      "bio": "Daniel D. Dolan II is a founding partner of Dolan Dobrinsky Rosenblum Bluestein, LLP in Miami and Past President of the Miami Chapter of ABOTA. He litigates high-stakes commercial vehicle crashes, catastrophic injury, and wrongful death matters throughout South Florida."
+    },
+    {
+      "slug": "philip-freidin-miami",
+      "name": "Philip Freidin",
+      "firm": "Freidin Brown, P.A.",
+      "credentials": "J.D. · Florida Bar & NBTA Board Certified",
+      "years": 50,
+      "bar": "The Florida Bar · Board Certified Civil Trial|NBTA Certified Civil Trial Advocate",
+      "highlights": "Founder of Freidin Brown, P.A. (est. 1976); dual certified by The Florida Bar and the National Board of Trial Advocacy|Selective Miami trial firm dedicated to catastrophic commercial truck and wrongful death trials",
+      "memberships": "Florida Bar Board Certified Civil Trial|NBTA Certified Civil Trial Advocate|ABOTA",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Miami, FL",
+      "hue": "#2B4C3F",
+      "bio": "Philip Freidin founded Freidin Brown, P.A. in Miami in 1976 and holds dual civil trial board certifications from The Florida Bar and the National Board of Trial Advocacy. His practice concentrates on selective, high-resource plaintiff representation in catastrophic commercial truck accidents and wrongful death litigation."
+    },
+    {
+      "slug": "brett-panter-miami",
+      "name": "Brett A. Panter",
+      "firm": "Panter, Panter & Sampedro, P.A.",
+      "credentials": "J.D. · Florida Bar Board Certified Civil Trial",
+      "years": 35,
+      "bar": "The Florida Bar · Board Certified Civil Trial Law",
+      "highlights": "Florida Bar Board Certified Civil Trial specialist at a veteran Miami plaintiff trial firm|Extensive South Florida courtroom record in commercial truck, transit, and catastrophic injury claims",
+      "memberships": "Florida Bar Board Certified Civil Trial|ABOTA|Florida Justice Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "Miami, FL",
+      "hue": "#334155",
+      "bio": "Brett A. Panter is a senior partner at Panter, Panter & Sampedro, P.A. in Miami and is Board Certified in Civil Trial Law by The Florida Bar. He represents injured motorists and families in complex semi-truck, commercial fleet, and wrongful death lawsuits across Miami-Dade and Broward counties."
+    },
+    {
+      "slug": "curtis-miner-miami",
+      "name": "Curtis B. Miner",
+      "firm": "Colson Hicks Eidson",
+      "credentials": "J.D. · Fellow, ACTL & IATL",
+      "years": 30,
+      "bar": "The Florida Bar|Federal Trial & Appellate Courts",
+      "highlights": "Fellow of the American College of Trial Lawyers (ACTL) and International Academy of Trial Lawyers (IATL)|Partner at historic Coral Gables/Miami trial firm Colson Hicks Eidson handling complex commercial truck & product defect suits",
+      "memberships": "Fellow, American College of Trial Lawyers (ACTL)|Fellow, International Academy of Trial Lawyers (IATL)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "office_address": "Coral Gables / Miami, FL",
+      "hue": "#5C3A21",
+      "bio": "Curtis B. Miner is a trial partner at Colson Hicks Eidson in Coral Gables/Miami. A Fellow of both the American College of Trial Lawyers and the International Academy of Trial Lawyers, he handles complex catastrophic injury, commercial truck negligence, tire/brake defect, and wrongful death litigation."
+    },
+    {
+      "slug": "stuart-grossman-miami",
+      "name": "Stuart Z. Grossman",
+      "firm": "Grossman Yaffa Cohen",
+      "credentials": "J.D. · Florida Bar Board Certified Civil Trial",
+      "years": 50,
+      "bar": "The Florida Bar · Board Certified Civil Trial Specialist",
+      "highlights": "Founding partner of Grossman Yaffa Cohen (est. 1988) with dedicated in-house crash investigation teams|Florida Bar Board Certified Civil Trial specialist known for landmark catastrophic injury verdicts",
+      "memberships": "Florida Bar Board Certified Civil Trial|Inner Circle of Advocates|International Academy of Trial Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death"],
+      "office_address": "Coral Gables / Miami, FL",
+      "hue": "#1D4E4F",
+      "bio": "Stuart Z. Grossman founded Grossman Yaffa Cohen in 1988 and is a Florida Bar Board Certified Civil Trial Specialist. Backed by an in-house investigative team, he represents victims of catastrophic commercial vehicle collisions, wrongful death, and complex negligence across Florida."
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "California", "slug": "california", "code": "CA" },
+  "city": {
+    "name": "Los Angeles",
+    "slug": "los-angeles",
+    "label": "Los Angeles & Inland Empire, CA",
+    "page_slug": "los-angeles-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Los Angeles & Inland Empire, CA",
+    "corridor": "I-710 / I-10 / I-15 / SR-91 / Ports of LA & Long Beach",
+    "deadline_note": "California generally enforces a 2-year statute of limitations for personal injury claims (Cal. Civ. Proc. Code § 335.1), but only 6 months to file an administrative claim if a public entity is involved—rapid preservation of I-710 port drayage and ELD logs is vital."
+  },
+  "attorneys": [
+    {
+      "slug": "brian-panish-los-angeles",
+      "name": "Brian J. Panish",
+      "firm": "Panish | Shea | Ravipudi LLP",
+      "credentials": "J.D. · Founding Partner",
+      "years": 41,
+      "bar": "State Bar of California (#116060)|Federal Trial & Appellate Courts",
+      "highlights": "Founding partner of Panish | Shea | Ravipudi LLP & member of The Inner Circle of Advocates|Secured numerous landmark California commercial truck, product defect, and catastrophic wrongful death verdicts",
+      "memberships": "The Inner Circle of Advocates|Fellow, American College of Trial Lawyers (ACTL)|ABOTA",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Underride & Cargo Shift", "Wrongful Death"],
+      "office_address": "Los Angeles, CA",
+      "hue": "#0F4C5C",
+      "bio": "Brian J. Panish (California Bar #116060) is a founding partner of Panish | Shea | Ravipudi LLP in Los Angeles. Inducted into The Inner Circle of Advocates and the American College of Trial Lawyers, he is recognized for record-setting California jury verdicts in catastrophic commercial truck, product liability, and wrongful death trials."
+    },
+    {
+      "slug": "bruce-broillet-los-angeles",
+      "name": "Bruce A. Broillet",
+      "firm": "Greene Broillet & Wheeler, LLP",
+      "credentials": "J.D. · Senior Trial Partner",
+      "years": 50,
+      "bar": "State Bar of California (#63910)|U.S. Supreme Court",
+      "highlights": "Partner at premier Los Angeles plaintiff trial firm Greene Broillet & Wheeler, LLP & Inner Circle of Advocates member|Handles catastrophic big-rig collisions, defective commercial equipment, and wrongful death across SoCal & the Inland Empire",
+      "memberships": "The Inner Circle of Advocates|Fellow, International Academy of Trial Lawyers|Consumer Attorneys Association of Los Angeles (CAALA)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "office_address": "El Segundo / Los Angeles, CA",
+      "hue": "#1E3A5F",
+      "bio": "Bruce A. Broillet (California Bar #63910) is a senior trial partner at Greene Broillet & Wheeler, LLP in Los Angeles. A member of The Inner Circle of Advocates, he represents injured plaintiffs in complex commercial trucking, vehicle defect, and catastrophic wrongful death litigation across Southern California."
+    },
+    {
+      "slug": "rahul-ravipudi-los-angeles",
+      "name": "Rahul Ravipudi",
+      "firm": "Panish | Shea | Ravipudi LLP",
+      "credentials": "J.D. · Fellow, American College of Trial Lawyers",
+      "years": 26,
+      "bar": "State Bar of California (#204519)|State Bar of Nevada",
+      "highlights": "Partner at Panish | Shea | Ravipudi LLP & Fellow of the American College of Trial Lawyers (ACTL)|Litigates catastrophic commercial semi-truck crashes along the I-10, I-15, and I-710 Southern California–Nevada freight corridor",
+      "memberships": "Fellow, American College of Trial Lawyers (ACTL)|ABOTA|CAALA",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Los Angeles, CA",
+      "hue": "#2B4C3F",
+      "bio": "Rahul Ravipudi (California Bar #204519) is a partner at Panish | Shea | Ravipudi LLP and a Fellow of the American College of Trial Lawyers. Licensed in California and Nevada, he handles high-stakes commercial vehicle crashes, catastrophic injury, and wrongful death cases across Los Angeles and the Inland Empire."
+    },
+    {
+      "slug": "mike-arias-los-angeles",
+      "name": "Mike Arias",
+      "firm": "Arias Sanguinetti Wang & Team, LLP",
+      "credentials": "J.D. · Founding & Managing Partner",
+      "years": 41,
+      "bar": "State Bar of California (#115385)|Federal Trial Courts",
+      "highlights": "Founding & managing partner of Arias Sanguinetti with dedicated commercial truck and FMCSA compliance litigation teams|Past President of Consumer Attorneys of California (CAOC) & CAALA",
+      "memberships": "Past President, Consumer Attorneys of California (CAOC)|Past President, CAALA|National Trial Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "Los Angeles, CA",
+      "hue": "#334155",
+      "bio": "Mike Arias (California Bar #115385) is founding and managing partner of Arias Sanguinetti Wang & Team, LLP in Los Angeles. A Past President of both CAOC and CAALA, he represents injured victims in complex 18-wheeler highway crashes, carrier safety violations, and multi-party commercial liability cases."
+    },
+    {
+      "slug": "patrick-mcnicholas-los-angeles",
+      "name": "Patrick McNicholas",
+      "firm": "McNicholas & McNicholas, LLP",
+      "credentials": "J.D. · Senior Partner",
+      "years": 39,
+      "bar": "State Bar of California (#125868)|Federal Courts",
+      "highlights": "Partner at multi-generational Los Angeles plaintiff trial firm McNicholas & McNicholas, LLP|Extensive jury trial experience in catastrophic commercial truck collisions and wrongful death across LA & Riverside",
+      "memberships": "ABOTA|CAALA|Best Lawyers in America",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death"],
+      "office_address": "Los Angeles, CA",
+      "hue": "#5C3A21",
+      "bio": "Patrick McNicholas (California Bar #125868) is a partner at McNicholas & McNicholas, LLP in Los Angeles. With nearly four decades of California trial experience, he focuses on catastrophic personal injury, commercial vehicle collisions, and wrongful death trials."
+    },
+    {
+      "slug": "brian-chase-los-angeles",
+      "name": "Brian D. Chase",
+      "firm": "Bisnar Chase Personal Injury Attorneys",
+      "credentials": "J.D. · Managing Partner & Senior Trial Attorney",
+      "years": 33,
+      "bar": "State Bar of California (#160238)|Federal Trial Courts",
+      "highlights": "Senior trial partner serving Los Angeles, Orange County, Riverside, and San Bernardino (Inland Empire)|Focuses on catastrophic commercial truck crashes, auto/truck safety defects, and wrongful death",
+      "memberships": "Past President, Orange County Trial Lawyers Association|CAOC|ABOTA",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "Greater Los Angeles & Inland Empire, CA",
+      "hue": "#1D4E4F",
+      "bio": "Brian D. Chase (California Bar #160238) is managing partner and senior trial attorney at Bisnar Chase Personal Injury Attorneys, serving Los Angeles, Orange County, Riverside, and San Bernardino. He focuses on catastrophic commercial truck collisions, vehicle safety defects, and product liability trials."
+    }
+  ]
+}

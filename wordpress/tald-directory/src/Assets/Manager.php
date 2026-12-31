@@ -1,0 +1,79 @@
+<?php
+
+declare(strict_types=1);
+
+namespace Tald\Directory\Assets;
+
+use Tald\Directory\Core\Settings;
+use Tald\Directory\Data\Locations;
+use Tald\Directory\PostTypes\AttorneyPostType;
+use Tald\Directory\Rest\IntakeController;
+use Tald\Directory\Templates\TemplateLoader;
+
+final class Manager
+{
+    public function init(): void
+    {
+        add_action('wp_enqueue_scripts', [$this, 'enqueue'], 25);
+        add_action('wp_enqueue_scripts', [$this, 'dequeueConflictingAssets'], 100);
+    }
+
+    public function dequeueConflictingAssets(): void
+    {
+        if (!TemplateLoader::isTaldPage()) {
+            return;
+        }
+        $postId = get_queried_object_id();
+        if (!$postId || (string) get_page_template_slug($postId) !== TemplateLoader::TEMPLATE_SLUG) {
+            return;
+        }
+        // Keep TALD full-bleed directory pages free of Astra/Elementor/Easy-Accordion/Forminator CSS bloat
+        foreach (['astra-theme-css', 'astra-google-fonts', 'elementor-frontend', 'sp-ea-style'] as $handle) {
+            wp_dequeue_style($handle);
+        }
+    }
+
+    public function enqueue(): void
+    {
+        if (!TemplateLoader::isTaldPage()) {
+            return;
+        }
+
+        // Load clean editorial font pairing (Newsreader + Inter) with swap for zero FOIT
+        wp_enqueue_style(
+            'tald-fonts',
+            'https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,500;6..72,600&display=swap',
+            [],
+            null
+        );
+
+        wp_enqueue_style(
+            'tald-directory',
+            TALD_DIR_URL . 'assets/css/tald-directory.css',
+            ['tald-fonts'],
+            TALD_DIR_VERSION
+        );
+
+        wp_enqueue_script(
+            'tald-directory',
+            TALD_DIR_URL . 'assets/js/tald-directory.js',
+            [],
+            TALD_DIR_VERSION,
+            ['in_footer' => true, 'strategy' => 'defer']
+        );
+
+        $attorneysById = [];
+        foreach (AttorneyPostType::queryAttorneys() as $a) {
+            $attorneysById[(string) $a['id']] = $a;
+        }
+
+        wp_localize_script('tald-directory', 'TALD_CONFIG', [
+            'restUrl'      => esc_url_raw(rest_url(IntakeController::NAMESPACE . '/intake')),
+            'isAfterHours' => IntakeController::isAfterHoursNow(),
+            'gtmEvent'     => (string) Settings::get('gtm_event_name', 'tald_case_review_submit'),
+            'locations'    => Locations::all(),
+            'attorneys'    => $attorneysById,
+            'reviewsUrl'   => esc_url_raw(home_url((string) Settings::get('reviews_url', '/truck-accident-lawyers-reviews/'))),
+        ]);
+    }
+}

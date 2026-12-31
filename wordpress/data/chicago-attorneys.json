@@ -1,0 +1,99 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Illinois", "slug": "illinois", "code": "IL" },
+  "city": {
+    "name": "Chicago",
+    "slug": "chicago",
+    "label": "Chicago, IL",
+    "page_slug": "chicago-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Chicago, IL",
+    "corridor": "I-80 / I-90 / I-94 / I-55 Midwest Intermodal Freight Hub",
+    "deadline_note": "Illinois generally allows 2 years from the crash date to file a personal injury lawsuit (735 ILCS 5/13-202), with a 1-year deadline if a local government entity is involved—early preservation of intermodal carrier ELD and ECM data is vital."
+  },
+  "attorneys": [
+    {
+      "slug": "robert-clifford-chicago",
+      "name": "Robert A. Clifford",
+      "firm": "Clifford Law Offices",
+      "credentials": "J.D. · Fellow, American College of Trial Lawyers",
+      "years": 48,
+      "bar": "Illinois Bar|U.S. District Court, Northern District of Illinois",
+      "highlights": "Founder of Clifford Law Offices; Past President of the Chicago Bar Association & Illinois Trial Lawyers Association|Fellow of the American College of Trial Lawyers handling catastrophic semi-truck, aviation, and wrongful death cases",
+      "memberships": "Fellow, American College of Trial Lawyers (ACTL)|Past President, Chicago Bar Association|Past President, Illinois Trial Lawyers Association (ITLA)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Chicago, IL",
+      "hue": "#0F4C5C",
+      "bio": "Robert A. Clifford is the founder and senior partner of Clifford Law Offices in Chicago. A Fellow of the American College of Trial Lawyers and Past President of both the Chicago Bar Association and the Illinois Trial Lawyers Association, he handles catastrophic commercial truck, transportation, and wrongful death litigation."
+    },
+    {
+      "slug": "joseph-power-chicago",
+      "name": "Joseph A. Power, Jr.",
+      "firm": "Power Rogers, LLP",
+      "credentials": "J.D. · Founding Partner",
+      "years": 48,
+      "bar": "Illinois Bar|Federal Trial & Appellate Courts",
+      "highlights": "Past President of the Illinois Trial Lawyers Association & The Inner Circle of Advocates|Secured landmark Illinois trucking-negligence recoveries including the historic CDL safety scandal litigation",
+      "memberships": "Past President, The Inner Circle of Advocates|Past President, Illinois Trial Lawyers Association (ITLA)|Fellow, American College of Trial Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Underride & Cargo Shift", "Wrongful Death"],
+      "office_address": "Chicago, IL",
+      "hue": "#1E3A5F",
+      "bio": "Joseph A. Power, Jr. is a founding partner of Power Rogers, LLP in Chicago, a firm repeatedly ranked at the top of Illinois personal injury recoveries. A Past President of both the Illinois Trial Lawyers Association and The Inner Circle of Advocates, he is nationally known for landmark commercial trucking negligence litigation."
+    },
+    {
+      "slug": "thomas-demetrio-chicago",
+      "name": "Thomas A. Demetrio",
+      "firm": "Corboy & Demetrio",
+      "credentials": "J.D. · Co-Founding Partner",
+      "years": 50,
+      "bar": "Illinois Bar|U.S. Supreme Court",
+      "highlights": "Co-founder of Corboy & Demetrio; Past President of both the Chicago Bar Association & ITLA|Decades of record-setting Illinois verdicts and settlements in commercial transportation & catastrophic injury",
+      "memberships": "Past President, Chicago Bar Association|Past President, Illinois Trial Lawyers Association (ITLA)|Fellow, American College of Trial Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "office_address": "Chicago, IL",
+      "hue": "#2B4C3F",
+      "bio": "Thomas A. Demetrio is co-founding partner of Corboy & Demetrio in downtown Chicago. A Past President of both the Chicago Bar Association and the Illinois Trial Lawyers Association, he represents victims of catastrophic commercial truck, rail, and multi-party highway collisions across the Midwest."
+    },
+    {
+      "slug": "antonio-romanucci-chicago",
+      "name": "Antonio M. Romanucci",
+      "firm": "Romanucci & Blandin, LLC",
+      "credentials": "J.D. · Founding Partner",
+      "years": 40,
+      "bar": "Illinois Bar|Federal Trial Courts",
+      "highlights": "Past President of the Illinois Trial Lawyers Association & national AAJ leadership|Leads complex catastrophic personal injury, commercial motor vehicle, and wrongful death trials in Cook County & nationwide",
+      "memberships": "Past President, Illinois Trial Lawyers Association (ITLA)|American Association for Justice (AAJ)|Chicago Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Chicago, IL",
+      "hue": "#334155",
+      "bio": "Antonio M. Romanucci is a founding partner of Romanucci & Blandin, LLC in Chicago and Past President of the Illinois Trial Lawyers Association. Holding national leadership roles in the American Association for Justice, he litigates severe commercial truck collisions, catastrophic trauma, and wrongful death cases."
+    },
+    {
+      "slug": "patrick-salvi-chicago",
+      "name": "Patrick A. Salvi",
+      "firm": "Salvi, Schostok & Pritchard P.C.",
+      "credentials": "J.D. · Founder & Managing Equity Partner",
+      "years": 45,
+      "bar": "Illinois Bar|Federal Trial Courts",
+      "highlights": "Past President of the Illinois Trial Lawyers Association & Fellow of the American College of Trial Lawyers|Secured record-breaking Illinois verdicts in severe commercial vehicle, product defect, and wrongful death trials",
+      "memberships": "Fellow, American College of Trial Lawyers (ACTL)|Past President, Illinois Trial Lawyers Association (ITLA)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death"],
+      "office_address": "Chicago & Waukegan, IL",
+      "hue": "#5C3A21",
+      "bio": "Patrick A. Salvi is the founder and managing equity partner of Salvi, Schostok & Pritchard P.C. in Chicago and Lake County. A Past President of the Illinois Trial Lawyers Association and Fellow of the American College of Trial Lawyers, he focuses on high-stakes commercial vehicle crashes and catastrophic personal injury."
+    },
+    {
+      "slug": "timothy-tomasik-chicago",
+      "name": "Timothy S. Tomasik",
+      "firm": "Tomasik Kotin Kasserman, LLC",
+      "credentials": "J.D. · Founding Partner",
+      "years": 32,
+      "bar": "Illinois Bar|U.S. District Court, Northern District of Illinois",
+      "highlights": "Past President of the Chicago Bar Association & former prosecutor focusing on commercial trucking and aviation disasters|Served on the Plaintiffs’ Executive Committee in historic multi-district transportation litigation",
+      "memberships": "Past President, Chicago Bar Association|Illinois Trial Lawyers Association (ITLA)|Fellow, American College of Trial Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Chicago, IL",
+      "hue": "#1D4E4F",
+      "bio": "Timothy S. Tomasik is a founding partner of Tomasik Kotin Kasserman, LLC in Chicago and Past President of the Chicago Bar Association. A former prosecutor and seasoned courtroom litigator, he represents victims of catastrophic semi-truck collisions, aviation accidents, and wrongful death across Illinois."
+    }
+  ]
+}

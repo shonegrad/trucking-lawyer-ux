@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Indiana", "slug": "indiana", "code": "IN" },
+  "city": {
+    "name": "Indianapolis",
+    "slug": "indianapolis",
+    "label": "Indianapolis, IN",
+    "page_slug": "indianapolis-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Indianapolis, IN",
+    "corridor": "I-70 / I-65 / I-465 / I-74 Crossroads of America Freight Hub",
+    "deadline_note": "Indiana enforces a 2-year statute of limitations for personal injury and wrongful death (Ind. Code § 34-11-2-4), shrinking to 180–270 days for Tort Claims Notices against government entities—preserving I-70 and I-65 ELD logs and ECM black-box data immediately is critical."
+  },
+  "attorneys": [
+    {
+      "slug": "david-craig-indianapolis",
+      "name": "David W. Craig",
+      "firm": "Craig, Kelley & Faultless LLC",
+      "credentials": "J.D. · NBTA Board Certified in Truck Accident Law",
+      "years": 41,
+      "bar": "Indiana State Bar (1985)",
+      "highlights": "Board Certified in Truck Accident Law by the NBTA and member of the ATAA Board of Regents|Author of Semitruck Wreck: A Guide for Victims and Their Families; focuses exclusively on catastrophic commercial vehicle crashes",
+      "memberships": "Board of Regents, Academy of Truck Accident Attorneys (ATAA)|Indiana Trial Lawyers Association (ITLA)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "5845 Lawton Loop East Drive, Indianapolis, IN 46216",
+      "hue": "#0F4C5C",
+      "bio": "David W. Craig is founding and managing partner of Craig, Kelley & Faultless LLC in Indianapolis, focusing exclusively on catastrophic commercial vehicle and semi-truck crashes. Board Certified in Truck Accident Law by the NBTA, he serves on the ATAA Board of Regents and has practiced trial law since 1985."
+    },
+    {
+      "slug": "daniel-buba-indianapolis",
+      "name": "Daniel J. Buba",
+      "firm": "Doehrman Buba Ring",
+      "credentials": "J.D. · ATAA Board of Regents",
+      "years": 32,
+      "bar": "Indiana State Bar (1994)",
+      "highlights": "Serves on the Board of Regents for the Academy of Truck Accident Attorneys and lectures nationally on trucking litigation|Concentrates on catastrophic semi-truck collisions, traumatic brain injuries, and wrongful death across metro Indianapolis",
+      "memberships": "Board of Regents, Academy of Truck Accident Attorneys (ATAA)|Board of Directors, Indiana Trial Lawyers Association (ITLA)|Brain Injury Association of Indiana",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "120 N. Rangeline Rd., Carmel, IN 46032",
+      "hue": "#1E3A5F",
+      "bio": "Daniel J. Buba is a partner at Doehrman Buba Ring serving Greater Indianapolis, dedicating his practice exclusively to semi-truck crashes, traumatic brain injury, and wrongful death. Admitted in 1994, he serves on the ATAA Board of Regents and ITLA Board of Directors."
+    },
+    {
+      "slug": "lee-christie-indianapolis",
+      "name": "Lee C. Christie",
+      "firm": "Christie Bell & Marshall",
+      "credentials": "J.D. · Fellow, ACTL · 2025 IndyBar President",
+      "years": 44,
+      "bar": "Indiana State Bar (1982)",
+      "highlights": "Fellow of the American College of Trial Lawyers and 2025 President of the Indianapolis Bar Association|Named Indiana Trial Lawyers Association Trial Lawyer of the Year with multi-million-dollar trucking verdicts*",
+      "memberships": "Fellow, American College of Trial Lawyers (ACTL)|Academy of Truck Accident Attorneys (ATAA)|AAJ Interstate Trucking Litigation Group",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "951 N. Delaware St., Indianapolis, IN 46202",
+      "hue": "#2B4C3F",
+      "bio": "Lee C. Christie is a senior trial partner at Christie Bell & Marshall in downtown Indianapolis with over four decades of plaintiff-only personal injury and commercial vehicle litigation. A Fellow of the ACTL and 2025 Indianapolis Bar President, he handles catastrophic highway and wrongful death trials statewide."
+    },
+    {
+      "slug": "daniel-chamberlain-indianapolis",
+      "name": "Daniel S. Chamberlain",
+      "firm": "Cohen & Malad, LLP",
+      "credentials": "J.D. · NBTA Civil Trial Advocate · ABOTA",
+      "years": 34,
+      "bar": "Indiana State Bar (1992)|North Carolina State Bar",
+      "highlights": "NBTA Board-Certified Civil Trial Advocate and member of the American Board of Trial Advocates (ABOTA)|Past President of the Indiana Trial Lawyers Association and former Chair of the Brain Injury Association of America",
+      "memberships": "American Board of Trial Advocates (ABOTA)|Past President, Indiana Trial Lawyers Association (ITLA)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "One Indiana Square, Suite 1400, Indianapolis, IN 46204",
+      "hue": "#334155",
+      "bio": "Daniel S. Chamberlain is a veteran plaintiff trial partner at Cohen & Malad, LLP in Indianapolis focusing on catastrophic commercial trucking collisions, traumatic brain injuries, and wrongful death. Board-Certified by the NBTA and a Past President of ITLA, he represents victims across Indiana's freight corridors."
+    },
+    {
+      "slug": "william-winingham-indianapolis",
+      "name": "William E. Winingham Jr.",
+      "firm": "Wilson Kehoe Winingham Injury Lawyers",
+      "credentials": "J.D. · Fellow, ACTL · 2x ITLA Trial Lawyer of the Year",
+      "years": 47,
+      "bar": "Indiana State Bar (1979)",
+      "highlights": "Two-time ITLA Trial Lawyer of the Year (2002, 2022) and Fellow of the American College of Trial Lawyers|Former Assistant U.S. Attorney litigating catastrophic commercial truck crashes and wrongful death across Indiana",
+      "memberships": "Fellow, American College of Trial Lawyers (ACTL)|Board of Directors, Indiana Trial Lawyers Association (ITLA)|Indianapolis Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "2859 N. Meridian St., Indianapolis, IN 46208",
+      "hue": "#5C3A21",
+      "bio": "William E. 'Bill' Winingham Jr. is a founding partner of Wilson Kehoe Winingham Injury Lawyers in Indianapolis, representing plaintiffs in catastrophic commercial vehicle collisions, product liability, and wrongful death. A former Assistant U.S. Attorney and ACTL Fellow, he is a two-time ITLA Trial Lawyer of the Year."
+    }
+  ]
+}

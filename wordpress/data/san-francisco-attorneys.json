@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "California", "slug": "california", "code": "CA" },
+  "city": {
+    "name": "San Francisco",
+    "slug": "san-francisco",
+    "label": "San Francisco Bay Area & Oakland, CA",
+    "page_slug": "san-francisco-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in San Francisco & Oakland, CA",
+    "corridor": "I-80 / I-580 / I-880 / Port of Oakland Freight Corridor",
+    "deadline_note": "California generally enforces a 2-year statute of limitations for personal injury claims (Cal. Civ. Proc. Code § 335.1), shrinking to 6 months for government-owned vehicles or roadway claims—preserving Port of Oakland drayage logs, ELD records, and ECM black-box data early is critical."
+  },
+  "attorneys": [
+    {
+      "slug": "michael-kelly-sf",
+      "name": "Michael A. Kelly",
+      "firm": "Walkup, Melodia, Kelly & Schoenberger",
+      "credentials": "J.D. · Inner Circle of Advocates",
+      "years": 49,
+      "bar": "State Bar of California (#71460)",
+      "highlights": "Senior shareholder at Northern California's premier plaintiff trial firm (est. 1959) with $23.2M and $8.35M verdicts*|Appointed by the California Supreme Court Chief Justice to the CACI Civil Jury Instruction Task Force for over 20 years",
+      "memberships": "Inner Circle of Advocates|Association of Plaintiff Interstate Trucking Lawyers of America (APITLA)|Lawdragon Hall of Fame",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "650 California St, 26th Floor, San Francisco, CA 94108",
+      "hue": "#0F4C5C",
+      "bio": "Michael A. Kelly is a senior shareholder at Walkup, Melodia, Kelly & Schoenberger, one of Northern California's premier plaintiff-only trial firms founded in 1959. Practicing since 1976, he represents catastrophically injured clients and families in major commercial truck, big-rig, and wrongful death cases across the San Francisco Bay Area and Oakland freight corridors."
+    },
+    {
+      "slug": "anthony-label-sf",
+      "name": "Anthony L. Label",
+      "firm": "The Veen Firm, LLP",
+      "credentials": "J.D. · SFTLA Trial Lawyer of the Year",
+      "years": 27,
+      "bar": "State Bar of California (#205920)",
+      "highlights": "Recovered $18.5M in a wrongful death crash case and $7M following a unanimous 7-0 California Supreme Court victory*|Published author on complex commercial trucking liability targeting motor carriers, brokers, shippers, and equipment owners",
+      "memberships": "Past President, San Francisco Trial Lawyers Association (SFTLA)|Board of Directors, Consumer Attorneys of California (CAOC)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "20 Haight St, San Francisco, CA 94102",
+      "hue": "#1E3A5F",
+      "bio": "Anthony L. Label is a trial team leader and partner at The Veen Firm, LLP in San Francisco, exclusively representing plaintiffs in catastrophic injury and wrongful death litigation since 1999. He handles complex commercial trucking and highway collision cases throughout the Bay Area and East Bay, pursuing corporate liability beyond the driver to brokers and shippers."
+    },
+    {
+      "slug": "kevin-morrison-sf",
+      "name": "J. Kevin Morrison",
+      "firm": "Altair Law LLP",
+      "credentials": "J.D. · ABOTA, ACTL & IATL Fellow",
+      "years": 34,
+      "bar": "State Bar of California (#160531)",
+      "highlights": "Past President of SF ABOTA (2024) and Fellow of ABOTA, ACTL, IATL, and the International Society of Barristers|Secured a $13.6M wrongful death recovery and multiple seven- and eight-figure catastrophic big-rig verdicts*",
+      "memberships": "American Board of Trial Advocates (ABOTA)|American College of Trial Lawyers (ACTL)|International Academy of Trial Lawyers (IATL)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "465 California St, 5th Floor, San Francisco, CA 94104",
+      "hue": "#2B4C3F",
+      "bio": "J. Kevin Morrison is a founding partner at Altair Law LLP in San Francisco with over three decades of courtroom experience exclusively representing injured plaintiffs. His practice focuses on severe injury and wrongful death litigation, including major big-rig and commercial truck crashes across the Bay Area's I-80, I-580, and I-880 corridors."
+    },
+    {
+      "slug": "timothy-tietjen-sf",
+      "name": "Timothy G. Tietjen",
+      "firm": "Rouda Feder Tietjen & McGuinn",
+      "credentials": "J.D. · Past President, SFTLA",
+      "years": 44,
+      "bar": "State Bar of California (#104975)",
+      "highlights": "Obtained a $63M brain injury verdict, $47.5M catastrophic injury settlement, and $23M highway collision settlement*|Twice nominated for CAOC California Trial Lawyer of the Year with over 40 years of plaintiff trial experience",
+      "memberships": "Past President, San Francisco Trial Lawyers Association (SFTLA)|Consumer Attorneys of California (CAOC)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "417 Montgomery St, Suite 910, San Francisco, CA 94104",
+      "hue": "#334155",
+      "bio": "Timothy G. Tietjen is a partner at Rouda Feder Tietjen & McGuinn in San Francisco, where he has represented catastrophically injured plaintiffs and grieving families since 1982. He litigates high-stakes commercial vehicle, trucking, and highway wrongful death cases across Northern California and the Bay Area freight corridors."
+    },
+    {
+      "slug": "christopher-dolan-sf",
+      "name": "Christopher B. Dolan",
+      "firm": "Dolan Law Firm",
+      "credentials": "J.D. · Founder & Lead Trial Attorney",
+      "years": 32,
+      "bar": "State Bar of California (#165358)",
+      "highlights": "Led the firm to over $1B in plaintiff recoveries including a $61M jury verdict; named among CA Top 25 Plaintiff Lawyers*|Dedicated San Francisco and Oakland offices representing I-80, I-580, I-880, and Port of Oakland truck crash victims",
+      "memberships": "Past President, San Francisco Trial Lawyers Association (SFTLA)|Consumer Attorneys of California (CAOC)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Underride & Cargo Shift"],
+      "languages": "English, Spanish",
+      "office_address": "1438 Market St, San Francisco, CA 94102 (Oakland Office: 1498 Alice St)",
+      "hue": "#5C3A21",
+      "bio": "Christopher B. Dolan is the founder and lead trial attorney of the Dolan Law Firm, a plaintiff-only trial practice with offices in both San Francisco and Oakland. Admitted to the California Bar in 1993, he represents victims of catastrophic semi-truck and commercial vehicle crashes across the East Bay and Greater Bay Area with full bilingual English and Spanish support."
+    }
+  ]
+}

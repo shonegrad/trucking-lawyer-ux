@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Pennsylvania", "slug": "pennsylvania", "code": "PA" },
+  "city": {
+    "name": "Harrisburg",
+    "slug": "harrisburg",
+    "label": "Harrisburg & Carlisle (I-81), PA",
+    "page_slug": "harrisburg-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Harrisburg & Carlisle (I-81), PA",
+    "corridor": "I-81 / I-76 PA Turnpike / I-83 Central PA Logistics Spine",
+    "deadline_note": "I-81 through Carlisle and Harrisburg is one of the busiest tractor-trailer distribution corridors in the eastern U.S. Pennsylvania enforces a 2-year statute of limitations (42 Pa. C.S. § 5524) and a 6-month notice rule for public-agency claims—preserve ELD and black-box data promptly."
+  },
+  "attorneys": [
+    {
+      "slug": "scott-cooper-harrisburg",
+      "name": "Scott B. Cooper",
+      "firm": "Schmidt Kramer, P.C.",
+      "credentials": "J.D. · Past President, PAJ · AV Preeminent",
+      "years": 32,
+      "bar": "Pennsylvania Bar (#70242, 1994)",
+      "highlights": "Secured $2.2M federal verdict (M.D. Pa.) in fatal fiery I-78 truck crash and $875K I-83 tractor-trailer mediation recovery*|Past President of the Pennsylvania Association for Justice focusing on I-81, I-83, and I-78 commercial trucking trials",
+      "memberships": "Past President, Pennsylvania Association for Justice (PAJ)|Dauphin County Bar Association|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "209 State Street, Harrisburg, PA 17101",
+      "hue": "#0F4C5C",
+      "bio": "Scott B. Cooper is a senior plaintiff trial and appellate partner at Schmidt Kramer in Harrisburg, concentrating on commercial truck crashes, catastrophic motor vehicle litigation, and complex insurance coverage disputes across Central Pennsylvania. A Past President of PAJ, he has secured seven-figure federal verdicts along I-81, I-83, and I-78."
+    },
+    {
+      "slug": "matthew-rosenberg-harrisburg",
+      "name": "Matthew P. Rosenberg",
+      "firm": "Handler, Henning & Rosenberg LLC",
+      "credentials": "J.D. · Partner · AAJ & PAJ Board of Governors",
+      "years": 21,
+      "bar": "Pennsylvania Bar (#201485, 2005)|New Jersey Bar",
+      "highlights": "Leads catastrophic 18-wheeler and commercial vehicle litigation across Harrisburg and Carlisle offices (firm est. 1922)|Former judicial clerk to Chief Justice Thomas Saylor of the Supreme Court of Pennsylvania",
+      "memberships": "Board of Governors, AAJ|Board of Governors, PAJ|Dauphin County Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "4400 Deer Path Road, Suite 205, Harrisburg, PA 17110",
+      "hue": "#1E3A5F",
+      "bio": "Matthew P. Rosenberg is a partner and owner at Handler, Henning & Rosenberg LLC, a Central Pennsylvania plaintiff trial firm established in 1922 with offices in Harrisburg and Carlisle. A former Pennsylvania Supreme Court clerk, he represents victims of catastrophic commercial truck crashes along I-81, I-83, and the Pennsylvania Turnpike."
+    },
+    {
+      "slug": "clark-devere-harrisburg",
+      "name": "Clark DeVere",
+      "firm": "Metzger Wickersham",
+      "credentials": "J.D. · Managing Shareholder",
+      "years": 33,
+      "bar": "Pennsylvania Bar (#68768, 1993)",
+      "highlights": "Secured tens of millions in verdicts and settlements across roughly 1,500 plaintiff injury cases*|Named to the Central Penn Business Journal Power List for Personal Injury Lawyers",
+      "memberships": "Million Dollar Advocates Forum|Dauphin County Bar Association|Pennsylvania Association for Justice (PAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "2321 Paxton Church Road, Harrisburg, PA 17110",
+      "hue": "#2B4C3F",
+      "bio": "Clark DeVere is Managing Shareholder at Metzger Wickersham in Harrisburg, bringing over three decades of plaintiff-only trial experience in commercial truck accidents, catastrophic motor vehicle collisions, and wrongful death throughout Harrisburg, Carlisle, and Central Pennsylvania."
+    },
+    {
+      "slug": "richard-freeburn-harrisburg",
+      "name": "Richard E. Freeburn",
+      "firm": "Freeburn Law",
+      "credentials": "J.D. · Founder · AV Preeminent",
+      "years": 47,
+      "bar": "Pennsylvania Bar (#30965, 1979)",
+      "highlights": "Secured $2.4M wrongful death settlement in fatal tractor-trailer crash and $1.8M PA Turnpike commercial truck settlement*|Over four decades representing injured plaintiffs across Central Pennsylvania and the I-81 freight corridor",
+      "memberships": "Pennsylvania Association for Justice (PAJ)|Dauphin County Bar Association|Pennsylvania Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "3901 North Front Street, Harrisburg, PA 17110",
+      "hue": "#334155",
+      "bio": "Richard E. Freeburn founded Freeburn Law in Harrisburg, dedicating more than four decades exclusively to plaintiff personal injury, commercial trucking crashes, and wrongful death litigation across Central Pennsylvania. A former Pennsylvania Superior Court clerk, he has achieved multi-million-dollar recoveries in fatal tractor-trailer and PA Turnpike cases."
+    },
+    {
+      "slug": "christopher-marzzacco-harrisburg",
+      "name": "Christopher J. Marzzacco",
+      "firm": "Marzzacco Niven & Associates",
+      "credentials": "J.D. · Managing Partner · AAJ Trucking Group",
+      "years": 30,
+      "bar": "Pennsylvania Bar (#78262, 1996)",
+      "highlights": "Recovered $1.85M for family in fatal Harrisburg commercial truck crash; member of AAJ Trucking Litigation Group*|Leads rapid ECM, dashcam, and ELD evidence preservation along the I-81 and I-83 distribution corridors",
+      "memberships": "AAJ Trucking Litigation Group|Million Dollar Advocates Forum|Dauphin County Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "945 East Park Drive, Suite 103, Harrisburg, PA 17111",
+      "hue": "#5C3A21",
+      "bio": "Christopher J. Marzzacco is Founding and Managing Partner of Marzzacco Niven & Associates in Harrisburg, representing catastrophic injury and wrongful death victims across Dauphin and Cumberland Counties. A member of the AAJ Trucking Litigation Group, he leads rapid ECM, dashcam, and ELD preservation in I-81 and I-83 crashes."
+    }
+  ]
+}

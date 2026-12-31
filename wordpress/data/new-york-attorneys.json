@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "New York", "slug": "new-york", "code": "NY" },
+  "city": {
+    "name": "New York",
+    "slug": "new-york",
+    "label": "New York City, NY",
+    "page_slug": "new-york-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in New York City, NY",
+    "corridor": "I-95 Cross Bronx Expy / I-278 BQE / Hunts Point & Port of NY Freight",
+    "deadline_note": "New York enforces a 3-year statute of limitations for personal injury (CPLR § 214), 2 years for wrongful death, and a strict 90-day Notice of Claim for municipal/public-authority vehicles (e.g. NYC sanitation or MTA)—preserving carrier ELD logs, dashcam video, and ECM black-box data immediately is critical."
+  },
+  "attorneys": [
+    {
+      "slug": "daniel-otoole-nyc",
+      "name": "Daniel P. O'Toole",
+      "firm": "Block O'Toole & Murphy, LLP",
+      "credentials": "J.D. · Managing Partner · NYC Lawyer of the Year",
+      "years": 33,
+      "bar": "New York State Bar (1993)",
+      "highlights": "Over $1B in career verdicts and settlements across NY catastrophic injury trials*|Secured a $110.1M Brooklyn jury verdict and $32.7M Suffolk County motor vehicle verdict*",
+      "memberships": "Board of Directors, New York State Trial Lawyers Association (NYSTLA)|Best Lawyers NYC Lawyer of the Year|The Irish Legal 100",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English, Spanish",
+      "office_address": "1 Penn Plaza, Suite 4850, New York, NY 10119",
+      "hue": "#0F4C5C",
+      "bio": "Daniel P. O'Toole is Managing Partner at Block O'Toole & Murphy, LLP in Manhattan, where he represents plaintiffs in catastrophic motor vehicle, commercial trucking, and wrongful death litigation across all five boroughs. Admitted to the New York State Bar in 1993, he has recovered over $1 billion in verdicts and settlements and serves on the Board of Directors of NYSTLA."
+    },
+    {
+      "slug": "jeff-korek-nyc",
+      "name": "Jeff S. Korek",
+      "firm": "Gersowitz Libo & Korek, P.C.",
+      "credentials": "J.D. · Past President, NYSTLA & NYC ABOTA",
+      "years": 40,
+      "bar": "New York State Bar (1986, #2089290)|New Jersey Bar|U.S. Supreme Court",
+      "highlights": "Past President of both NYSTLA and the New York City Chapter of ABOTA|Secured an $18.5M Bronx River Parkway highway crash settlement during the 13th week of trial*",
+      "memberships": "Past President, New York State Trial Lawyers Association (NYSTLA)|Past President, ABOTA (NYC Chapter)|Litigation Counsel of America",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "FMCSA / ELD Violations"],
+      "languages": "English",
+      "office_address": "140 Broadway, Suite 4540, New York, NY 10005",
+      "hue": "#1E3A5F",
+      "bio": "Jeff S. Korek is a Senior Trial Partner at Gersowitz Libo & Korek, P.C. in Lower Manhattan, litigating catastrophic commercial vehicle, truck accident, and wrongful death cases across New York and New Jersey. Dual-admitted in NY and NJ since 1986 and a Past President of both NYSTLA and NYC ABOTA, he handles high-stakes metro highway litigation."
+    },
+    {
+      "slug": "benedict-morelli-nyc",
+      "name": "Benedict P. Morelli",
+      "firm": "Morelli Law Firm, PLLC",
+      "credentials": "J.D. · Founding Trial Partner",
+      "years": 49,
+      "bar": "New York State Bar (1977)|U.S. Supreme Court",
+      "highlights": "Lead trial counsel in the landmark Walmart commercial trucking litigation involving federal hours-of-service violations|Over $1B in verdicts and settlements in catastrophic personal injury and wrongful death*",
+      "memberships": "New York State Trial Lawyers Association (NYSTLA)|American Association for Justice (AAJ)|The National Trial Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "777 Third Avenue, 38th Floor, New York, NY 10017",
+      "hue": "#2B4C3F",
+      "bio": "Benedict P. Morelli is the Founding Partner of Morelli Law Firm, PLLC in Midtown Manhattan, focusing exclusively on plaintiff-side catastrophic injury, commercial trucking, and wrongful death trials. Admitted to the New York Bar in 1977, he led the landmark Walmart tractor-trailer litigation and has secured over $1 billion for injured plaintiffs."
+    },
+    {
+      "slug": "kenneth-halperin-nyc",
+      "name": "Kenneth J. Halperin",
+      "firm": "Wingate, Russotti, Shapiro, Moses & Halperin, LLP",
+      "credentials": "J.D. · Commercial Trucking Trial Partner",
+      "years": 33,
+      "bar": "New York State Bar (1993, #2549905)|S.D.N.Y. & E.D.N.Y.",
+      "highlights": "Secured a $3.3M Brooklyn Bridge commercial truck collision recovery and $1.3M commercial truck sideswipe settlement*|Three decades litigating NYC tractor-trailer, box-truck, and municipal truck crashes across all five boroughs",
+      "memberships": "New York State Trial Lawyers Association (NYSTLA)|New York Metro Super Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English, Spanish",
+      "office_address": "420 Lexington Avenue, Suite 2700, New York, NY 10170",
+      "hue": "#334155",
+      "bio": "Kenneth J. Halperin is a Partner at Wingate, Russotti, Shapiro, Moses & Halperin, LLP in Midtown Manhattan, representing plaintiffs in commercial truck, tractor-trailer, and catastrophic personal injury lawsuits across New York City. Admitted to the NY Bar in 1993 and federal courts (S.D.N.Y. & E.D.N.Y.), he has secured multiple seven-figure NYC commercial vehicle recoveries."
+    },
+    {
+      "slug": "vito-cannavo-nyc",
+      "name": "Vito A. Cannavo",
+      "firm": "Sullivan Papain Block McManus Coffinas & Cannavo P.C.",
+      "credentials": "J.D. · Member & Director · NYC Lawyer of the Year",
+      "years": 47,
+      "bar": "New York State Bar (1979)",
+      "highlights": "Heads General Negligence trial unit at one of New York's most storied plaintiff firms with multi-billion-dollar recoveries*|Named Best Lawyers NYC Lawyer of the Year in Personal Injury Litigation - Plaintiffs",
+      "memberships": "New York State Trial Lawyers Association (NYSTLA)|Past President, Columbian Lawyers Association|Best Lawyers in America",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "FMCSA / ELD Violations"],
+      "languages": "English, Spanish",
+      "office_address": "120 Broadway, 27th Floor, New York, NY 10271",
+      "hue": "#5C3A21",
+      "bio": "Vito A. Cannavo is a Member and Director at Sullivan Papain Block McManus Coffinas & Cannavo P.C. in Lower Manhattan, heading a General Negligence trial unit handling catastrophic commercial vehicle, truck accident, and wrongful death claims. Admitted in 1979, he has been honored by Best Lawyers as NYC Personal Injury Litigation Lawyer of the Year."
+    }
+  ]
+}

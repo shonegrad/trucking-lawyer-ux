@@ -1,0 +1,99 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Georgia", "slug": "georgia", "code": "GA" },
+  "city": {
+    "name": "Atlanta",
+    "slug": "atlanta",
+    "label": "Atlanta, GA",
+    "page_slug": "atlanta-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Atlanta, GA",
+    "corridor": "I-75 / I-85 / I-285 / I-20 Atlanta Freight Perimeter",
+    "deadline_note": "Georgia generally allows 2 years from the crash date to file a personal injury lawsuit (O.C.G.A. § 9-3-33), with shorter ante-litem notice deadlines (6–12 months) if a municipal or state vehicle is involved."
+  },
+  "attorneys": [
+    {
+      "slug": "joe-fried-atlanta",
+      "name": "Joseph A. “Joe” Fried",
+      "firm": "Fried Goldberg LLC",
+      "credentials": "J.D. · NBTA Board Certified in Truck Accident Law",
+      "years": 30,
+      "bar": "State Bar of Georgia|Federal & Multi-State Trial Courts",
+      "highlights": "Co-founder of the Academy of Truck Accident Attorneys (ATAA) & among the first NBTA Board Certified Truck Accident Lawyers|Former police officer with crash-reconstruction training & co-author of Understanding Motor Carrier Claims",
+      "memberships": "Co-Founder, Academy of Truck Accident Attorneys (ATAA)|NBTA Board Certified in Truck Accident Law|Past Chair, AAJ Truck Litigation Group",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Underride & Cargo Shift", "Wrongful Death"],
+      "office_address": "Atlanta, GA",
+      "hue": "#0F4C5C",
+      "bio": "Joseph A. “Joe” Fried co-founded Fried Goldberg LLC in Atlanta, one of the nation’s premier law firms dedicated to commercial truck and bus crash litigation. Co-founder of the Academy of Truck Accident Attorneys (ATAA), former police officer with crash-investigation training, and among the first attorneys Board Certified in Truck Accident Law by the NBTA, he co-authored the legal treatise Understanding Motor Carrier Claims."
+    },
+    {
+      "slug": "michael-goldberg-atlanta",
+      "name": "Michael L. Goldberg",
+      "firm": "Fried Goldberg LLC",
+      "credentials": "J.D. · Founding Partner",
+      "years": 30,
+      "bar": "State Bar of Georgia|Georgia State & Federal Courts",
+      "highlights": "Co-founder of Fried Goldberg LLC dedicated to catastrophic tractor-trailer and commercial carrier litigation|Recognized nationally for landmark Georgia courtroom verdicts in commercial trucking cases",
+      "memberships": "Academy of Truck Accident Attorneys (ATAA)|Best Lawyers in America|Georgia Trial Lawyers Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Atlanta, GA",
+      "hue": "#1E3A5F",
+      "bio": "Michael L. Goldberg is a founding partner of Fried Goldberg LLC in Atlanta, focusing on catastrophic injury and wrongful death litigation arising from 18-wheeler and commercial vehicle collisions across I-75, I-85, I-285, and Georgia highways. He is widely recognized for taking complex motor carrier liability cases to jury verdict."
+    },
+    {
+      "slug": "james-butler-atlanta",
+      "name": "James E. Butler, Jr.",
+      "firm": "Butler Prather LLP",
+      "credentials": "J.D. · Founding Partner",
+      "years": 48,
+      "bar": "State Bar of Georgia (1977)|Litigated Across 30+ States",
+      "highlights": "Past President of the Georgia Trial Lawyers Association with decades of record-setting Georgia civil verdicts|Handles catastrophic commercial truck, vehicle defect, and wrongful death litigation",
+      "memberships": "Past President, Georgia Trial Lawyers Association (GTLA)|The National Trial Lawyers|Georgia Super Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "office_address": "Atlanta & Columbus, GA",
+      "hue": "#2B4C3F",
+      "bio": "James E. Butler, Jr. is a founding partner of Butler Prather LLP, admitted to the State Bar of Georgia in 1977 after graduating cum laude from the University of Georgia School of Law. A Past President of the Georgia Trial Lawyers Association, he has secured landmark verdicts in commercial trucking, product defect, and catastrophic wrongful death cases nationwide."
+    },
+    {
+      "slug": "michael-geoffroy-atlanta",
+      "name": "Michael Geoffroy",
+      "firm": "MG Law",
+      "credentials": "J.D. · Founding Attorney",
+      "years": 22,
+      "bar": "State Bar of Georgia|Supreme Court of Georgia|Northern District of Georgia",
+      "highlights": "Elected member of the State Bar of Georgia Board of Governors & Past President of the Young Lawyers Division|Over 20 years representing Georgia victims of severe commercial truck crashes and wrongful death",
+      "memberships": "Board of Governors, State Bar of Georgia|Georgia Trial Lawyers Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Metro Atlanta / Conyers, GA",
+      "hue": "#334155",
+      "bio": "Michael Geoffroy founded MG Law after earning his J.D. from the University of Georgia School of Law. Serving on the State Bar of Georgia Board of Governors and admitted to the Georgia Supreme Court and Northern District of Georgia, he focuses on catastrophic personal injury, 18-wheeler highway wrecks, and wrongful death litigation."
+    },
+    {
+      "slug": "lance-lourie-atlanta",
+      "name": "Lance D. Lourie",
+      "firm": "Cunningham Bounds (Atlanta)",
+      "credentials": "J.D. · Senior Trial Counsel",
+      "years": 40,
+      "bar": "State Bar of Georgia (1985)|Tennessee Bar",
+      "highlights": "Spent first 12 years defending corporate/insurance clients before dedicating practice exclusively to injured plaintiffs|Vice President at Large & Executive Committee member, Georgia Trial Lawyers Association",
+      "memberships": "Executive Committee, Georgia Trial Lawyers Association (GTLA)|State Bar of Georgia (since 1985)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death"],
+      "office_address": "Atlanta, GA",
+      "hue": "#5C3A21",
+      "bio": "Lance D. Lourie has been admitted to the State Bar of Georgia since 1985 and is also licensed in Tennessee. After spending the first twelve years of his career on the defense side, he shifted permanently to plaintiff trial advocacy, serving on the Executive Committee of the Georgia Trial Lawyers Association and litigating catastrophic injury and commercial vehicle cases."
+    },
+    {
+      "slug": "kenneth-nugent-atlanta",
+      "name": "Kenneth S. “Ken” Nugent",
+      "firm": "Kenneth S. Nugent, P.C.",
+      "credentials": "J.D. · Founding Attorney",
+      "years": 46,
+      "bar": "State Bar of Georgia (1980)",
+      "highlights": "Founder of one of the Southeast’s largest plaintiff-only personal injury and commercial truck accident firms|Emory Law graduate (1980) with statewide Georgia offices serving Atlanta, Savannah, and Macon corridors",
+      "memberships": "State Bar of Georgia (since 1980)|Georgia Trial Lawyers Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations"],
+      "office_address": "Atlanta, GA",
+      "hue": "#1D4E4F",
+      "bio": "Kenneth S. “Ken” Nugent earned his J.D. from Emory University School of Law in 1980 and founded Kenneth S. Nugent, P.C. in Atlanta. Leading one of Georgia’s largest plaintiff-only injury teams, his firm represents motorists injured in tractor-trailer collisions across Atlanta’s I-285 perimeter and throughout the Southeast."
+    }
+  ]
+}

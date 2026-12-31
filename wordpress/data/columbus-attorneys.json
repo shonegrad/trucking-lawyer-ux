@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Ohio", "slug": "ohio", "code": "OH" },
+  "city": {
+    "name": "Columbus",
+    "slug": "columbus",
+    "label": "Columbus, OH",
+    "page_slug": "columbus-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Columbus, OH",
+    "corridor": "I-70 / I-71 / I-270 / Rickenbacker Intermodal Freight Hub",
+    "deadline_note": "Ohio enforces a 2-year statute of limitations for personal injury and wrongful death (Ohio Rev. Code § 2305.10 / § 2125.02)—preserving I-70/I-71 carrier ELD logs, Rickenbacker drayage records, and ECM black-box data promptly is essential."
+  },
+  "attorneys": [
+    {
+      "slug": "dj-young-columbus",
+      "name": "D.J. Young III",
+      "firm": "The Law Firm for Truck Safety",
+      "credentials": "J.D. · NBTA Board Certified in Truck Accident Law · CDL Holder",
+      "years": 28,
+      "bar": "Ohio Bar (#0071839, 1998)|Texas & Virginia Bars",
+      "highlights": "NBTA Board Certified in Truck Accident Law and active Class A CDL holder; preserved Ohio's record $42.4M trucking verdict on appeal*|Secured $7.65M wrongful death trucking verdict holding a motor carrier directly liable for managerial negligence*",
+      "memberships": "Academy of Truck Accident Attorneys (ATAA)|National Board of Trial Advocacy (NBTA)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "8740 Orion Place, Suite 320, Columbus, OH 43240",
+      "hue": "#0F4C5C",
+      "bio": "D.J. Young III manages the Columbus office of The Law Firm for Truck Safety and is Board Certified in Truck Accident Law by the NBTA. A Notre Dame Law magna cum laude graduate who holds an active Class A Commercial Driver's License, he represents catastrophic trucking crash victims across I-70, I-71, and Central Ohio."
+    },
+    {
+      "slug": "michael-rourke-columbus",
+      "name": "Michael J. Rourke",
+      "firm": "Rourke & Blumenthal, LLC",
+      "credentials": "J.D. · Fellow, American College of Trial Lawyers",
+      "years": 45,
+      "bar": "Ohio Bar (1981)|U.S. District Court, S.D. Ohio",
+      "highlights": "Tried over 100 jury trials to verdict across Ohio counties with hundreds of millions recovered for injured plaintiffs*|Harvard Law cum laude graduate recognized in Best Lawyers in America since 2002 for catastrophic injury trials",
+      "memberships": "Fellow, American College of Trial Lawyers (ACTL)|Multi-Million Dollar Advocates Forum|Ohio Association for Justice (OAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "FMCSA / ELD Violations"],
+      "languages": "English",
+      "office_address": "495 South High Street, Suite 450, Columbus, OH 43215",
+      "hue": "#1E3A5F",
+      "bio": "Michael J. Rourke is a founding partner of Rourke & Blumenthal, LLC in downtown Columbus and a Harvard Law cum laude graduate. Over more than four decades of plaintiff-only trial practice, he has tried over 100 jury trials and litigated severe tractor-trailer collisions across Central Ohio."
+    },
+    {
+      "slug": "travis-mohler-columbus",
+      "name": "Travis T. Mohler",
+      "firm": "Colombo Law",
+      "credentials": "J.D. · OAJ Trucking Safety Chair",
+      "years": 18,
+      "bar": "Ohio Bar (2008)|West Virginia Bar (2008)",
+      "highlights": "Serves as Trucking Safety Chair for the Ohio Association for Justice focusing exclusively on truck crash victims|Co-counsel on multi-million-dollar commercial trucking recoveries including $18.25M, $12M, and $5.5M settlements*",
+      "memberships": "Trucking Safety Chair, Ohio Association for Justice (OAJ)|American Association for Justice (AAJ)|The National Trial Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "4016 Townsfair Way, Suite 210, Columbus, OH 43219",
+      "hue": "#2B4C3F",
+      "bio": "Travis T. Mohler is a Columbus-based plaintiff trial partner at Colombo Law focusing exclusively on severe commercial truck crashes and wrongful death across Central Ohio and the Rickenbacker freight corridor. As Trucking Safety Chair of the OAJ, he leads complex FMCSA compliance and black-box investigations."
+    },
+    {
+      "slug": "ben-cooper-columbus",
+      "name": "C. Benjamin \"Ben\" Cooper",
+      "firm": "Cooper Elliott",
+      "credentials": "J.D. · Trial & Appellate Partner · ATAA Member",
+      "years": 15,
+      "bar": "Ohio Bar (2015)|Virginia (2011) & D.C. (2012) Bars",
+      "highlights": "Former U.S. Court of Appeals for the Sixth Circuit judicial clerk and UVA Law graduate|Holds motor carriers, freight brokers, and shippers accountable in catastrophic Central Ohio trucking litigation",
+      "memberships": "Academy of Truck Accident Attorneys (ATAA)|American Association for Justice (AAJ)|Ohio Association for Justice (OAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "FMCSA / ELD Violations"],
+      "languages": "English",
+      "office_address": "305 West Nationwide Boulevard, Columbus, OH 43215",
+      "hue": "#334155",
+      "bio": "C. Benjamin 'Ben' Cooper is a trial and appellate partner at Cooper Elliott in downtown Columbus focusing on catastrophic personal injury, commercial trucking collisions, and wrongful death. A former Sixth Circuit clerk and ATAA member, he represents victims across Columbus and the I-70/I-71 corridors."
+    },
+    {
+      "slug": "mark-kitrick-columbus",
+      "name": "Mark M. Kitrick",
+      "firm": "Kitrick, Lewis & Staley-Sladek Co., L.P.A.",
+      "credentials": "J.D. · Past President, OAJ & Ohio ABOTA",
+      "years": 45,
+      "bar": "Ohio Bar (1981)",
+      "highlights": "Past President of the Ohio Association for Justice, Central Ohio Association for Justice, and Ohio Chapter of ABOTA|Secured numerous multi-million-dollar verdicts and settlements in semi-truck crashes and wrongful death*",
+      "memberships": "Past President, Ohio ABOTA|Past President, Ohio Association for Justice (OAJ)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "5080 Tuttle Crossing Blvd., Suite 320, Dublin, OH 43016",
+      "hue": "#5C3A21",
+      "bio": "Mark M. Kitrick is founding senior partner of Kitrick, Lewis & Staley-Sladek Co., L.P.A., serving Greater Columbus from its I-270 corridor office. Over four decades of plaintiff-only trial advocacy, he has served as President of both the OAJ and Ohio ABOTA while litigating catastrophic semi-truck collisions."
+    }
+  ]
+}

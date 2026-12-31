@@ -1,0 +1,99 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Tennessee", "slug": "tennessee", "code": "TN" },
+  "city": {
+    "name": "Chattanooga",
+    "slug": "chattanooga",
+    "label": "Chattanooga, TN",
+    "page_slug": "chattanooga-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Chattanooga, TN",
+    "corridor": "I-75 / I-24 / I-59 Tri-State Freight Corridor",
+    "deadline_note": "Tennessee enforces a strict 1-year statute of limitations for personal injury claims (Tenn. Code Ann. § 28-3-104). Crashes crossing the Georgia or Alabama state lines near Chattanooga may also involve multi-state jurisdiction rules."
+  },
+  "attorneys": [
+    {
+      "slug": "morgan-adams-chattanooga",
+      "name": "Morgan Adams",
+      "firm": "Truck Wreck Justice · Law Offices of Morgan Adams",
+      "credentials": "J.D. · Trucking Trial Specialist",
+      "years": 30,
+      "bar": "Tennessee|Georgia|Federal Courts",
+      "highlights": "Dedicated commercial motor vehicle litigation practice focused specifically on heavy truck and bus wrecks|Past Chair & Lifetime Achievement Award recipient, AAJ Interstate Trucking Litigation Group",
+      "memberships": "Academy of Truck Accident Attorneys (ATAA)|Board of Governors, Tennessee Association for Justice|Past President, Chattanooga Trial Lawyers Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Underride & Cargo Shift", "Wrongful Death"],
+      "office_address": "1419 Market St, Chattanooga, TN 37402",
+      "hue": "#0F4C5C",
+      "bio": "Morgan Adams leads Truck Wreck Justice (Law Offices of Morgan Adams) on Market Street in Chattanooga, focusing on commercial motor vehicle and tractor-trailer crash litigation across Tennessee and the Southeast. A Past Chair and Lifetime Achievement Award recipient of the American Association for Justice Interstate Trucking Litigation Group, he is a Past President of the Chattanooga Trial Lawyers Association and serves on the Board of Governors of the Tennessee Association for Justice."
+    },
+    {
+      "slug": "patrick-cruise-chattanooga",
+      "name": "Patrick Cruise",
+      "firm": "The Hamilton Firm",
+      "credentials": "J.D. · NBTA Board Certified in Truck Accident Law",
+      "years": 20,
+      "bar": "Tennessee|Georgia|Alabama",
+      "highlights": "Board Certified in Truck Accident Law by the National Board of Trial Advocacy (NBTA)|Litigates complex tri-state I-75, I-24, and I-59 commercial tractor-trailer wrecks across TN, GA, and AL",
+      "memberships": "Academy of Truck Accident Attorneys (ATAA)|AAJ Interstate Trucking Litigation Group|Former Board Member, Tennessee Trial Lawyers Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "601 E. Main St, Chattanooga, TN 37408",
+      "hue": "#1E3A5F",
+      "bio": "Patrick Cruise practices with The Hamilton Firm in Chattanooga and holds elite Board Certification in Truck Accident Law from the National Board of Trial Advocacy (NBTA). An active member of the Academy of Truck Accident Attorneys and the AAJ Trucking Litigation Group, he handles multi-state commercial semi-truck collisions across Tennessee, Georgia, and Alabama."
+    },
+    {
+      "slug": "danny-ellis-chattanooga",
+      "name": "Danny R. Ellis",
+      "firm": "Truck Wreck Justice · Law Offices of Morgan Adams",
+      "credentials": "J.D. · NBTA Board Certified in Truck Accident Law",
+      "years": 25,
+      "bar": "Tennessee State & Federal Courts",
+      "highlights": "Board Certified in Truck Accident Law by the National Board of Trial Advocacy (NBTA)|Past President of the Tennessee Trial Lawyers Association focusing on catastrophic trucking collisions",
+      "memberships": "Academy of Truck Accident Attorneys (ATAA)|Past President, Tennessee Trial Lawyers Association (TTLA)|Mid-South Super Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Underride & Cargo Shift"],
+      "office_address": "1419 Market St, Chattanooga, TN 37402",
+      "hue": "#2B4C3F",
+      "bio": "Danny R. Ellis is Board Certified in Truck Accident Law by the National Board of Trial Advocacy (NBTA) and practices in Chattanooga alongside Morgan Adams. A Past President of the Tennessee Trial Lawyers Association and active member of the Academy of Truck Accident Attorneys, he represents seriously injured motorists in federal FMCSA and commercial carrier liability cases."
+    },
+    {
+      "slug": "jay-kennamer-chattanooga",
+      "name": "James R. “Jay” Kennamer",
+      "firm": "The McMahan Law Firm",
+      "credentials": "J.D., LL.M. · NBTA Certified Civil Trial Specialist",
+      "years": 33,
+      "bar": "Tennessee (1993)|Alabama (1992)|Georgia (2004)|U.S. Court of Appeals — 6th Circuit",
+      "highlights": "Board Certified Civil Trial Specialist by the National Board of Trial Advocacy (NBTA)|Tri-state licensed across Tennessee, Georgia, and Alabama for Chattanooga border freight crashes",
+      "memberships": "Million Dollar Advocates Forum|Tennessee Association for Justice Circle of Advocates",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death"],
+      "office_address": "Chattanooga, TN",
+      "hue": "#334155",
+      "bio": "James R. “Jay” Kennamer is a Board Certified Civil Trial Specialist through the National Board of Trial Advocacy practicing with The McMahan Law Firm in Chattanooga. Licensed in Tennessee, Georgia, and Alabama as well as the Sixth Circuit, he represents victims of commercial truck collisions and severe personal injury across the tri-state freight corridor."
+    },
+    {
+      "slug": "jeffrey-rufolo-chattanooga",
+      "name": "Jeffrey W. Rufolo",
+      "firm": "Summers, Rufolo & Rodgers, P.C.",
+      "credentials": "J.D. · Fellow, American College of Trial Lawyers",
+      "years": 32,
+      "bar": "Tennessee Supreme Court · Tennessee State & Federal Courts",
+      "highlights": "Over 30 years of Chattanooga trial practice with more than 75 cases tried to verdict|Fellow of the American College of Trial Lawyers handling complex personal injury and trucking litigation",
+      "memberships": "Fellow, American College of Trial Lawyers (ACTL)|Mid-South Super Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Chattanooga, TN",
+      "hue": "#5C3A21",
+      "bio": "Jeffrey W. Rufolo is a veteran partner at Summers, Rufolo & Rodgers, P.C., a Chattanooga trial firm established in 1969. Inducted as a Fellow of the American College of Trial Lawyers with more than 75 cases tried to verdict, he represents injured plaintiffs in complex tractor-trailer collisions, catastrophic injury claims, and workplace-related crashes."
+    },
+    {
+      "slug": "mark-warren-chattanooga",
+      "name": "C. Mark Warren",
+      "firm": "Warren & Griffin, P.C.",
+      "credentials": "J.D. · Co-Founder",
+      "years": 37,
+      "bar": "Tennessee|Georgia|Federal District Courts",
+      "highlights": "Co-founder of one of Chattanooga’s largest plaintiff personal injury firms handling 18-wheeler crashes on I-75 and I-24|Licensed in both Tennessee and Georgia state and federal courts",
+      "memberships": "The National Trial Lawyers Top 100|Tennessee Trial Lawyers Association (TTLA)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death"],
+      "office_address": "Chattanooga, TN",
+      "hue": "#1D4E4F",
+      "bio": "C. Mark Warren co-founded Warren & Griffin, P.C. in Chattanooga after earning his J.D. with honors from the University of Tennessee in 1989. Licensed in state and federal courts across Tennessee and Georgia, he leads a regional personal injury trial team representing motorists injured in commercial semi-truck and highway crashes on a contingency-fee basis."
+    }
+  ]
+}

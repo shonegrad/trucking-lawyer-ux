@@ -1,0 +1,85 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Pennsylvania", "slug": "pennsylvania", "code": "PA" },
+  "city": {
+    "name": "Philadelphia",
+    "slug": "philadelphia",
+    "label": "Philadelphia & I-81 Corridor, PA",
+    "page_slug": "philadelphia-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Philadelphia & Eastern PA",
+    "corridor": "I-95 / I-76 / I-78 / I-81 Northeast Freight Corridor",
+    "deadline_note": "Pennsylvania generally enforces a 2-year statute of limitations for personal injury and wrongful death claims (42 Pa. C.S. § 5524)—early spoliation letters are essential along the busy I-95, I-78, and I-81 warehouse corridors."
+  },
+  "attorneys": [
+    {
+      "slug": "marion-munley-pennsylvania",
+      "name": "Marion Munley",
+      "firm": "Munley Law",
+      "credentials": "J.D. · NBTA Board Certified in Truck Accident Law",
+      "years": 38,
+      "bar": "Pennsylvania Bar|NBTA Board Certified Truck Accident & Civil Trial Law",
+      "highlights": "NBTA Board Certified in Truck Accident Law & Past Chair of the AAJ Trucking Litigation Group|Nationally recognized Pennsylvania trial lawyer dedicated to catastrophic 18-wheeler crashes along I-81, I-78 & I-95",
+      "memberships": "NBTA Board Certified in Truck Accident Law|Past Chair, AAJ Trucking Litigation Group|Academy of Truck Accident Attorneys (ATAA)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Underride & Cargo Shift", "Wrongful Death"],
+      "office_address": "Philadelphia, Allentown & Scranton, PA",
+      "hue": "#0F4C5C",
+      "bio": "Marion Munley is a partner at Munley Law serving Philadelphia, Allentown, Scranton, and statewide Pennsylvania. Board Certified in Truck Accident Law and Civil Trial Advocacy by the National Board of Trial Advocacy and Past Chair of the AAJ Trucking Litigation Group, she focuses on catastrophic commercial tractor-trailer litigation."
+    },
+    {
+      "slug": "daniel-munley-pennsylvania",
+      "name": "Daniel W. Munley",
+      "firm": "Munley Law",
+      "credentials": "J.D. · NBTA Board Certified in Truck Accident Law",
+      "years": 30,
+      "bar": "Pennsylvania Bar|NBTA Board Certified Truck Accident Law",
+      "highlights": "NBTA Board Certified in Truck Accident Law & Past Chair of the AAJ Trucking Litigation Group|Focuses exclusively on representing victims of severe 18-wheeler and commercial carrier wrecks across PA & Northeast",
+      "memberships": "NBTA Board Certified in Truck Accident Law|Past Chair, AAJ Trucking Litigation Group|Pennsylvania Association for Justice",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Philadelphia, Allentown & Scranton, PA",
+      "hue": "#1E3A5F",
+      "bio": "Daniel W. Munley is a partner at Munley Law and is Board Certified in Truck Accident Law by the National Board of Trial Advocacy. A Past Chair of the American Association for Justice Trucking Litigation Group, he litigates high-stakes commercial vehicle crashes across I-81, I-78, I-76, and I-95."
+    },
+    {
+      "slug": "robert-mongeluzzi-philadelphia",
+      "name": "Robert J. Mongeluzzi",
+      "firm": "Saltz Mongeluzzi Bendesky P.C.",
+      "credentials": "J.D. · Founding Partner",
+      "years": 44,
+      "bar": "Pennsylvania Bar|New Jersey Bar|Federal Courts",
+      "highlights": "Founding partner of Philadelphia trial powerhouse Saltz Mongeluzzi Bendesky P.C.|Renowned for landmark Pennsylvania jury verdicts in catastrophic transportation, industrial, and wrongful death trials",
+      "memberships": "The Inner Circle of Advocates|Fellow, International Academy of Trial Lawyers|Pennsylvania Association for Justice",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "office_address": "Philadelphia, PA",
+      "hue": "#2B4C3F",
+      "bio": "Robert J. Mongeluzzi is a founding partner of Saltz Mongeluzzi Bendesky P.C. in Philadelphia. A member of The Inner Circle of Advocates, he is widely recognized for landmark verdicts in catastrophic personal injury, commercial vehicle, construction, and wrongful death trials across Pennsylvania and New Jersey."
+    },
+    {
+      "slug": "thomas-kline-philadelphia",
+      "name": "Thomas R. Kline",
+      "firm": "Kline & Specter, P.C.",
+      "credentials": "J.D. · Founding Partner",
+      "years": 47,
+      "bar": "Pennsylvania Bar|New Jersey Bar|U.S. Supreme Court",
+      "highlights": "Co-founder of Kline & Specter, P.C. & Fellow of the American College of Trial Lawyers|Decades of precedent-setting verdicts in catastrophic motor vehicle, transit, product liability, and wrongful death cases",
+      "memberships": "The Inner Circle of Advocates|Fellow, American College of Trial Lawyers (ACTL)|Pennsylvania Association for Justice",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "office_address": "Philadelphia, PA",
+      "hue": "#334155",
+      "bio": "Thomas R. Kline co-founded Kline & Specter, P.C. in Philadelphia and is a member of The Inner Circle of Advocates and Fellow of the American College of Trial Lawyers. He has tried major catastrophic injury, commercial transportation, and product-defect cases to landmark verdicts across Pennsylvania."
+    },
+    {
+      "slug": "alan-feldman-philadelphia",
+      "name": "Alan M. Feldman",
+      "firm": "Feldman Shepherd Wohlgelernter Tanner Weinstock Dodig LLP",
+      "credentials": "J.D. · Co-Founding Partner",
+      "years": 45,
+      "bar": "Pennsylvania Bar|New Jersey Bar|Federal Trial Courts",
+      "highlights": "Co-founder of Feldman Shepherd in Center City Philadelphia & Fellow of the American College of Trial Lawyers|Handles catastrophic commercial tractor-trailer collisions, vehicle defects, and wrongful death litigation",
+      "memberships": "Fellow, American College of Trial Lawyers (ACTL)|ABOTA|Pennsylvania Association for Justice",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Philadelphia, PA",
+      "hue": "#5C3A21",
+      "bio": "Alan M. Feldman is co-founding partner of Feldman Shepherd in Philadelphia and a Fellow of the American College of Trial Lawyers. He focuses on catastrophic personal injury, commercial truck and motor vehicle collisions, product liability, and wrongful death representation throughout Pennsylvania and New Jersey."
+    }
+  ]
+}

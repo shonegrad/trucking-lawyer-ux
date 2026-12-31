@@ -1,0 +1,86 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Florida", "slug": "florida", "code": "FL" },
+  "city": {
+    "name": "Tampa",
+    "slug": "tampa",
+    "label": "Tampa, FL",
+    "page_slug": "tampa-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Tampa, FL",
+    "corridor": "I-4 / I-75 / I-275 / Port Tampa Bay Freight Corridor",
+    "deadline_note": "I-4 and I-75 through Tampa Bay are among Florida’s deadliest freight routes. Florida enforces a 2-year negligence filing deadline (Fla. Stat. § 95.11)—act quickly to preserve carrier ELD and ECM black-box data."
+  },
+  "attorneys": [
+    {
+      "slug": "dale-swope-tampa",
+      "name": "Dale M. Swope",
+      "firm": "Swope, Rodante, Newsome & Steinberg, P.A.",
+      "credentials": "J.D. · Florida Bar Board Certified Civil Trial",
+      "years": 47,
+      "bar": "The Florida Bar (1978) · Board Certified Civil Trial (since 1992)",
+      "highlights": "Florida Bar Board Certified Civil Trial Lawyer for over 30 years & founding partner in Tampa|Specializes in catastrophic brain/spinal injury, commercial trucking crashes, and insurance bad-faith trials",
+      "memberships": "Florida Bar Board Certified Civil Trial|Florida Justice Association|Tampa Bay Trial Lawyers Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Tampa, FL",
+      "hue": "#0F4C5C",
+      "bio": "Dale M. Swope was admitted to The Florida Bar in 1978 and has been Board Certified in Civil Trial Law since 1992. As managing partner of Swope, Rodante, Newsome & Steinberg, P.A. in Tampa, he leads high-stakes catastrophic injury, commercial truck crash, and insurance bad-faith litigation."
+    },
+    {
+      "slug": "daniel-clark-tampa",
+      "name": "J. Daniel Clark",
+      "firm": "Clark Trial Law (Clark, P.A.)",
+      "credentials": "J.D. · Florida Bar Board Certified Civil Trial",
+      "years": 30,
+      "bar": "The Florida Bar · Board Certified Civil Trial Law",
+      "highlights": "Managing partner of a Tampa plaintiff trial firm established in 1972 focusing on commercial trucking wrecks|Florida Bar Board Certified Civil Trial Specialist representing injured I-4 and I-75 motorists",
+      "memberships": "Florida Bar Board Certified Civil Trial|Best Lawyers in America|Florida Justice Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Tampa, FL",
+      "hue": "#1E3A5F",
+      "bio": "J. Daniel Clark is a Florida Bar Board Certified Civil Trial Lawyer at Clark Trial Law (Clark, P.A., formerly Clark & Martino, P.A.), a Tampa plaintiff personal injury firm serving West Central Florida since 1972. His practice concentrates on 18-wheeler collisions, catastrophic personal injury, and wrongful death jury trials."
+    },
+    {
+      "slug": "steven-yerrid-tampa",
+      "name": "C. Steven Yerrid",
+      "firm": "The Yerrid Law Firm, P.A.",
+      "credentials": "J.D. · Florida Bar Board Certified Civil Trial",
+      "years": 50,
+      "bar": "The Florida Bar (1975) · Board Certified Civil Trial (since 1983)",
+      "highlights": "Admitted to The Florida Bar in 1975; Board Certified Civil Trial Lawyer since 1983|Veteran Tampa courtroom litigator handling catastrophic transportation, maritime, and wrongful death cases",
+      "memberships": "Florida Bar Board Certified Civil Trial|International Academy of Trial Lawyers|ABOTA",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "office_address": "Tampa, FL",
+      "hue": "#2B4C3F",
+      "bio": "C. Steven Yerrid founded The Yerrid Law Firm, P.A. in Tampa and has been Board Certified in Civil Trial Law by The Florida Bar since 1983. Over five decades in Florida courtrooms, he has handled landmark catastrophic personal injury, commercial vehicle, and wrongful death litigation."
+    },
+    {
+      "slug": "douglas-burnetti-tampa",
+      "name": "Douglas K. Burnetti",
+      "firm": "Burnetti, P.A.",
+      "credentials": "J.D. · Florida Bar Board Certified Civil Trial",
+      "years": 35,
+      "bar": "The Florida Bar (1990) · Board Certified Civil Trial (since 1999)",
+      "highlights": "Founder of Burnetti, P.A. serving Tampa Bay and the I-4 corridor; Board Certified Civil Trial since 1999|Dedicated plaintiff-only firm handling tractor-trailer wrecks and catastrophic highway trauma",
+      "memberships": "Florida Bar Board Certified Civil Trial|Florida Justice Association|National Trial Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "Tampa & Lakeland, FL",
+      "hue": "#334155",
+      "bio": "Douglas K. Burnetti founded Burnetti, P.A. to represent injured victims across Tampa Bay and the I-4 freight corridor. Admitted to The Florida Bar in 1990 and Board Certified in Civil Trial Law since 1999, he focuses on commercial semi-truck collisions and catastrophic personal injury trials."
+    },
+    {
+      "slug": "dean-burnetti-tampa",
+      "name": "Dean Burnetti",
+      "firm": "Dean Burnetti Law",
+      "credentials": "J.D. · Double Florida Bar Board Certified",
+      "years": 39,
+      "bar": "The Florida Bar (1986) · Double Board Certified (Civil Trial & Workers’ Comp)",
+      "highlights": "Double Board Certified by The Florida Bar in both Civil Trial Law (2013) and Workers’ Compensation Law (1992)|Handles complex commercial truck wrecks involving injured motorists and commercial drivers on I-4 and I-75",
+      "memberships": "Florida Bar Double Board Certified|Florida Justice Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death"],
+      "office_address": "Greater Tampa / Brandon & Lakeland, FL",
+      "hue": "#5C3A21",
+      "bio": "Dean Burnetti has practiced law in Florida since 1986 and holds double Florida Bar Board Certification in Civil Trial Law and Workers’ Compensation Law. Serving the Greater Tampa Bay and I-4 corridor, he represents plaintiffs in severe commercial trucking collisions and work-related highway crashes."
+    }
+  ]
+}

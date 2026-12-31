@@ -1,0 +1,85 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Florida", "slug": "florida", "code": "FL" },
+  "city": {
+    "name": "Jacksonville",
+    "slug": "jacksonville",
+    "label": "Jacksonville, FL",
+    "page_slug": "jacksonville-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Jacksonville, FL",
+    "corridor": "I-95 / I-10 / I-295 / JAXPORT Freight Corridor",
+    "deadline_note": "Florida reduced its general negligence statute of limitations to 2 years (Fla. Stat. § 95.11) and applies modified comparative fault—preserving JAXPORT drayage records, ELD logs, and ECM data quickly is critical."
+  },
+  "attorneys": [
+    {
+      "slug": "curry-pajcic-jacksonville",
+      "name": "Curry Pajcic",
+      "firm": "The Law Firm of Pajcic & Pajcic",
+      "credentials": "J.D. · Florida Bar Board Certified Civil Trial",
+      "years": 25,
+      "bar": "The Florida Bar · Board Certified Civil Trial Specialist",
+      "highlights": "Board Certified Civil Trial Lawyer & Past President of the Florida Justice Association (2022–2023)|Co-counsel on landmark Florida commercial truck crash verdicts along I-95 and North Florida corridors",
+      "memberships": "Florida Bar Board Certified in Civil Trial Law|ABOTA Florida Trial Lawyer of the Year (2019)|Past President, Florida Justice Association (FJA)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Jacksonville, FL",
+      "hue": "#0F4C5C",
+      "bio": "Curry Pajcic is a Florida Bar Board Certified Civil Trial Specialist at Pajcic & Pajcic in Jacksonville. Named ABOTA’s Florida Trial Lawyer of the Year and Past President of the Florida Justice Association, he has served as trial counsel in landmark multi-million-dollar commercial trucking verdicts across North Florida’s I-95 and I-10 corridors."
+    },
+    {
+      "slug": "howard-coker-jacksonville",
+      "name": "Howard Coker",
+      "firm": "Coker Law",
+      "credentials": "J.D. · Florida Bar & NBTA Board Certified",
+      "years": 50,
+      "bar": "The Florida Bar · Board Certified Civil Trial (since 1985)",
+      "highlights": "Tried over 350 jury trials; dual certified by The Florida Bar and the National Board of Trial Advocacy (NBTA)|Lawdragon Hall of Fame inductee leading a downtown Jacksonville firm with 9 Board Certified trial lawyers",
+      "memberships": "Florida Bar Board Certified Civil Trial|NBTA Certified Civil Trial Advocate|FJA Perry Nichols Lifetime Achievement Award",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Jacksonville, FL",
+      "hue": "#1E3A5F",
+      "bio": "Howard Coker is the founding partner and president of Coker Law in downtown Jacksonville. Board Certified in Civil Trial Law by The Florida Bar since 1985 and certified by the NBTA, he has tried more than 350 jury trials and received the Florida Justice Association’s Perry Nichols and Al J. Cone Lifetime Achievement Awards."
+    },
+    {
+      "slug": "robert-spohrer-jacksonville",
+      "name": "Robert F. Spohrer",
+      "firm": "Spohrer Dodd Trial Attorneys",
+      "credentials": "J.D. · Double Florida Bar Board Certified",
+      "years": 45,
+      "bar": "The Florida Bar · Board Certified Civil Trial & Aviation Law",
+      "highlights": "Double Board Certified by The Florida Bar (Civil Trial & Aviation Law) & member of The Inner Circle of Advocates|Former Chair of Florida Bar Board of Examiners handling catastrophic transportation & wrongful death suits",
+      "memberships": "The Inner Circle of Advocates|Florida Bar Board Certified Civil Trial|Florida Super Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "office_address": "Jacksonville, FL",
+      "hue": "#2B4C3F",
+      "bio": "Robert F. Spohrer is a founding partner of Spohrer Dodd Trial Attorneys in Jacksonville. Double Board Certified by The Florida Bar in Civil Trial Law and Aviation Law and inducted into The Inner Circle of Advocates, he handles catastrophic commercial vehicle, product defect, and wrongful death litigation across Florida."
+    },
+    {
+      "slug": "seth-pajcic-jacksonville",
+      "name": "Seth Pajcic",
+      "firm": "The Law Firm of Pajcic & Pajcic",
+      "credentials": "J.D. · Florida Bar Board Certified Civil Trial",
+      "years": 25,
+      "bar": "The Florida Bar · Board Certified Civil Trial Specialist",
+      "highlights": "Board Certified Civil Trial Specialist with nearly 300 litigated cases as lead counsel & AV Preeminent rating|Partner at Pajcic & Pajcic ($1.5B+ firmwide recoveries across North Florida catastrophic injury cases*)",
+      "memberships": "Florida Bar Board Certified Civil Trial|Martindale-Hubbell AV Preeminent|Florida Justice Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death"],
+      "office_address": "Jacksonville, FL",
+      "hue": "#334155",
+      "bio": "Seth Pajcic is a Florida Bar Board Certified Civil Trial Specialist and partner at Pajcic & Pajcic in Jacksonville. An AV Preeminent-rated trial lawyer who has acted as lead counsel in nearly 300 litigated matters, he represents catastrophically injured individuals and families across Jacksonville and Northeast Florida."
+    },
+    {
+      "slug": "eddie-farah-jacksonville",
+      "name": "Eddie Farah",
+      "firm": "Farah & Farah",
+      "credentials": "J.D. · Founding & Managing Partner",
+      "years": 47,
+      "bar": "The Florida Bar (1979)",
+      "highlights": "Founded Farah & Farah in Jacksonville in 1979; firm has recovered over $2B across Florida and Georgia*|Dedicated semi-truck and commercial carrier litigation team serving I-95, I-10, and JAXPORT",
+      "memberships": "The Florida Bar (since 1979)|Florida Justice Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations"],
+      "office_address": "Jacksonville, FL",
+      "hue": "#5C3A21",
+      "bio": "Eddie Farah founded Farah & Farah in Jacksonville in 1979 and leads one of Florida and Georgia’s largest plaintiff personal injury firms. Supported by trial attorneys including Florida Bar Board Certified litigators, the firm handles commercial semi-truck collisions, delivery-fleet crashes, and wrongful death claims across I-95 and I-10."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Arizona", "slug": "arizona", "code": "AZ" },
+  "city": {
+    "name": "Phoenix",
+    "slug": "phoenix",
+    "label": "Phoenix, AZ",
+    "page_slug": "phoenix-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Phoenix, AZ",
+    "corridor": "I-10 / I-17 / Loop 101 / Loop 202 Southwest Freight Hub",
+    "deadline_note": "Arizona enforces a 2-year statute of limitations for personal injury and wrongful death (A.R.S. § 12-542), shrinking to 180 days for a Notice of Claim against public entities—preserving I-10 carrier ELD logs and ECM black-box data immediately is essential."
+  },
+  "attorneys": [
+    {
+      "slug": "ryan-skiver-phoenix",
+      "name": "Ryan Skiver",
+      "firm": "The Law Firm for Truck Safety",
+      "credentials": "J.D. · NBTA Board Certified in Truck Accident Law · CDL Holder",
+      "years": 21,
+      "bar": "State Bar of Arizona (2006)|CA · TX · NV · U.S. 9th Circuit",
+      "highlights": "NBTA Board Certified in Truck Accident Law and Class A CDL holder with over $100M in individual career recoveries*|Partner at a trucking-only plaintiff firm ($1B+ combined recoveries) serving I-10 and Southwest freight corridors*",
+      "memberships": "Board of Regents, Academy of Truck Accident Attorneys (ATAA)|National Board of Trial Advocacy (NBTA)|Board of Directors, Arizona Association for Justice",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "3943 E. Whitton Ave., Phoenix, AZ 85018",
+      "hue": "#0F4C5C",
+      "bio": "Ryan Skiver is a Phoenix-based partner at The Law Firm for Truck Safety who dedicates his practice exclusively to representing victims of catastrophic commercial trucking collisions. Board Certified in Truck Accident Law by the NBTA and a Class A Commercial Driver's License holder, he litigates complex tractor-trailer cases across Arizona, California, Texas, and Nevada."
+    },
+    {
+      "slug": "mark-breyer-phoenix",
+      "name": "Mark Breyer",
+      "firm": "Breyer Law Offices, P.C. (The Husband & Wife Law Team)",
+      "credentials": "J.D. · AZ Bar Certified Injury & Wrongful Death Specialist",
+      "years": 30,
+      "bar": "State Bar of Arizona (1996)|D. Ariz. · NM · NV",
+      "highlights": "State Bar of Arizona Certified Specialist in Injury & Wrongful Death Law (held by fewer than 1% of AZ attorneys)|Secured multi-million-dollar trucking and wrongful death recoveries including $3.2M truck crash and $10M wrongful death results*",
+      "memberships": "State Bar of Arizona Certified Specialist|American Association for Justice (AAJ)|Million Dollar Advocates Forum",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "FMCSA / ELD Violations"],
+      "languages": "English, Spanish",
+      "office_address": "3840 E. Ray Rd., Phoenix, AZ 85044",
+      "hue": "#1E3A5F",
+      "bio": "Mark Breyer is founding trial attorney of Breyer Law Offices, P.C. in Phoenix, representing plaintiffs exclusively in serious injury and wrongful death litigation. Certified by the State Bar of Arizona as a Specialist in Injury and Wrongful Death Law, his bilingual team handles high-stakes semi-truck collisions along I-10, I-17, and Loop 202."
+    },
+    {
+      "slug": "martin-mathers-phoenix",
+      "name": "Martin H. Mathers",
+      "firm": "Gage Mathers Law Group, PLLC",
+      "credentials": "J.D. · AZ Bar Certified Specialist · AV Preeminent",
+      "years": 38,
+      "bar": "State Bar of Arizona (#011917, 1988)",
+      "highlights": "State Bar of Arizona Certified Specialist in Injury & Wrongful Death Litigation since 2009 with multi-million-dollar verdicts*|Served 10 years as Maricopa County Superior Court Judge Pro Tempore (1999–2009)",
+      "memberships": "Board Member, Arizona Association for Justice|State Bar of Arizona Certified Specialist|Million Dollar Advocates Forum",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English, Spanish",
+      "office_address": "5090 N. 40th St., Suite 150, Phoenix, AZ 85018",
+      "hue": "#2B4C3F",
+      "bio": "Martin H. Mathers is a founding trial partner at Gage Mathers Law Group in Phoenix, representing plaintiffs exclusively in catastrophic personal injury, commercial trucking, and wrongful death cases. A State Bar of Arizona Certified Specialist and former Judge Pro Tempore, he focuses on complex commercial motor vehicle crashes across metro Phoenix."
+    },
+    {
+      "slug": "jeffrey-phillips-phoenix",
+      "name": "Jeffrey L. Phillips",
+      "firm": "Phillips Law Group",
+      "credentials": "J.D. · Founding Trial Attorney",
+      "years": 36,
+      "bar": "State Bar of Arizona (1990)|State Bar of California",
+      "highlights": "Lead trial counsel in 40+ jury trials across Arizona; founded Phillips Law Group with over $2B recovered for injured clients*|Member of Academy of Truck Accident Attorneys and AAJ Leaders Forum handling catastrophic 18-wheeler crashes",
+      "memberships": "Academy of Truck Accident Attorneys (ATAA)|American Association for Justice (Leaders Forum)|Trucking Trial Lawyers Association Top 10",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "3101 N. Central Ave., Suite 1500, Phoenix, AZ 85012",
+      "hue": "#334155",
+      "bio": "Jeffrey L. Phillips is founder and lead trial attorney of Phillips Law Group in Phoenix, one of Arizona's largest plaintiff-only personal injury trial firms. Licensed in Arizona since 1990 with over 40 jury trials as lead counsel, his bilingual team litigates catastrophic 18-wheeler crashes and wrongful death claims statewide."
+    },
+    {
+      "slug": "jack-hirsch-phoenix",
+      "name": "Jack H. Hirsch",
+      "firm": "Hirsch Talcott, PLLC (formerly Hirsch & Lyon)",
+      "credentials": "J.D. · AZ Bar Certified Specialist · ABOTA",
+      "years": 38,
+      "bar": "State Bar of Arizona (#46508, 1988)|U.S. District Court, D. Ariz.",
+      "highlights": "Board-Certified Specialist in Injury & Wrongful Death Litigation with ~3,000 cases arbitrated or tried to verdict|Co-leads Phoenix plaintiff injury practice with $100M+ recovered across more than 10,000 injury claims*",
+      "memberships": "American Board of Trial Advocates (ABOTA)|Arizona Association for Justice|State Bar of Arizona Certified Specialist",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English, Spanish",
+      "office_address": "1212 E. Osborn Rd., Suite 200, Phoenix, AZ 85014",
+      "hue": "#5C3A21",
+      "bio": "Jack H. Hirsch is a senior partner at Hirsch Talcott, PLLC in Phoenix (formerly Hirsch & Lyon Accident Law), representing injured plaintiffs exclusively in catastrophic motor vehicle, commercial trucking, and wrongful death litigation. Admitted in 1988, he is a Board-Certified Specialist and ABOTA Advocate."
+    }
+  ]
+}

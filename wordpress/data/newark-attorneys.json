@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "New Jersey", "slug": "new-jersey", "code": "NJ" },
+  "city": {
+    "name": "Newark",
+    "slug": "newark",
+    "label": "Newark & NJ Turnpike, NJ",
+    "page_slug": "newark-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Newark & New Jersey Turnpike, NJ",
+    "corridor": "I-95 NJ Turnpike / I-78 / I-80 / Port Newark–Elizabeth Freight Hub",
+    "deadline_note": "New Jersey enforces a 2-year statute of limitations for personal injury and wrongful death (N.J.S.A. 2A:14-2) and a strict 90-day Tort Claims Notice for public-entity vehicles—preserving Port Newark drayage logs, ELD hours, and ECM black-box data immediately is critical."
+  },
+  "attorneys": [
+    {
+      "slug": "david-mazie-newark",
+      "name": "David A. Mazie",
+      "firm": "Mazie Slater Katz & Freeman, LLC",
+      "credentials": "J.D. · NJ Supreme Court Certified Civil Trial Attorney",
+      "years": 40,
+      "bar": "New Jersey Bar (1986)|U.S. District Court, District of New Jersey",
+      "highlights": "Secured $12.75M NJ Transit bus TBI settlement and landmark NJ personal injury jury verdicts of $166M and $135M*|Managing Member repeatedly named among New Jersey Super Lawyers Top 10 and Best Lawyers in America",
+      "memberships": "NJ Supreme Court Certified Civil Trial Attorney|New Jersey Association for Justice (NJAJ)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "103 Eisenhower Parkway, 2nd Floor, Roseland, NJ 07068",
+      "hue": "#0F4C5C",
+      "bio": "David A. Mazie is Managing Member of Mazie Slater Katz & Freeman, LLC in Roseland, serving Newark and Northern New Jersey across the I-95 NJ Turnpike, I-78, and I-80 corridors. Certified by the Supreme Court of New Jersey as a Civil Trial Attorney, he represents plaintiffs exclusively in catastrophic commercial vehicle and highway injury litigation."
+    },
+    {
+      "slug": "bruce-nagel-newark",
+      "name": "Bruce H. Nagel",
+      "firm": "Nagel Rice, LLP",
+      "credentials": "J.D. · NJ Supreme Court Certified Civil Trial Attorney",
+      "years": 49,
+      "bar": "New Jersey Bar (1977)|New York Bar|U.S. Supreme Court",
+      "highlights": "Secured $20M+ in the I-80 Paramus dump-truck crash litigation and a $49M motor vehicle jury verdict*|Over $2B in career verdicts and settlements across 200+ jury trials; named to NJ Super Lawyers Top 10*",
+      "memberships": "NJ Supreme Court Certified Civil Trial Attorney|New Jersey Association for Justice (NJAJ)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "103 Eisenhower Parkway, Roseland, NJ 07068",
+      "hue": "#1E3A5F",
+      "bio": "Bruce H. Nagel is Founding Partner of Nagel Rice, LLP in Roseland, representing injured plaintiffs across Essex County, Newark, and the Northern New Jersey freight network. A Supreme Court of New Jersey Certified Civil Trial Attorney admitted in 1977, he has tried over 200 cases to verdict and led multimillion-dollar I-80 commercial truck recoveries."
+    },
+    {
+      "slug": "garry-salomon-newark",
+      "name": "Garry R. Salomon",
+      "firm": "Davis, Saperstein & Salomon, P.C.",
+      "credentials": "J.D. · NJ Supreme Court Certified Civil Trial Attorney",
+      "years": 49,
+      "bar": "New Jersey Bar (1977)|U.S. District Court (DNJ)|U.S. Supreme Court",
+      "highlights": "Leads catastrophic 18-wheeler and tractor-trailer litigation across the I-95 NJ Turnpike, I-80, and Port Newark corridors|Served 15+ consecutive years on the NJAJ Board of Governors and chaired the NJAJ Trial Academy",
+      "memberships": "NJ Supreme Court Certified Civil Trial Attorney|New Jersey Association for Justice (NJAJ)|Million Dollar Advocates Forum",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "375 Cedar Lane, Teaneck, NJ 07666",
+      "hue": "#2B4C3F",
+      "bio": "Garry R. Salomon is a Founding and Managing Partner at Davis, Saperstein & Salomon, P.C., serving injured plaintiffs across Bergen County, Newark, and the Port Newark–Elizabeth freight corridor. Certified by the Supreme Court of New Jersey as a Civil Trial Attorney, he provides bilingual English and Spanish representation in complex commercial truck crashes."
+    },
+    {
+      "slug": "michael-zerres-newark",
+      "name": "Michael B. Zerres",
+      "firm": "Blume Forte Fried Zerres & Molinari",
+      "credentials": "J.D. · NJ Supreme Court Certified Civil Trial Attorney",
+      "years": 38,
+      "bar": "New Jersey Bar (1988)|U.S. District Court (DNJ)|3rd Circuit",
+      "highlights": "Continuously certified as a Civil Trial Attorney by the NJ Supreme Court since 1996 at one of NJ's premier plaintiff trial firms|Named Newark-area Best Lawyers Lawyer of the Year and ABOTA member serving Jersey City, North Bergen, and Newark",
+      "memberships": "American Board of Trial Advocates (ABOTA)|Board of Trustees, Trial Attorneys of New Jersey|New Jersey Association for Justice (NJAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English, Spanish",
+      "office_address": "1 Main Street, Chatham, NJ 07928 (Jersey City & North Bergen Offices)",
+      "hue": "#334155",
+      "bio": "Michael B. Zerres is a Principal at Blume Forte Fried Zerres & Molinari, representing catastrophically injured plaintiffs from offices in Chatham, Jersey City, and North Bergen along the Northern New Jersey freight corridor. Continuously certified as a Civil Trial Attorney since 1996, he handles high-stakes commercial vehicle and wrongful death trials."
+    },
+    {
+      "slug": "mark-kuminski-newark",
+      "name": "Mark V. Kuminski",
+      "firm": "Levinson Axelrod, P.A.",
+      "credentials": "J.D. · NJ Supreme Court Certified Civil Trial Attorney",
+      "years": 36,
+      "bar": "New Jersey Bar (1990)",
+      "highlights": "Managing Shareholder directly along the I-95 NJ Turnpike and I-287 corridor with multimillion-dollar highway recoveries*|Past President of the Middlesex County Trial Lawyers Association and NJ Super Lawyer for 15+ consecutive years",
+      "memberships": "NJ Supreme Court Certified Civil Trial Attorney|New Jersey Association for Justice (NJAJ)|Past President, Middlesex County TLA",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "2 Lincoln Highway, Edison, NJ 08820",
+      "hue": "#5C3A21",
+      "bio": "Mark V. Kuminski is Managing Shareholder and Partner of Levinson Axelrod, P.A., headquartered in Edison directly along the I-95 NJ Turnpike and I-287 freight corridor serving Northern and Central New Jersey. Admitted in 1990 and certified by the Supreme Court of New Jersey as a Civil Trial Attorney, he represents plaintiffs in severe commercial truck collisions."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Ohio", "slug": "ohio", "code": "OH" },
+  "city": {
+    "name": "Cleveland",
+    "slug": "cleveland",
+    "label": "Cleveland, OH",
+    "page_slug": "cleveland-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Cleveland, OH",
+    "corridor": "I-80 Ohio Turnpike / I-90 / I-77 / I-71 Great Lakes Freight Hub",
+    "deadline_note": "Ohio enforces a 2-year statute of limitations for personal injury and wrongful death (Ohio Rev. Code § 2305.10)—preserving Ohio Turnpike toll timestamps, carrier ELD logs, and ECM black-box data immediately is critical."
+  },
+  "attorneys": [
+    {
+      "slug": "andy-young-cleveland",
+      "name": "Andy Young",
+      "firm": "The Law Firm for Truck Safety, LLP",
+      "credentials": "J.D. · NBTA Board Certified in Truck Accident Law · CDL Holder",
+      "years": 27,
+      "bar": "Ohio Bar (1999)|District of Columbia Bar (2000)",
+      "highlights": "Lead trial counsel in $42.4M Ohio commercial trucking verdict; holds active Class A CDL and owns a Peterbilt tractor-trailer*|Appointed by the U.S. Secretary of Transportation to the FMCSA Motor Carrier Safety Advisory Committee",
+      "memberships": "Former Chair, Academy of Truck Accident Attorneys (ATAA)|Former Chair, AAJ Trucking Litigation Group|Ohio Association for Justice (OAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "31387 Lorain Rd, North Olmsted, OH 44070",
+      "hue": "#0F4C5C",
+      "bio": "Andy Young is Managing Partner of the Cleveland-area office of The Law Firm for Truck Safety, focusing exclusively on catastrophic commercial trucking and wrongful death litigation. Board Certified in Truck Accident Law by the NBTA and an active interstate Class A CDL holder, he previously chaired both the AAJ Trucking Litigation Group and ATAA."
+    },
+    {
+      "slug": "stuart-scott-cleveland",
+      "name": "Stuart E. Scott",
+      "firm": "Spangenberg Shibley & Liber LLP",
+      "credentials": "J.D. · Managing Partner · Order of the Coif",
+      "years": 31,
+      "bar": "Ohio Bar (1995)",
+      "highlights": "Secured over 40 seven- and eight-figure verdicts and settlements in catastrophic injury and wrongful death cases*|Managing Partner of one of Cleveland's premier plaintiff trial firms since 2017",
+      "memberships": "American Association for Justice (AAJ)|Ohio Association for Justice (OAJ)|Cleveland Academy of Trial Attorneys",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "FMCSA / ELD Violations"],
+      "languages": "English",
+      "office_address": "1001 Lakeside Avenue East, Suite 1700, Cleveland, OH 44114",
+      "hue": "#1E3A5F",
+      "bio": "Stuart E. Scott is Managing Partner of Spangenberg Shibley & Liber LLP in downtown Cleveland, representing plaintiffs exclusively in catastrophic personal injury, commercial trucking collisions, and wrongful death since 1995. He has recovered over 40 seven- and eight-figure verdicts and settlements."
+    },
+    {
+      "slug": "jordan-lebovitz-cleveland",
+      "name": "Jordan D. Lebovitz",
+      "firm": "Nurenberg, Paris, Heller & McCarthy Co., L.P.A.",
+      "credentials": "J.D. · Trial Partner · Class A CDL Holder",
+      "years": 13,
+      "bar": "Ohio Bar (2013)",
+      "highlights": "Secured over $100M in verdicts and settlements in commercial truck crashes and catastrophic injury litigation*|Earned his Class A Commercial Driver's License at night school to master FMCSA safety rules and tractor-trailer mechanics",
+      "memberships": "Academy of Truck Accident Attorneys (ATAA)|Ohio Association for Justice (OAJ)|Cleveland Academy of Trial Attorneys",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "600 Superior Avenue East, Suite 1200, Cleveland, OH 44114",
+      "hue": "#2B4C3F",
+      "bio": "Jordan D. Lebovitz is a Partner at Nurenberg, Paris, Heller & McCarthy in Cleveland focusing on commercial trucking collisions, catastrophic injuries, and wrongful death. He earned his own Class A CDL to gain hands-on command of heavy-truck operations and has secured over $100 million for injured clients."
+    },
+    {
+      "slug": "frank-gallucci-cleveland",
+      "name": "Frank L. Gallucci III",
+      "firm": "Plevin & Gallucci Co., L.P.A.",
+      "credentials": "J.D. · Managing Partner · Past President, OAJ",
+      "years": 26,
+      "bar": "Ohio Bar (2000)",
+      "highlights": "Managing Partner at plaintiff firm with over $1B recovered for injured Ohio motorists, workers, and families*|Past President of the Ohio Association for Justice repeatedly named to Ohio Super Lawyers Top 100",
+      "memberships": "Past President, Ohio Association for Justice (OAJ)|American Association for Justice (AAJ)|Cleveland Academy of Trial Attorneys",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "FMCSA / ELD Violations"],
+      "languages": "English",
+      "office_address": "55 Public Square, Suite 2222, Cleveland, OH 44113",
+      "hue": "#334155",
+      "bio": "Frank L. Gallucci III is Managing Partner of Plevin & Gallucci in downtown Cleveland, representing injured plaintiffs in commercial semi-truck accidents, catastrophic injury, and wrongful death claims. A Past President of the Ohio Association for Justice, he has helped grow the firm to over $1 billion in recoveries."
+    },
+    {
+      "slug": "tom-merriman-cleveland",
+      "name": "Tom Merriman",
+      "firm": "Merriman Legal, LLC",
+      "credentials": "J.D. · Founding Partner · Trucking Trial Lawyers Top 10",
+      "years": 38,
+      "bar": "Ohio Bar (1988)",
+      "highlights": "Deploys an Emergency Rapid Response Team to preserve ECM black-box data and crash-scene evidence across I-80 and I-90|Harvard Law cum laude graduate, former Deputy Ohio Attorney General, and 37-time Emmy-winning investigative journalist",
+      "memberships": "Trucking Trial Lawyers Association|Ohio Association for Justice (OAJ)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "1360 West 9th Street, Suite 200, Cleveland, OH 44113",
+      "hue": "#5C3A21",
+      "bio": "Tom Merriman is Founding and Managing Partner of Merriman Legal, LLC in Cleveland, representing victims of commercial truck collisions and catastrophic highway crashes. A Harvard Law graduate and former Deputy Ohio Attorney General, he deploys a rapid-response investigative team to lock down commercial trucking evidence."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "California", "slug": "california", "code": "CA" },
+  "city": {
+    "name": "San Diego",
+    "slug": "san-diego",
+    "label": "San Diego, CA",
+    "page_slug": "san-diego-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in San Diego, CA",
+    "corridor": "I-5 / I-8 / I-15 / SR-905 Otay Mesa Border Freight Corridor",
+    "deadline_note": "California generally enforces a 2-year statute of limitations for personal injury claims (Cal. Civ. Proc. Code § 335.1), and 6 months for public-entity claims—preserving Otay Mesa cross-border drayage logs, ELD records, and ECM black-box data promptly is essential."
+  },
+  "attorneys": [
+    {
+      "slug": "robert-francavilla-san-diego",
+      "name": "Robert J. Francavilla",
+      "firm": "CaseyGerry",
+      "credentials": "J.D. · ABOTA & CASD Trial Lawyer of the Year",
+      "years": 42,
+      "bar": "State Bar of California (#110429)",
+      "highlights": "Senior partner at San Diego's oldest plaintiff trial firm; $10.8M federal collision settlement in S.D. Cal.*|Past President of Consumer Attorneys of San Diego with over four decades of catastrophic highway trial work",
+      "memberships": "American Board of Trial Advocates (ABOTA)|Past President, Consumer Attorneys of San Diego (CASD)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "110 Laurel St, San Diego, CA 92101",
+      "hue": "#0F4C5C",
+      "bio": "Robert J. Francavilla is a senior partner at CaseyGerry, San Diego's oldest plaintiff-only law firm, where he focuses on catastrophic personal injury, commercial trucking collisions, and wrongful death. Admitted to the California Bar in 1983, he is a Past President of the Consumer Attorneys of San Diego and a member of ABOTA serving I-5, I-8, and I-15 crash victims."
+    },
+    {
+      "slug": "john-gomez-san-diego",
+      "name": "John H. Gomez",
+      "firm": "Gomez Trial Attorneys",
+      "credentials": "J.D. · Two-Time San Diego Trial Lawyer of the Year",
+      "years": 31,
+      "bar": "State Bar of California (#171485)",
+      "highlights": "Secured a $15M freeway semi-truck collision recovery and $4.5M commercial gas truck crash recovery*|Yale Law graduate and former federal prosecutor representing injured families along I-5, I-8, I-15, and SR-905",
+      "memberships": "Past President, Consumer Attorneys of San Diego (CASD)|Consumer Attorneys of California (CAOC)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "755 Front St, San Diego, CA 92101",
+      "hue": "#1E3A5F",
+      "bio": "John H. Gomez is the founder and lead trial attorney of Gomez Trial Attorneys in downtown San Diego, representing plaintiffs exclusively in catastrophic trucking, highway collision, and wrongful death cases. A Yale Law graduate and former Assistant U.S. Attorney fluent in English and Spanish, he regularly advocates for families injured along San Diego's major corridors and Otay Mesa freight routes."
+    },
+    {
+      "slug": "kevin-quinn-san-diego",
+      "name": "Kevin F. Quinn",
+      "firm": "Thorsnes Bartolotta McGuire LLP",
+      "credentials": "J.D. · ABOTA & CASD Trial Lawyer of the Year",
+      "years": 43,
+      "bar": "State Bar of California (#106224)",
+      "highlights": "Senior partner at a premier San Diego plaintiff trial firm with over $2 billion in verdicts and settlements*|ABOTA member since 2004 recognized by Best Lawyers for catastrophic injury and highway product defect trials",
+      "memberships": "American Board of Trial Advocates (ABOTA)|Consumer Attorneys of San Diego (CASD)|Consumer Attorneys of California (CAOC)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "2550 Fifth Avenue, 11th Floor, San Diego, CA 92103",
+      "hue": "#2B4C3F",
+      "bio": "Kevin F. Quinn is a senior partner at Thorsnes Bartolotta McGuire LLP, a premier San Diego plaintiff-only trial firm specializing in catastrophic personal injury, product liability, and wrongful death litigation. Admitted to the California Bar in 1982, he has been an ABOTA member since 2004 and handles high-stakes highway and commercial litigation across Southern California."
+    },
+    {
+      "slug": "brett-schreiber-san-diego",
+      "name": "Brett J. Schreiber",
+      "firm": "Singleton Schreiber, LLP",
+      "credentials": "J.D. · ABOTA & CAOC Board Officer",
+      "years": 20,
+      "bar": "State Bar of California (#239707)",
+      "highlights": "Lead trial counsel on a $243M federal jury verdict (2025) plus $23.5M and $16.4M California highway verdicts*|ABOTA member and youngest Past President in the history of the Consumer Attorneys of San Diego",
+      "memberships": "American Board of Trial Advocates (ABOTA)|Consumer Attorneys of California (CAOC)|Past President, Consumer Attorneys of San Diego (CASD)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "591 Camino de la Reina, Suite 1025, San Diego, CA 92108",
+      "hue": "#334155",
+      "bio": "Brett J. Schreiber is a founding partner of San Diego-headquartered Singleton Schreiber, LLP, where he leads the firm's personal injury and wrongful death practice group. Admitted to the California Bar in 2005, he is an ABOTA member and Past President of CASD focusing on catastrophic commercial vehicle crashes, highway safety failures, and product liability trials."
+    },
+    {
+      "slug": "ross-jurewitz-san-diego",
+      "name": "Ross A. Jurewitz",
+      "firm": "Jurewitz Law Group Injury & Accident Lawyers",
+      "credentials": "J.D. · Managing Trial Attorney",
+      "years": 25,
+      "bar": "State Bar of California (#211226) · Also licensed in TX, FL & DC",
+      "highlights": "Secured a $19.1M commercial trucking and vehicle fatality settlement in Southern California*|Bilingual English/Spanish downtown San Diego firm handling I-5, I-8, I-15, and Otay Mesa commercial truck wrecks",
+      "memberships": "Consumer Attorneys of California (CAOC)|American Association for Justice (AAJ)|Multi-Million Dollar Advocates Forum",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "600 B Street, Suite 1450, San Diego, CA 92101",
+      "hue": "#5C3A21",
+      "bio": "Ross A. Jurewitz is the founder and managing attorney of Jurewitz Law Group Injury & Accident Lawyers, a plaintiff-only personal injury firm headquartered in downtown San Diego. Admitted to the California Bar in 2000, he represents victims of commercial truck collisions, catastrophic brain and spinal injuries, and wrongful death throughout San Diego County."
+    }
+  ]
+}

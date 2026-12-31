@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Pennsylvania", "slug": "pennsylvania", "code": "PA" },
+  "city": {
+    "name": "Pittsburgh",
+    "slug": "pittsburgh",
+    "label": "Pittsburgh, PA",
+    "page_slug": "pittsburgh-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Pittsburgh, PA",
+    "corridor": "I-76 PA Turnpike / I-79 / I-376 Western PA Freight Corridor",
+    "deadline_note": "Pennsylvania enforces a 2-year statute of limitations for personal injury and wrongful death (42 Pa. C.S. § 5524) and a 6-month written notice requirement for claims against Commonwealth or local government agencies—preserving ECM black-box data and ELD logs early is critical on I-76 and I-79."
+  },
+  "attorneys": [
+    {
+      "slug": "victor-pribanic-pittsburgh",
+      "name": "Victor H. Pribanic",
+      "firm": "Pribanic & Pribanic, LLC",
+      "credentials": "J.D. · Founding Partner · ISOB Fellow",
+      "years": 46,
+      "bar": "Pennsylvania Bar (#30785, 1979)|W.D. Pa. · 3rd Cir. · U.S. Supreme Court",
+      "highlights": "Secured multi-million-dollar verdicts and settlements including a $103M verdict and $21M firm catastrophic injury recovery*|Deploys rapid 24-hour preservation protocols for ECM black-box data, driver logs, and FMCSA compliance on I-76 and I-79",
+      "memberships": "International Society of Barristers (ISOB)|Academy of Trial Lawyers of Allegheny County|Pennsylvania Association for Justice (PAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "513 Court Place, Pittsburgh, PA 15219",
+      "hue": "#0F4C5C",
+      "bio": "Victor H. Pribanic is the founding principal of Pribanic & Pribanic, LLC, representing injured plaintiffs across Western Pennsylvania for over four decades. Inducted into both the International Society of Barristers and the Academy of Trial Lawyers of Allegheny County, he leads complex commercial trucking, wrongful death, and product liability trials in Allegheny County and federal court."
+    },
+    {
+      "slug": "eric-chaffin-pittsburgh",
+      "name": "Eric Chaffin",
+      "firm": "Chaffin Luhana LLP",
+      "credentials": "J.D. · Co-Founder · Former Federal Prosecutor",
+      "years": 29,
+      "bar": "Pennsylvania Bar (#78725, 1996)|OH · WV · NY · U.S. Supreme Court",
+      "highlights": "Co-founded plaintiffs-only firm with over $1B recovered including $6M and $3.5M commercial trucking settlements*|Former federal prosecutor and W.D. Pa. judicial clerk admitted across PA, OH, and WV for interstate carrier claims",
+      "memberships": "American Association for Justice (AAJ)|Pennsylvania Association for Justice (PAJ)|Western Pennsylvania Trial Lawyers Association (WPTLA)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "615 Iron City Drive, Pittsburgh, PA 15205",
+      "hue": "#1E3A5F",
+      "bio": "Eric Chaffin is Co-Founder and Managing Partner of plaintiffs-only trial firm Chaffin Luhana LLP in Pittsburgh, serving Western Pennsylvania and the tri-state freight corridor. A former federal prosecutor admitted in PA, OH, and WV, he has helped secure over $1 billion in recoveries including multi-million-dollar tractor-trailer crash settlements."
+    },
+    {
+      "slug": "joshua-geist-pittsburgh",
+      "name": "Joshua P. Geist",
+      "firm": "Goodrich & Geist, P.C.",
+      "credentials": "J.D. · Trial Partner · WPTLA President's Club",
+      "years": 25,
+      "bar": "Pennsylvania Bar (#85745, 2000)|U.S. District Court, W.D. Pa.",
+      "highlights": "Over 25 years representing Western Pennsylvania plaintiffs exclusively in commercial truck collisions and catastrophic injury trials|Active trial bar leader in the Western Pennsylvania Trial Lawyers Association President's Club and PAJ",
+      "memberships": "Western Pennsylvania Trial Lawyers Association (WPTLA)|Pennsylvania Association for Justice (PAJ)|Allegheny County Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "3634 California Avenue, Pittsburgh, PA 15212",
+      "hue": "#2B4C3F",
+      "bio": "Joshua P. Geist is a trial partner at Pittsburgh plaintiff firm Goodrich & Geist, P.C., focusing on serious commercial truck crashes, catastrophic motor vehicle collisions, and defective product claims. Admitted in Pennsylvania since 2000, he advocates for injured drivers and families throughout Allegheny County and Western Pennsylvania."
+    },
+    {
+      "slug": "gary-ogg-pittsburgh",
+      "name": "Gary J. Ogg",
+      "firm": "Ogg, Murphy & Perkosky, P.C.",
+      "credentials": "J.D. · Founding Partner · Best Lawyers",
+      "years": 44,
+      "bar": "Pennsylvania Bar (#34515, 1981)|W.D. Pa. · 3rd Cir.",
+      "highlights": "Secured dozens of seven-figure verdicts and settlements contributing to over $250M recovered for Western PA victims*|Recognized in Best Lawyers in America since 2008 and inducted into the Academy of Trial Lawyers of Allegheny County",
+      "memberships": "Academy of Trial Lawyers of Allegheny County|Western Pennsylvania Trial Lawyers Association (WPTLA)|Pennsylvania Association for Justice (PAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "FMCSA / ELD Violations"],
+      "languages": "English",
+      "office_address": "245 Fort Pitt Boulevard, Pittsburgh, PA 15222",
+      "hue": "#334155",
+      "bio": "Gary J. Ogg is a founding partner of Ogg, Murphy & Perkosky, P.C. in downtown Pittsburgh, where he has exclusively represented injured plaintiffs since 1981. He has achieved dozens of seven-figure verdicts and settlements in catastrophic truck accident, product liability, and negligence actions across Western Pennsylvania."
+    },
+    {
+      "slug": "robert-peirce-pittsburgh",
+      "name": "Robert N. Peirce III",
+      "firm": "Robert Peirce & Associates, P.C.",
+      "credentials": "J.D. · Principal Trial Attorney · WPTLA Board",
+      "years": 30,
+      "bar": "Pennsylvania Bar (#76130, 1995)|U.S. District Court, W.D. Pa.",
+      "highlights": "Three decades litigating catastrophic commercial truck, jackknife, and underride crashes along I-79 and the PA Turnpike|Serves on the Board of Governors of the Western Pennsylvania Trial Lawyers Association",
+      "memberships": "Board of Governors, WPTLA|American Association for Justice (AAJ)|Allegheny County Bar Foundation",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "437 Grant Street, Suite 1100, Pittsburgh, PA 15219",
+      "hue": "#5C3A21",
+      "bio": "Robert N. Peirce III is a principal plaintiff trial attorney at Robert Peirce & Associates, P.C. in downtown Pittsburgh since 1995. He represents victims of serious commercial big-rig collisions, including jackknife, rollover, and underride crashes along I-79, I-279, and the Pennsylvania Turnpike."
+    }
+  ]
+}

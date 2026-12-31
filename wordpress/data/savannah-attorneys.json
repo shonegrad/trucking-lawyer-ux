@@ -1,0 +1,85 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Georgia", "slug": "georgia", "code": "GA" },
+  "city": {
+    "name": "Savannah",
+    "slug": "savannah",
+    "label": "Savannah, GA",
+    "page_slug": "savannah-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Savannah, GA",
+    "corridor": "I-95 / I-16 / Port of Savannah Drayage Corridor",
+    "deadline_note": "Georgia generally allows 2 years from the crash date to file a personal injury lawsuit (O.C.G.A. § 9-3-33), with strict 6–12 month ante-litem notice deadlines for public-entity claims—preserving Port of Savannah drayage logs, ELD records, and ECM black-box data early is essential."
+  },
+  "attorneys": [
+    {
+      "slug": "andrew-bowen-savannah",
+      "name": "W. Andrew Bowen",
+      "firm": "Bowen Painter Injury Lawyers",
+      "credentials": "J.D. · Founding Partner",
+      "years": 20,
+      "bar": "State Bar of Georgia|Florida Bar|South Carolina Bar|U.S. Supreme Court",
+      "highlights": "Co-founder of Savannah trial boutique Bowen Painter Injury Lawyers; Past President of the Savannah Trial Lawyers Association|Handles high-stakes tractor-trailer, Port of Savannah container-truck, and catastrophic injury trials across GA, FL & SC",
+      "memberships": "Past President, Savannah Trial Lawyers Association|ABA Tort Trial & Insurance Practice Section|Georgia Trial Lawyers Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Savannah, GA",
+      "hue": "#0F4C5C",
+      "bio": "W. Andrew Bowen is a co-founder of Bowen Painter Injury Lawyers in Savannah and Past President of the Savannah Trial Lawyers Association. Licensed in Georgia, Florida, and South Carolina and admitted to the U.S. Supreme Court and 11th Circuit, he focuses on catastrophic tractor-trailer collisions, Port of Savannah freight crashes, and maritime injury litigation."
+    },
+    {
+      "slug": "jeffrey-harris-savannah",
+      "name": "Jeffrey R. Harris",
+      "firm": "Harris Lowry Manton LLP",
+      "credentials": "J.D. · Fellow, American College of Trial Lawyers",
+      "years": 28,
+      "bar": "State Bar of Georgia|U.S. Supreme Court",
+      "highlights": "Founding partner of Harris Lowry Manton LLP (Savannah & Atlanta) & Fellow of the American College of Trial Lawyers (ACTL)|Record-setting Chatham County trial verdicts in catastrophic commercial truck, product defect, and wrongful death cases",
+      "memberships": "Fellow, American College of Trial Lawyers (ACTL)|Georgia Trial Lawyers Association|Georgia Super Lawyers",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "office_address": "Savannah & Atlanta, GA",
+      "hue": "#1E3A5F",
+      "bio": "Jeffrey R. Harris is a founding partner of Harris Lowry Manton LLP with offices in Savannah and Atlanta. Inducted as a Fellow of the American College of Trial Lawyers and admitted to the U.S. Supreme Court, he has secured landmark Chatham County and statewide verdicts in complex commercial trucking, vehicle defect, and wrongful death trials."
+    },
+    {
+      "slug": "howard-spiva-savannah",
+      "name": "Howard E. Spiva",
+      "firm": "Spiva Law Group, P.C.",
+      "credentials": "J.D. · Founder & Senior Trial Attorney",
+      "years": 42,
+      "bar": "State Bar of Georgia (1984)",
+      "highlights": "Practicing plaintiff trial law in Savannah since 1984 focusing on traumatic brain injury and 18-wheeler crashes|Active member of the Georgia Trial Lawyers Association and Savannah Trial Lawyers Association",
+      "memberships": "State Bar of Georgia (since 1984)|Georgia Trial Lawyers Association|Savannah Trial Lawyers Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "office_address": "Savannah, GA",
+      "hue": "#2B4C3F",
+      "bio": "Howard E. Spiva founded Spiva Law Group, P.C. in Savannah in 1984, dedicating more than four decades to representing plaintiffs in catastrophic traumatic brain injury, spinal cord trauma, and commercial tractor-trailer collisions along Coastal Georgia’s I-95 and I-16 corridors."
+    },
+    {
+      "slug": "mark-tate-savannah",
+      "name": "Mark A. Tate",
+      "firm": "Tate Law Group, LLC",
+      "credentials": "J.D. · Managing Partner",
+      "years": 34,
+      "bar": "State Bar of Georgia (1992)|U.S. District Court, Southern District of Georgia",
+      "highlights": "Past President of the Savannah Trial Lawyers Association & Georgia Trial Lawyers Association leadership|Focuses on catastrophic tractor-trailer wrecks, product liability, and wrongful death trials across Coastal Georgia",
+      "memberships": "Past President, Savannah Trial Lawyers Association|Georgia Trial Lawyers Association|State Bar of Georgia (since 1992)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "office_address": "Savannah, GA",
+      "hue": "#334155",
+      "bio": "Mark A. Tate founded Tate Law Group, LLC in Savannah after his admission to the State Bar of Georgia and the Southern District of Georgia in 1992. A Past President of the Savannah Trial Lawyers Association, he concentrates on high-stakes 18-wheeler highway crashes, product defects, and fatal commercial vehicle litigation."
+    },
+    {
+      "slug": "brent-savage-savannah",
+      "name": "Brent J. Savage",
+      "firm": "Savage, Turner, Pinckney, Savage, Sprouse & Gilluly",
+      "credentials": "J.D. · Founding Partner",
+      "years": 48,
+      "bar": "State Bar of Georgia (1978)",
+      "highlights": "Veteran Savannah trial partner admitted in 1978; former NITA faculty member at Emory University School of Law|Handles catastrophic commercial truck, Port of Savannah industrial, and complex civil jury trials",
+      "memberships": "State Bar of Georgia (since 1978)|National Institute of Trial Advocacy (NITA) Faculty|Georgia Trend Legal Elite",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death"],
+      "office_address": "Savannah, GA",
+      "hue": "#5C3A21",
+      "bio": "Brent J. Savage is a founding partner of Savage, Turner, Pinckney, Savage, Sprouse & Gilluly in Savannah, admitted to the State Bar of Georgia in 1978. A veteran courtroom litigator and former faculty member for the National Institute of Trial Advocacy at Emory Law, he represents injured victims in major commercial trucking, industrial, and port-related trials."
+    }
+  ]
+}
