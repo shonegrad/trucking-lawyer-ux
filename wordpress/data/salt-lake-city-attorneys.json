@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Utah", "slug": "utah", "code": "UT" },
+  "city": {
+    "name": "Salt Lake City",
+    "slug": "salt-lake-city",
+    "label": "Salt Lake City, UT",
+    "page_slug": "salt-lake-city-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Salt Lake City, UT",
+    "corridor": "I-15 / I-80 / I-215 Crossroads of the West Intermodal Freight Hub",
+    "deadline_note": "Utah allows 4 years for general personal injury claims (Utah Code § 78B-2-307), but wrongful death expires in just 2 years (§ 78B-2-304) and government-entity claims require formal Notice of Claim within 1 year—preserving I-15/I-80 carrier ELD logs before the 6-month FMCSA overwrite window is critical."
+  },
+  "attorneys": [
+    {
+      "slug": "colin-king-salt-lake-city",
+      "name": "Colin P. King",
+      "firm": "Dewsnup King Olsen Worel Havas (DKOW)",
+      "credentials": "J.D. · Founding Partner · Past President, Utah Association for Justice",
+      "years": 48,
+      "bar": "Utah State Bar (1978)|U.S. District Court, D. Utah",
+      "highlights": "Nearly five decades trying catastrophic personal injury, commercial truck collision, and wrongful death lawsuits in Utah courts|Past President of the Utah Association for Justice leading one of Salt Lake City's premier plaintiff trial firms",
+      "memberships": "Utah Association for Justice (UAJ) — Past President|American Association for Justice (AAJ)|Utah State Bar",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "Key Bank Tower, 36 South State Street, Suite 2400, Salt Lake City, UT 84111",
+      "hue": "#0F4C5C",
+      "bio": "Colin P. King is a founding partner of Dewsnup King Olsen Worel Havas (DKOW) in downtown Salt Lake City and Past President of the Utah Association for Justice. Admitted to the Utah State Bar in 1978, he tries complex catastrophic injury, commercial trucking, and wrongful death cases across Utah."
+    },
+    {
+      "slug": "ned-siegfried-salt-lake-city",
+      "name": "Ned Siegfried",
+      "firm": "Siegfried & Jensen",
+      "credentials": "J.D. · Founding Partner · Plaintiff Injury Attorney",
+      "years": 43,
+      "bar": "Utah State Bar (1983)",
+      "highlights": "More than four decades representing Utah crash victims exclusively on the plaintiff side in semi-truck and commercial vehicle litigation|Co-founder of Salt Lake City injury firm serving injured motorists along the I-15, I-80, and I-215 Wasatch Front freight corridors",
+      "memberships": "Utah Association for Justice (UAJ)|American Association for Justice (AAJ)|Utah State Bar",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "5664 South Green Street, Salt Lake City, UT 84123",
+      "hue": "#1E3A5F",
+      "bio": "Ned Siegfried is a founding partner of Siegfried & Jensen in Salt Lake City. Admitted to the Utah State Bar in 1983, he has spent over four decades representing injured individuals and families in commercial truck collisions, catastrophic highway crashes, and wrongful death claims across Utah."
+    },
+    {
+      "slug": "kevin-swenson-salt-lake-city",
+      "name": "Kevin D. Swenson",
+      "firm": "Swenson & Shelley",
+      "credentials": "J.D. · Founding Partner · Interstate Trucking Litigator",
+      "years": 36,
+      "bar": "Utah State Bar (1990)",
+      "highlights": "36 years of plaintiff injury litigation focusing heavily on 18-wheeler, semi-truck, and multi-state commercial carrier collisions|Handles complex FMCSA safety audits and carrier liability across Utah's I-15/I-80 Crossroads corridor and Mountain West states",
+      "memberships": "Utah Association for Justice (UAJ)|American Association for Justice (AAJ)|Utah State Bar",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "2150 South 1300 East, Suite 530, Salt Lake City, UT 84106",
+      "hue": "#2B4C3F",
+      "bio": "Kevin D. Swenson is a founding partner of Swenson & Shelley in Salt Lake City. Admitted to the Utah State Bar in 1990, he focuses on commercial tractor-trailer collisions, catastrophic personal injury, and wrongful death litigation across Utah and the Mountain West."
+    },
+    {
+      "slug": "ken-christensen-salt-lake-city",
+      "name": "Kenneth L. \"Ken\" Christensen",
+      "firm": "Christensen & Hymas (Good Guys Injury Law)",
+      "credentials": "J.D. · Founding Partner · Commercial Vehicle Litigator",
+      "years": 22,
+      "bar": "Utah State Bar (2004)|U.S. District Court, D. Utah",
+      "highlights": "Over two decades representing injured Utahns in semi-truck collisions, catastrophic highway trauma, and wrongful death cases|Focuses on immediate spoliation notices, ELD hours-of-service review, and corporate fleet safety investigations along the Wasatch Front",
+      "memberships": "Utah Association for Justice (UAJ)|American Association for Justice (AAJ)|Utah State Bar",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "522 East 100 South, Suite 100A, Salt Lake City, UT 84101",
+      "hue": "#334155",
+      "bio": "Kenneth L. 'Ken' Christensen is a founding partner of Christensen & Hymas (Good Guys Injury Law) in Salt Lake City. Admitted to the Utah State Bar and U.S. District Court for the District of Utah in 2004, he represents injured victims exclusively in serious truck accidents and catastrophic injury cases."
+    },
+    {
+      "slug": "jeffrey-eisenberg-salt-lake-city",
+      "name": "Jeffrey D. Eisenberg",
+      "firm": "Eisenberg Lowrance Lundell Lofgren",
+      "credentials": "J.D. · Senior Trial Partner",
+      "years": 43,
+      "bar": "Utah State Bar (1983)",
+      "highlights": "More than four decades litigating complex catastrophic injury, product liability, and commercial tractor-trailer crashes across Greater Salt Lake City|Senior trial counsel representing injured victims and families in high-exposure state and federal litigation",
+      "memberships": "Utah Association for Justice (UAJ)|American Association for Justice (AAJ)|Utah State Bar",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "1099 W. South Jordan Parkway, South Jordan, UT 84095",
+      "hue": "#5C3A21",
+      "bio": "Jeffrey D. Eisenberg is a senior partner at Eisenberg Lowrance Lundell Lofgren in the Greater Salt Lake City area. Practicing since 1983, he brings over four decades of plaintiff-side trial experience in catastrophic personal injury, product liability, and commercial truck collision cases."
+    }
+  ]
+}

@@ -3,7 +3,7 @@
  * Plugin Name:       TALD Legal Directory
  * Plugin URI:        https://truckaccidentlawyersdir.com/
  * Description:       Structured truck-accident attorney directory, typo-tolerant corridor search, 72-hour evidence guide, native FAQ, and context-carrying 3-field case review intake for Truck Accident Lawyers Directory (TALD).
- * Version:           1.1.9
+ * Version:           1.1.10
  * Requires at least: 6.6
  * Requires PHP:      8.0
  * Author:            Nebojsa Despotovic (VLAH)
@@ -18,7 +18,7 @@ if (!defined('ABSPATH')) {
     exit;
 }
 
-define('TALD_DIR_VERSION', '1.1.9');
+define('TALD_DIR_VERSION', '1.1.10');
 define('TALD_DIR_FILE', __FILE__);
 define('TALD_DIR_PATH', plugin_dir_path(__FILE__));
 define('TALD_DIR_URL', plugin_dir_url(__FILE__));

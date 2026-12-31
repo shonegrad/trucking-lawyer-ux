@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Colorado", "slug": "colorado", "code": "CO" },
+  "city": {
+    "name": "Denver",
+    "slug": "denver",
+    "label": "Denver, CO",
+    "page_slug": "denver-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Denver, CO",
+    "corridor": "I-70 Mountain Corridor / I-25 Front Range / I-76 Freight Hub",
+    "deadline_note": "Colorado allows 3 years for motor vehicle personal injury lawsuits (C.R.S. § 13-80-101) and 2 years for wrongful death, while claims involving government entities require strict written notice within 182 days (CGIA)—preserving I-70 runaway-truck brake records and ELD logs immediately is critical."
+  },
+  "attorneys": [
+    {
+      "slug": "tom-metier-denver",
+      "name": "Thomas \"Tom\" Metier",
+      "firm": "Metier Law Firm, LLC",
+      "credentials": "J.D. · NBTA Board Certified in Truck Accident Law",
+      "years": 45,
+      "bar": "Colorado Bar|U.S. District Court, D. Colorado",
+      "highlights": "Board Certified in Truck Accident Law by the National Board of Trial Advocacy (NBTA) with more than 45 years of trial experience|Focuses heavily on catastrophic semi-truck crashes, I-70 mountain brake failures, and traumatic brain injury trials across Colorado",
+      "memberships": "Academy of Truck Accident Attorneys (ATAA)|Colorado Trial Lawyers Association (CTLA)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "501 S. Cherry St., Suite 1100-2, Denver, CO 80246",
+      "hue": "#0F4C5C",
+      "bio": "Thomas 'Tom' Metier leads Metier Law Firm, LLC in Denver and is Board Certified in Truck Accident Law by the National Board of Trial Advocacy (NBTA). With more than 45 years of courtroom advocacy, he represents severely injured victims in complex I-70, I-25, and Rocky Mountain commercial trucking collisions."
+    },
+    {
+      "slug": "kyle-bachus-denver",
+      "name": "J. Kyle Bachus",
+      "firm": "Bachus & Schanker, LLC",
+      "credentials": "J.D. · Founding Partner · Catastrophic Trial Lawyer",
+      "years": 34,
+      "bar": "Colorado Bar (1992)|Florida Bar",
+      "highlights": "Over three decades representing injured Colorado families exclusively on the plaintiff side in catastrophic semi-truck and wrongful death claims|Co-founder of Denver-headquartered plaintiff trial firm handling major I-70, I-25, and Front Range commercial carrier litigation",
+      "memberships": "Colorado Trial Lawyers Association (CTLA)|American Association for Justice (AAJ)|Colorado Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "1899 Wynkoop St, Suite 700, Denver, CO 80202",
+      "hue": "#1E3A5F",
+      "bio": "J. Kyle Bachus is a founding partner of Bachus & Schanker, LLC in downtown Denver. Practicing since 1992, he leads a dedicated plaintiff litigation practice representing victims of severe tractor-trailer collisions, carrier safety violations, and wrongful death across Colorado."
+    },
+    {
+      "slug": "kurt-zaner-denver",
+      "name": "Kurt M. Zaner",
+      "firm": "Zaner Harden Law LLP",
+      "credentials": "J.D. · Founding Partner · Trial Attorney",
+      "years": 17,
+      "bar": "Colorado Bar (#40989, 2009)|Florida Bar (2007)",
+      "highlights": "Denver plaintiff trial partner focusing on catastrophic injury, commercial tractor-trailer crashes, and corporate safety accountability|Handles rapid spoliation demands, ECM black-box downloads, and hours-of-service audits along Denver's I-70 and I-25 freight network",
+      "memberships": "Colorado Trial Lawyers Association (CTLA)|American Association for Justice (AAJ)|Denver Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "1610 Wynkoop St, Suite 120, Denver, CO 80202",
+      "hue": "#2B4C3F",
+      "bio": "Kurt M. Zaner is a founding partner of Zaner Harden Law LLP in downtown Denver. Admitted to the Colorado Bar in 2009, he represents seriously injured plaintiffs in commercial semi-truck collisions, catastrophic highway crashes, and wrongful death trials across the Front Range."
+    },
+    {
+      "slug": "michael-burg-denver",
+      "name": "Michael S. Burg",
+      "firm": "Burg Simpson Eldredge Hersh & Jardine, P.C.",
+      "credentials": "J.D. · Founding Shareholder · National Trial Lawyer",
+      "years": 50,
+      "bar": "Colorado Bar (1976)|U.S. District Court, D. Colorado",
+      "highlights": "Five decades leading Colorado's nationally prominent plaintiff trial firm in catastrophic injury, commercial vehicle, and product defect trials|Litigates high-exposure tractor-trailer, mechanical failure, and wrongful death claims across Metro Denver and Colorado",
+      "memberships": "Colorado Trial Lawyers Association (CTLA)|American Association for Justice (AAJ)|Colorado Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "40 Inverness Drive East, Englewood, CO 80112",
+      "hue": "#334155",
+      "bio": "Michael S. Burg is founding shareholder of Burg Simpson Eldredge Hersh & Jardine, P.C. in Metro Denver (Englewood). Licensed in Colorado since 1976, he brings five decades of courtroom leadership in catastrophic personal injury, commercial trucking, and wrongful death litigation."
+    },
+    {
+      "slug": "jim-leventhal-denver",
+      "name": "Jim Leventhal",
+      "firm": "Leventhal Puga Braley P.C.",
+      "credentials": "J.D. · Founding Partner · Inner Circle of Advocates",
+      "years": 52,
+      "bar": "Colorado Bar (1974)|U.S. District Court, D. Colorado",
+      "highlights": "Member of the invitation-only Inner Circle of Advocates with over five decades trying catastrophic injury and wrongful death cases in Colorado|Senior Denver plaintiff trial lawyer taking complex high-stakes liability cases to verdict in state and federal courts",
+      "memberships": "Inner Circle of Advocates|Colorado Trial Lawyers Association (CTLA)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "950 South Cherry Street, Suite 600, Denver, CO 80246",
+      "hue": "#5C3A21",
+      "bio": "Jim Leventhal is founding partner of Leventhal Puga Braley P.C. in Denver and a member of the Inner Circle of Advocates. Admitted to the Colorado Bar in 1974, he has spent more than five decades representing catastrophically injured plaintiffs and grieving families across Colorado."
+    }
+  ]
+}

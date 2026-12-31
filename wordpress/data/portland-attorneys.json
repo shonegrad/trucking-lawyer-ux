@@ -1,0 +1,91 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Oregon", "slug": "oregon", "code": "OR" },
+  "city": {
+    "name": "Portland",
+    "slug": "portland",
+    "label": "Portland, OR",
+    "page_slug": "portland-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Portland, OR",
+    "corridor": "I-5 / I-84 / I-205 / Port of Portland Columbia River Freight Hub",
+    "deadline_note": "Oregon enforces a 2-year statute of limitations for personal injury (ORS 12.110) and 3 years for wrongful death (ORS 30.020), while claims involving public vehicles require formal Tort Claims Notice within 180 days (1 year for wrongful death)—preserving I-5 and I-84 carrier ELD data promptly is critical."
+  },
+  "attorneys": [
+    {
+      "slug": "tom-damore-portland",
+      "name": "Thomas \"Tom\" D. D'Amore",
+      "firm": "D'Amore Law Group PC",
+      "credentials": "J.D. · NBTA Board Certified in Truck Accident Law · OR, WA & CA Bars",
+      "years": 36,
+      "bar": "Oregon State Bar|Washington State Bar|State Bar of California (1990)",
+      "highlights": "Board Certified in Truck Accident Law by the National Board of Trial Advocacy (NBTA) and tri-licensed across Oregon, Washington, and California|Nationally recognized plaintiff trial lawyer handling catastrophic I-5 and I-84 semi-truck, underride, and wrongful death cases",
+      "memberships": "Academy of Truck Accident Attorneys (ATAA)|Oregon Trial Lawyers Association (OTLA)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Underride & Cargo Shift"],
+      "languages": "English",
+      "cross_border": true,
+      "office_address": "1050 SW 6th Ave, Suite 1100, Portland, OR 97204",
+      "hue": "#0F4C5C",
+      "bio": "Thomas 'Tom' D. D'Amore is founder and managing partner of D'Amore Law Group PC in Portland and is Board Certified in Truck Accident Law by the NBTA. Licensed in Oregon, Washington, and California, he focuses heavily on catastrophic commercial tractor-trailer collisions along the West Coast I-5 and I-84 freight corridors."
+    },
+    {
+      "slug": "john-coletti-portland",
+      "name": "John M. Coletti",
+      "firm": "Paulson Coletti Trial Attorneys PC",
+      "credentials": "J.D. · Partner · Inner Circle of Advocates",
+      "years": 32,
+      "bar": "Oregon State Bar (1994)",
+      "highlights": "Member of the invitation-only Inner Circle of Advocates with over three decades trying catastrophic commercial vehicle and wrongful death cases|Partner at premier Portland-area plaintiff trial firm taking complex transportation and heavy-truck cases to verdict",
+      "memberships": "Inner Circle of Advocates|Oregon Trial Lawyers Association (OTLA)|American Association for Justice (AAJ)",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "385 1st St, Suite 217, Lake Oswego, OR 97034",
+      "hue": "#1E3A5F",
+      "bio": "John M. Coletti is a trial partner at Paulson Coletti Trial Attorneys PC serving Greater Portland and Oregon. Admitted to the Oregon State Bar in 1994 and a member of the Inner Circle of Advocates, he represents catastrophically injured plaintiffs in commercial truck, transit, and wrongful death trials."
+    },
+    {
+      "slug": "brendan-dummigan-portland",
+      "name": "R. Brendan Dummigan",
+      "firm": "Pickett Dummigan Weingart LLP",
+      "credentials": "J.D. · Partner · Catastrophic Trial Lawyer",
+      "years": 33,
+      "bar": "Oregon State Bar (1993)",
+      "highlights": "Over three decades representing Oregon plaintiffs in catastrophic motor vehicle, commercial trucking, and complex tort litigation|Downtown Portland trial partner handling severe I-5, I-84, and Port of Portland freight corridor injury claims",
+      "memberships": "Oregon Trial Lawyers Association (OTLA)|American Association for Justice (AAJ)|Multnomah Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "210 SW Morrison St, Suite 400, Portland, OR 97204",
+      "hue": "#2B4C3F",
+      "bio": "R. Brendan Dummigan is a partner at Pickett Dummigan Weingart LLP in downtown Portland. Admitted to the Oregon State Bar in 1993, he represents severely injured motorists and families exclusively on the plaintiff side in commercial tractor-trailer collisions and complex personal injury litigation."
+    },
+    {
+      "slug": "marc-johnston-portland",
+      "name": "Marc Johnston",
+      "firm": "Johnston Law Firm, P.C.",
+      "credentials": "J.D. · Founding Trial Attorney",
+      "years": 21,
+      "bar": "Oregon State Bar (2005)",
+      "highlights": "Dedicated Portland plaintiff trial practice concentrating on commercial semi-truck collisions, traumatic brain injury, and wrongful death|Focuses on immediate spoliation holds, FMCSA hours-of-service audits, and Columbia River corridor commercial fleet accountability",
+      "memberships": "Oregon Trial Lawyers Association (OTLA)|American Association for Justice (AAJ)|Multnomah Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "200 SW Market St, Suite 1900, Portland, OR 97201",
+      "hue": "#334155",
+      "bio": "Marc Johnston founded Johnston Law Firm, P.C. in downtown Portland after his 2005 admission to the Oregon State Bar. He focuses strictly on plaintiff-side catastrophic personal injury, semi-truck collision litigation, and wrongful death claims across Portland and Oregon."
+    },
+    {
+      "slug": "jason-kafoury-portland",
+      "name": "Jason Kafoury",
+      "firm": "Kafoury & McDougal",
+      "credentials": "J.D. · Partner · Plaintiff Trial Attorney",
+      "years": 17,
+      "bar": "Oregon State Bar (2009)",
+      "highlights": "Courtroom-focused downtown Portland plaintiff trial firm taking severe commercial vehicle, highway crash, and wrongful death cases to jury verdict|Represents injured victims across Multnomah County, I-5, I-84, and I-205 freight corridors",
+      "memberships": "Oregon Trial Lawyers Association (OTLA)|American Association for Justice (AAJ)|Multnomah Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Wrongful Death", "Underride & Cargo Shift"],
+      "languages": "English",
+      "office_address": "411 SW 2nd Ave, Suite 200, Portland, OR 97204",
+      "hue": "#5C3A21",
+      "bio": "Jason Kafoury is a trial partner at Kafoury & McDougal in downtown Portland. Admitted to the Oregon State Bar in 2009, he represents seriously injured plaintiffs and grieving families in commercial truck collisions, catastrophic injury, and high-stakes jury trials across Oregon."
+    }
+  ]
+}
