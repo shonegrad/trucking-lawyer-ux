@@ -2269,3 +2269,489 @@ dialog.tald-dialog::backdrop {
 .tald-empty-state[hidden] {
   display: none;
 }
+
+/* =========================================================
+   Interactive Statute of Limitations & Evidence Calculator
+   ========================================================= */
+body.tald-body .tald-sol {
+  margin: 28px 0 36px;
+}
+
+body.tald-body .tald-sol__card {
+  background: var(--tald-bg-surface);
+  border: 1px solid var(--tald-border-subtle);
+  border-radius: var(--tald-radius-lg);
+  padding: 24px;
+  box-shadow: var(--tald-shadow-md);
+}
+
+body.tald-body .tald-article__content .tald-sol__title,
+body.tald-body .tald-sol__title {
+  font-family: var(--tald-font-serif);
+  font-size: clamp(1.45rem, 2.5vw, 1.85rem);
+  line-height: 1.2;
+  color: var(--tald-ink-primary);
+  margin: 10px 0 8px;
+}
+
+body.tald-body .tald-article__content .tald-sol__lead,
+body.tald-body .tald-sol__lead {
+  margin: 0 0 20px;
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--tald-ink-secondary);
+}
+
+body.tald-body .tald-sol__controls {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+body.tald-body .tald-sol__field {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+body.tald-body .tald-sol__label {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--tald-ink-primary);
+}
+
+body.tald-body .tald-sol__optional {
+  font-weight: 400;
+  color: var(--tald-ink-muted);
+}
+
+body.tald-body .tald-sol__select,
+body.tald-body .tald-sol__input,
+body.tald-body .tald-sol__search {
+  width: 100%;
+  min-height: 44px;
+  padding: 9px 12px;
+  border: 1.5px solid var(--tald-border-strong);
+  border-radius: var(--tald-radius-sm);
+  background: var(--tald-bg-surface);
+  color: var(--tald-ink-primary);
+  font-size: 0.93rem;
+}
+
+body.tald-body .tald-sol__select:focus,
+body.tald-body .tald-sol__input:focus,
+body.tald-body .tald-sol__search:focus {
+  outline: none;
+  border-color: var(--tald-accent);
+  box-shadow: 0 0 0 3px rgba(15, 76, 92, 0.14);
+}
+
+body.tald-body .tald-sol__date-row {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+body.tald-body .tald-sol__result {
+  background: var(--tald-bg-canvas);
+  border: 1px solid var(--tald-border-subtle);
+  border-radius: var(--tald-radius-md);
+  padding: 20px;
+}
+
+body.tald-body .tald-sol__result-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-bottom: 16px;
+}
+
+body.tald-body .tald-article__content .tald-sol__result-name,
+body.tald-body .tald-sol__result-name {
+  margin: 0 0 4px;
+  font-family: var(--tald-font-serif);
+  font-size: 1.45rem;
+  line-height: 1.2;
+  color: var(--tald-ink-primary);
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+body.tald-body .tald-sol__code {
+  font-family: var(--tald-font-sans);
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--tald-ink-muted);
+  background: var(--tald-bg-muted);
+  padding: 2px 8px;
+  border-radius: var(--tald-radius-pill);
+}
+
+body.tald-body .tald-article__content .tald-sol__statute,
+body.tald-body .tald-sol__statute {
+  margin: 0;
+  font-size: 0.85rem;
+  color: var(--tald-ink-muted);
+}
+
+body.tald-body .tald-sol__badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  border-radius: var(--tald-radius-pill);
+  font-size: 0.78rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+body.tald-body .tald-sol__badge--critical {
+  background: var(--tald-danger-bg);
+  color: var(--tald-danger);
+  border: 1px solid #f5c2c0;
+}
+
+body.tald-body .tald-sol__badge--strict {
+  background: var(--tald-amber-bg);
+  color: var(--tald-amber);
+  border: 1px solid var(--tald-amber-border);
+}
+
+body.tald-body .tald-sol__badge--standard {
+  background: var(--tald-accent-soft);
+  color: var(--tald-accent);
+  border: 1px solid var(--tald-accent-border);
+}
+
+body.tald-body .tald-sol__metrics {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+body.tald-body .tald-sol__metric {
+  background: var(--tald-bg-surface);
+  border: 1px solid var(--tald-border-subtle);
+  border-radius: var(--tald-radius-sm);
+  padding: 11px 13px;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+body.tald-body .tald-sol__metric-label {
+  font-size: 0.74rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--tald-ink-muted);
+}
+
+body.tald-body .tald-sol__metric-val {
+  font-size: 0.94rem;
+  font-weight: 600;
+  color: var(--tald-ink-primary);
+  line-height: 1.35;
+}
+
+body.tald-body .tald-sol__calc {
+  margin: 0 0 14px;
+}
+
+body.tald-body .tald-sol__calc[hidden] {
+  display: none;
+}
+
+body.tald-body .tald-sol__calc-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 10px;
+}
+
+body.tald-body .tald-sol__calc-item {
+  background: var(--tald-bg-surface);
+  border: 1px solid var(--tald-accent-border);
+  border-left: 3.5px solid var(--tald-accent);
+  border-radius: var(--tald-radius-sm);
+  padding: 11px 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+body.tald-body .tald-sol__calc-item--eld {
+  background: var(--tald-amber-bg);
+  border-color: var(--tald-amber-border);
+  border-left-color: var(--tald-amber);
+}
+
+body.tald-body .tald-sol__calc-item.is-expired {
+  background: var(--tald-danger-bg);
+  border-color: #f5c2c0;
+  border-left-color: var(--tald-danger);
+}
+
+body.tald-body .tald-sol__calc-label {
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  color: var(--tald-ink-muted);
+}
+
+body.tald-body .tald-sol__calc-date {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--tald-ink-primary);
+}
+
+body.tald-body .tald-sol__calc-sub {
+  font-size: 0.78rem;
+  line-height: 1.35;
+  color: var(--tald-ink-secondary);
+}
+
+body.tald-body .tald-article__content .tald-sol__note,
+body.tald-body .tald-sol__note {
+  margin: 0 0 16px;
+  font-size: 0.92rem;
+  line-height: 1.55;
+  color: var(--tald-ink-secondary);
+}
+
+body.tald-body .tald-sol__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+
+body.tald-body .tald-sol__dir-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+body.tald-body .tald-article__content .tald-sol__dir-links a.tald-btn,
+body.tald-body .tald-sol__dir-links a.tald-btn {
+  text-decoration: none;
+}
+
+body.tald-body .tald-article__content a.tald-sol__city-chip,
+body.tald-body a.tald-sol__city-chip {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 11px;
+  border-radius: var(--tald-radius-pill);
+  background: var(--tald-bg-surface);
+  border: 1px solid var(--tald-border-strong);
+  color: var(--tald-ink-primary);
+  font-size: 0.82rem;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+body.tald-body .tald-article__content a.tald-sol__city-chip:hover,
+body.tald-body a.tald-sol__city-chip:hover {
+  border-color: var(--tald-accent);
+  color: var(--tald-accent);
+  background: var(--tald-accent-soft);
+}
+
+/* Table section */
+body.tald-body .tald-sol__table-section {
+  margin-top: 26px;
+}
+
+body.tald-body .tald-sol__table-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+body.tald-body .tald-sol__tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+body.tald-body .tald-sol__tab {
+  min-height: 36px;
+  padding: 6px 12px;
+  border-radius: var(--tald-radius-pill);
+  border: 1px solid var(--tald-border-strong);
+  background: var(--tald-bg-surface);
+  color: var(--tald-ink-secondary);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+body.tald-body .tald-sol__tab.is-active,
+body.tald-body .tald-sol__tab:hover {
+  background: var(--tald-accent);
+  border-color: var(--tald-accent);
+  color: #ffffff;
+}
+
+body.tald-body .tald-sol__search-wrap {
+  flex: 1 1 220px;
+  max-width: 300px;
+}
+
+body.tald-body .tald-article__content .tald-sol__count,
+body.tald-body .tald-sol__count {
+  margin: 0 0 10px;
+  font-size: 0.83rem;
+  color: var(--tald-ink-muted);
+}
+
+body.tald-body .tald-sol__table-wrap {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--tald-border-subtle);
+  border-radius: var(--tald-radius-md);
+  background: var(--tald-bg-surface);
+}
+
+body.tald-body .tald-article__content table.tald-sol__table,
+body.tald-body table.tald-sol__table {
+  width: 100%;
+  margin: 0;
+  border-collapse: collapse;
+  font-size: 0.87rem;
+  min-width: 640px;
+}
+
+body.tald-body .tald-article__content table.tald-sol__table th,
+body.tald-body table.tald-sol__table th {
+  background: var(--tald-bg-subtle);
+  color: var(--tald-ink-primary);
+  font-weight: 600;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+  text-align: left;
+  padding: 11px 12px;
+  border-bottom: 1px solid var(--tald-border-subtle);
+}
+
+body.tald-body .tald-article__content table.tald-sol__table td,
+body.tald-body table.tald-sol__table td {
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--tald-border-subtle);
+  vertical-align: top;
+  color: var(--tald-ink-secondary);
+}
+
+body.tald-body table.tald-sol__table tr.is-selected {
+  background: var(--tald-accent-soft);
+}
+
+body.tald-body table.tald-sol__table tr:hover {
+  background: #f2f7f8;
+}
+
+body.tald-body table.tald-sol__table tr[hidden] {
+  display: none;
+}
+
+body.tald-body .tald-sol__row-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--tald-ink-primary);
+  font-size: 0.9rem;
+  text-align: left;
+  cursor: pointer;
+}
+
+body.tald-body .tald-sol__row-btn:hover strong {
+  color: var(--tald-accent);
+  text-decoration: underline;
+}
+
+body.tald-body .tald-sol__row-code {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--tald-ink-muted);
+  background: var(--tald-bg-subtle);
+  padding: 1px 6px;
+  border-radius: 4px;
+}
+
+body.tald-body .tald-sol__row-statute {
+  font-size: 0.76rem;
+  color: var(--tald-ink-muted);
+  margin-top: 2px;
+}
+
+body.tald-body .tald-sol__pill {
+  display: inline-block;
+  font-weight: 600;
+  color: var(--tald-ink-primary);
+}
+
+body.tald-body .tald-sol__pill--critical {
+  color: var(--tald-danger);
+  background: var(--tald-danger-bg);
+  padding: 2px 8px;
+  border-radius: var(--tald-radius-pill);
+  font-size: 0.8rem;
+}
+
+body.tald-body .tald-sol__cell-note {
+  font-size: 0.83rem;
+  color: var(--tald-ink-primary);
+}
+
+body.tald-body .tald-sol__cell-fault {
+  font-size: 0.77rem;
+  color: var(--tald-ink-muted);
+  margin-top: 2px;
+}
+
+body.tald-body .tald-sol__cell-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 8px;
+  font-size: 0.82rem;
+}
+
+body.tald-body .tald-sol__inline-cta {
+  padding: 0;
+  border: 0;
+  background: transparent;
+  color: var(--tald-accent);
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+@media (max-width: 720px) {
+  body.tald-body .tald-sol__card {
+    padding: 16px;
+  }
+  body.tald-body .tald-sol__controls,
+  body.tald-body .tald-sol__metrics,
+  body.tald-body .tald-sol__calc-grid {
+    grid-template-columns: 1fr;
+  }
+  body.tald-body .tald-sol__search-wrap {
+    max-width: none;
+  }
+}

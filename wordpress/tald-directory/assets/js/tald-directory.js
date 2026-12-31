@@ -1153,4 +1153,240 @@
       closeAllTips();
     }
   });
+
+  /* ---------------------------------------------------------
+     Interactive Statute of Limitations & Evidence Calculator
+     --------------------------------------------------------- */
+  const solRoot = document.querySelector('[data-tald-sol]');
+  const solDataEl = document.getElementById('tald-sol-data');
+  if (solRoot && solDataEl) {
+    let solItems = [];
+    try {
+      solItems = JSON.parse(solDataEl.textContent || '[]');
+    } catch (_err) {
+      solItems = [];
+    }
+
+    const byId = new Map(solItems.map((it) => [it.id, it]));
+    const byCode = new Map(solItems.map((it) => [String(it.code || '').toUpperCase(), it]));
+    const selectEl = solRoot.querySelector('[data-tald-sol-select]');
+    const dateEl = solRoot.querySelector('[data-tald-sol-date]');
+    const dateClearBtn = solRoot.querySelector('[data-tald-sol-date-clear]');
+    const calcBox = solRoot.querySelector('[data-tald-sol-calc]');
+    const filterBtns = Array.from(solRoot.querySelectorAll('[data-tald-sol-filter]'));
+    const searchEl = solRoot.querySelector('[data-tald-sol-search]');
+    const countEl = solRoot.querySelector('[data-tald-sol-count]');
+    const rows = Array.from(solRoot.querySelectorAll('[data-tald-sol-row]'));
+
+    let currentItem = byId.get(selectEl?.value) || solItems[0] || null;
+    let activeFilter = 'ALL';
+
+    const formatDate = (d) =>
+      d.toLocaleDateString('en-US', { year: 'numeric', month: 'short', day: 'numeric', timeZone: 'UTC' });
+
+    const addYearsUtc = (isoDate, years) => {
+      const [y, m, d] = isoDate.split('-').map(Number);
+      if (!y || !m || !d) return null;
+      return new Date(Date.UTC(y + years, m - 1, d));
+    };
+
+    const addDaysUtc = (isoDate, days) => {
+      const [y, m, d] = isoDate.split('-').map(Number);
+      if (!y || !m || !d) return null;
+      return new Date(Date.UTC(y, m - 1, d + days));
+    };
+
+    const daysUntil = (targetUtc) => {
+      const now = new Date();
+      const todayUtc = Date.UTC(now.getUTCFullYear(), now.getUTCMonth(), now.getUTCDate());
+      return Math.round((targetUtc.getTime() - todayUtc) / 86400000);
+    };
+
+    const describeRemaining = (days, expiredText) => {
+      if (days < 0) return expiredText;
+      if (days === 0) return 'Today — confirm immediately with licensed counsel.';
+      if (days <= 90) return `URGENT: ~${days} days remaining.`;
+      return `~${days.toLocaleString('en-US')} days remaining from today.`;
+    };
+
+    const updateCalculatedDates = () => {
+      if (!calcBox || !dateEl || !currentItem) return;
+      const rawDate = (dateEl.value || '').trim();
+      if (dateClearBtn) dateClearBtn.hidden = !rawDate;
+      if (!rawDate) {
+        calcBox.hidden = true;
+        return;
+      }
+
+      const eldDate = addDaysUtc(rawDate, 180);
+      const piDate = currentItem.piYears ? addYearsUtc(rawDate, Number(currentItem.piYears)) : null;
+      const wdDate = currentItem.wdYears ? addYearsUtc(rawDate, Number(currentItem.wdYears)) : null;
+
+      const eldDateEl = solRoot.querySelector('[data-tald-sol-eld-date]');
+      const eldSubEl = solRoot.querySelector('[data-tald-sol-eld-sub]');
+      const piDateEl = solRoot.querySelector('[data-tald-sol-pi-date]');
+      const piSubEl = solRoot.querySelector('[data-tald-sol-pi-sub]');
+      const wdDateEl = solRoot.querySelector('[data-tald-sol-wd-date]');
+      const wdSubEl = solRoot.querySelector('[data-tald-sol-wd-sub]');
+
+      if (eldDate && eldDateEl && eldSubEl) {
+        const dEld = daysUntil(eldDate);
+        eldDateEl.textContent = formatDate(eldDate);
+        eldSubEl.textContent = describeRemaining(
+          dEld,
+          '6-month FMCSA ELD retention window has passed—issue spoliation demand immediately for remaining records.'
+        );
+        eldDateEl.closest('.tald-sol__calc-item')?.classList.toggle('is-expired', dEld < 0);
+      }
+
+      if (piDate && piDateEl && piSubEl) {
+        const dPi = daysUntil(piDate);
+        piDateEl.textContent = formatDate(piDate);
+        piSubEl.textContent = describeRemaining(
+          dPi,
+          'Standard window may have passed—verify tolling or exception rules with local counsel.'
+        );
+        piDateEl.closest('.tald-sol__calc-item')?.classList.toggle('is-expired', dPi < 0);
+      }
+
+      if (wdDate && wdDateEl && wdSubEl) {
+        const dWd = daysUntil(wdDate);
+        wdDateEl.textContent = formatDate(wdDate);
+        wdSubEl.textContent = describeRemaining(
+          dWd,
+          'Standard window may have passed—verify wrongful death / appointment rules immediately.'
+        );
+        wdDateEl.closest('.tald-sol__calc-item')?.classList.toggle('is-expired', dWd < 0);
+      }
+
+      calcBox.hidden = false;
+    };
+
+    const renderSelected = (item, syncUrl = false) => {
+      if (!item) return;
+      currentItem = item;
+      if (selectEl && selectEl.value !== item.id) {
+        selectEl.value = item.id;
+      }
+
+      const nameEl = solRoot.querySelector('[data-tald-sol-name]');
+      const statuteEl = solRoot.querySelector('[data-tald-sol-statute]');
+      const badgeEl = solRoot.querySelector('[data-tald-sol-badge]');
+      const piEl = solRoot.querySelector('[data-tald-sol-pi]');
+      const wdEl = solRoot.querySelector('[data-tald-sol-wd]');
+      const faultEl = solRoot.querySelector('[data-tald-sol-fault]');
+      const govEl = solRoot.querySelector('[data-tald-sol-gov]');
+      const noteEl = solRoot.querySelector('[data-tald-sol-note]');
+      const intakeBtn = solRoot.querySelector('[data-tald-sol-intake-btn]');
+      const linksEl = solRoot.querySelector('[data-tald-sol-links]');
+
+      if (nameEl) {
+        nameEl.innerHTML = `${escapeHtml(item.name)} <span class="tald-sol__code">${escapeHtml(item.code)} · ${escapeHtml(item.country)}</span>`;
+      }
+      if (statuteEl) statuteEl.textContent = item.statute || '';
+      if (badgeEl) {
+        badgeEl.className = `tald-sol__badge tald-sol__badge--${item.urgency || 'standard'}`;
+        badgeEl.textContent =
+          item.urgency === 'critical'
+            ? '1-Year Urgent Window'
+            : item.urgency === 'strict'
+            ? 'Strict Notice / Fault Rule'
+            : 'Standard Filing Window';
+      }
+      if (piEl) piEl.textContent = item.piLabel || '';
+      if (wdEl) wdEl.textContent = item.wdLabel || '';
+      if (faultEl) faultEl.textContent = item.faultRule || '';
+      if (govEl) govEl.textContent = item.govNotice || '';
+      if (noteEl) noteEl.textContent = item.note || '';
+      if (intakeBtn) {
+        intakeBtn.dataset.taldJurisdiction = item.name;
+        intakeBtn.textContent = `Confirm ${item.name} Deadline — Free Case Review`;
+      }
+      if (linksEl) {
+        const parts = [];
+        if (item.hub && item.hub.url) {
+          parts.push(
+            `<a href="${escapeHtml(item.hub.url)}" class="tald-btn tald-btn--secondary tald-btn--sm">${escapeHtml(item.hub.label)} →</a>`
+          );
+        }
+        (item.cities || []).forEach((c) => {
+          if (c.url) {
+            parts.push(`<a href="${escapeHtml(c.url)}" class="tald-sol__city-chip">${escapeHtml(c.label)}</a>`);
+          }
+        });
+        linksEl.innerHTML = parts.join('');
+      }
+
+      rows.forEach((tr) => {
+        tr.classList.toggle('is-selected', tr.dataset.taldSolRow === item.id);
+      });
+
+      updateCalculatedDates();
+
+      if (syncUrl && window.history && typeof window.history.replaceState === 'function') {
+        const url = new URL(window.location.href);
+        url.searchParams.set('state', item.code);
+        window.history.replaceState({}, '', url.toString());
+      }
+    };
+
+    const applyTableFilter = () => {
+      const q = (searchEl?.value || '').trim().toLowerCase();
+      let shown = 0;
+      rows.forEach((tr) => {
+        const c = tr.dataset.country || '';
+        const u = tr.dataset.urgency || '';
+        const live = tr.dataset.live === '1';
+        const hay = tr.dataset.search || '';
+        let ok = true;
+        if (activeFilter === 'US') ok = c === 'US';
+        else if (activeFilter === 'CA') ok = c === 'CA';
+        else if (activeFilter === 'STRICT') ok = u === 'critical' || u === 'strict';
+        else if (activeFilter === 'LIVE') ok = live;
+        if (ok && q) ok = hay.includes(q);
+        tr.hidden = !ok;
+        if (ok) shown += 1;
+      });
+      if (countEl) {
+        countEl.textContent = `Showing ${shown} of ${rows.length} jurisdictions — click any row to load it in the calculator above.`;
+      }
+    };
+
+    selectEl?.addEventListener('change', () => {
+      renderSelected(byId.get(selectEl.value), true);
+    });
+
+    dateEl?.addEventListener('change', updateCalculatedDates);
+    dateClearBtn?.addEventListener('click', () => {
+      if (dateEl) dateEl.value = '';
+      updateCalculatedDates();
+    });
+
+    filterBtns.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        activeFilter = btn.dataset.taldSolFilter || 'ALL';
+        filterBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+        applyTableFilter();
+      });
+    });
+
+    searchEl?.addEventListener('input', applyTableFilter);
+
+    solRoot.addEventListener('click', (e) => {
+      const pickBtn = e.target.closest('[data-tald-sol-pick]');
+      if (!pickBtn) return;
+      const item = byId.get(pickBtn.dataset.taldSolPick);
+      if (item) {
+        renderSelected(item, true);
+        solRoot.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+
+    // Hydrate from URL query (?state=TX or ?jurisdiction=ON) for direct link-magnet deep links
+    const params = new URLSearchParams(window.location.search);
+    const paramCode = (params.get('state') || params.get('jurisdiction') || '').trim().toUpperCase();
+    if (paramCode && byCode.has(paramCode)) {
+      renderSelected(byCode.get(paramCode), false);
+    }
+  }
 })();

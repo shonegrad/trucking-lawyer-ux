@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Tald\Directory\Blocks;
 
+use Tald\Directory\Render\DeadlineCalculatorRenderer;
 use Tald\Directory\Render\DirectoryRenderer;
 
 final class BlockRegistry
@@ -58,11 +59,19 @@ final class BlockRegistry
             'attributes'      => [],
         ]);
 
+        register_block_type('tald/deadline-calculator', [
+            'render_callback' => static fn(array $atts): string => DeadlineCalculatorRenderer::render($atts),
+            'attributes'      => [
+                'default_code' => ['type' => 'string', 'default' => 'TN'],
+            ],
+        ]);
+
         add_shortcode('tald_homepage', static fn($atts): string => DirectoryRenderer::renderHomepage(is_array($atts) ? $atts : []));
         add_shortcode('tald_city_directory', static fn($atts): string => DirectoryRenderer::renderCityDirectory(is_array($atts) ? $atts : []));
         add_shortcode('tald_state_hub', static fn($atts): string => DirectoryRenderer::renderStateHub(is_array($atts) ? $atts : []));
         add_shortcode('tald_locations_index', static fn($atts): string => DirectoryRenderer::renderLocationsIndex(is_array($atts) ? $atts : []));
         add_shortcode('tald_guides_index', static fn($atts): string => DirectoryRenderer::renderGuidesIndex(is_array($atts) ? $atts : []));
         add_shortcode('tald_for_law_firms', static fn($atts): string => DirectoryRenderer::renderForLawFirms(is_array($atts) ? $atts : []));
+        add_shortcode('tald_deadline_calculator', static fn($atts): string => DeadlineCalculatorRenderer::render(is_array($atts) ? $atts : []));
     }
 }
