@@ -386,6 +386,25 @@ body.admin-bar .tald-header {
   background: var(--tald-bg-subtle);
 }
 
+@media (max-width: 639px) {
+  .tald-header__actions .tald-btn--primary {
+    display: none;
+  }
+
+  .tald-brand {
+    min-width: 0;
+  }
+
+  .tald-brand__text {
+    min-width: 0;
+  }
+
+  .tald-brand__name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
+
 @media (min-width: 960px) {
   .tald-menu-toggle {
     display: none;
