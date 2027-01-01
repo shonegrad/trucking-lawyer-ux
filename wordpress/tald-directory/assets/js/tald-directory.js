@@ -1669,4 +1669,42 @@
     }
     updateLookup(false);
   }
+
+  /* ---------------------------------------------------------
+     v1.3.0 Verified Plaintiff Trucking Counsel Badge Builder
+     --------------------------------------------------------- */
+  const badgeBuilder = document.querySelector('[data-tald-badge-builder]');
+  if (badgeBuilder) {
+    const sel = badgeBuilder.querySelector('[data-tald-badge-select]');
+    const preview = badgeBuilder.querySelector('[data-tald-badge-preview]');
+    const codeEl = badgeBuilder.querySelector('[data-tald-badge-code]');
+    const copyBtn = badgeBuilder.querySelector('[data-tald-badge-copy]');
+
+    const buildSnippet = () => {
+      const opt = sel && sel.options[sel.selectedIndex];
+      const url = (opt && opt.value) || 'https://truckaccidentlawyersdir.com/';
+      const label = (opt && opt.dataset && opt.dataset.label) || 'US & Canada';
+      const html = `<a href="${escapeHtml(url)}" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:10px;background:#0F2937;color:#FFFFFF;text-decoration:none;font-family:system-ui,-apple-system,sans-serif;border:1px solid #1E4E5F;"><span style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:999px;background:#0E7490;font-weight:700;font-size:14px;">✓</span><span style="display:flex;flex-direction:column;line-height:1.25;"><strong style="font-size:13px;letter-spacing:0.01em;">Verified Plaintiff Trucking Counsel</strong><span style="font-size:11px;color:#CBD5E1;">Truck Accident Lawyers Directory · ${escapeHtml(label)} (2027)</span></span></a>`;
+      if (preview) preview.innerHTML = html;
+      if (codeEl) codeEl.value = html;
+    };
+
+    sel?.addEventListener('change', buildSnippet);
+    copyBtn?.addEventListener('click', async () => {
+      if (!codeEl || !codeEl.value) buildSnippet();
+      try {
+        await navigator.clipboard.writeText(codeEl.value);
+        const orig = copyBtn.textContent;
+        copyBtn.textContent = 'Copied Badge HTML ✓';
+        setTimeout(() => { copyBtn.textContent = orig; }, 2200);
+      } catch {
+        codeEl?.select();
+        const orig = copyBtn.textContent;
+        copyBtn.textContent = 'Press Cmd/Ctrl+C to copy';
+        setTimeout(() => { copyBtn.textContent = orig; }, 2200);
+      }
+    });
+
+    buildSnippet();
+  }
 })();

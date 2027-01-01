@@ -2950,7 +2950,173 @@ body.tald-body .tald-usdot__checklist li + li {
   body.tald-body .tald-review-grid,
   body.tald-body .tald-usdot__grid,
   body.tald-body .tald-usdot__portals,
-  body.tald-body .tald-usdot__checks {
+  body.tald-body .tald-usdot__checks,
+  body.tald-body .tald-specialty-grid {
     grid-template-columns: 1fr;
   }
+}
+
+/* v1.3.0 GEO Comparison Table, Vetting Proof, Communities & Verified Badge Builder */
+body.tald-body .tald-compare-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--tald-border-subtle);
+  border-radius: var(--tald-radius-lg);
+  background: var(--tald-bg-surface);
+  box-shadow: var(--tald-shadow-sm);
+}
+
+body.tald-body .tald-compare-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 680px;
+  font-size: 0.9rem;
+}
+
+body.tald-body .tald-compare-table th {
+  text-align: left;
+  padding: 12px 14px;
+  font-size: 0.78rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--tald-ink-secondary);
+  background: var(--tald-bg-subtle);
+  border-bottom: 1px solid var(--tald-border-subtle);
+}
+
+body.tald-body .tald-compare-table td {
+  padding: 12px 14px;
+  vertical-align: top;
+  border-bottom: 1px solid var(--tald-border-subtle);
+  color: var(--tald-ink-primary);
+}
+
+body.tald-body .tald-compare-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+body.tald-body .tald-compare-sub {
+  font-size: 0.82rem;
+  color: var(--tald-ink-secondary);
+}
+
+body.tald-body .tald-vetting-box {
+  margin-top: 20px;
+  padding: 18px 20px;
+  border-radius: var(--tald-radius-lg);
+  background: var(--tald-accent-soft);
+  border: 1px solid var(--tald-accent-border);
+}
+
+body.tald-body .tald-vetting-box h3 {
+  margin: 0 0 10px;
+  font-size: 1rem;
+  color: var(--tald-ink-primary);
+}
+
+body.tald-body .tald-vetting-box ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.9rem;
+  color: var(--tald-ink-secondary);
+  display: grid;
+  gap: 6px;
+}
+
+body.tald-body .tald-communities-box {
+  padding: 20px 22px;
+  border-radius: var(--tald-radius-lg);
+  background: var(--tald-bg-surface);
+  border: 1px solid var(--tald-border-subtle);
+}
+
+body.tald-body .tald-communities-box__title {
+  margin: 0 0 6px;
+  font-size: 1.15rem;
+  font-family: var(--tald-font-serif);
+  color: var(--tald-ink-primary);
+}
+
+body.tald-body .tald-communities-box__lead {
+  margin: 0 0 14px;
+  font-size: 0.92rem;
+  color: var(--tald-ink-secondary);
+}
+
+body.tald-body .tald-community-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+body.tald-body .tald-community-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 12px;
+  border-radius: var(--tald-radius-pill);
+  font-size: 0.84rem;
+  background: var(--tald-bg-subtle);
+  color: var(--tald-ink-primary);
+  border: 1px solid var(--tald-border-subtle);
+}
+
+body.tald-body .tald-community-pill--link {
+  text-decoration: none;
+  background: var(--tald-accent-soft);
+  border-color: var(--tald-accent-border);
+  color: var(--tald-accent);
+  font-weight: 600;
+}
+
+body.tald-body .tald-community-pill--link:hover {
+  background: var(--tald-accent);
+  color: #ffffff;
+}
+
+body.tald-body .tald-specialty-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+body.tald-body .tald-badge-builder {
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+  border-radius: var(--tald-radius-lg);
+  background: var(--tald-bg-surface);
+  border: 1px solid var(--tald-border-subtle);
+}
+
+body.tald-body .tald-badge-preview {
+  padding: 16px;
+  border-radius: var(--tald-radius-md);
+  background: var(--tald-bg-canvas);
+  border: 1px dashed var(--tald-border-strong);
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  align-items: flex-start;
+}
+
+body.tald-body .tald-badge-preview__kicker {
+  font-size: 0.74rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--tald-ink-muted);
+}
+
+body.tald-body .tald-badge-code {
+  width: 100%;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.8rem;
+  line-height: 1.45;
+  padding: 12px;
+  border-radius: var(--tald-radius-md);
+  border: 1px solid var(--tald-border-strong);
+  background: #f8fafc;
+  color: #0f172a;
 }

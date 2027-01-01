@@ -1,0 +1,90 @@
+{
+  "country": { "name": "United States", "slug": "united-states", "code": "US" },
+  "region": { "name": "Tennessee", "slug": "tennessee", "code": "TN" },
+  "city": {
+    "name": "Murfreesboro",
+    "slug": "murfreesboro",
+    "label": "Murfreesboro, TN",
+    "page_slug": "murfreesboro-truck-accident-lawyers",
+    "page_title": "Best Truck Accident Lawyers in Murfreesboro, TN",
+    "corridor": "I-24 / I-840 / US-231 Middle Tennessee Freight Ring",
+    "deadline_note": "Tennessee enforces a strict 1-year statute of limitations for personal injury claims (Tenn. Code Ann. § 28-3-104)—preserving I-24/I-840 ECM black-box data, ELD driver logs, and dashcam video immediately is critical."
+  },
+  "attorneys": [
+    {
+      "slug": "john-day-murfreesboro",
+      "name": "John A. Day",
+      "firm": "The Law Offices of John Day, P.C.",
+      "credentials": "J.D. · NBTA Certified Civil Trial Specialist · Past President, ACTL",
+      "years": 40,
+      "bar": "Tennessee Supreme Court|U.S. Supreme Court|U.S. Court of Appeals (6th & 11th Circuits)",
+      "highlights": "Past President of both the American College of Trial Lawyers (ACTL) and the National Board of Trial Advocacy (NBTA)|Author of Day on Torts with a dedicated Murfreesboro office handling catastrophic I-24 and I-840 tractor-trailer litigation",
+      "memberships": "Fellow & Past President, American College of Trial Lawyers (ACTL)|NBTA Certified Civil Trial Specialist|Tennessee Trial Lawyers Association (TTLA)",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "1639 Medical Center Pkwy, Murfreesboro, TN",
+      "hue": "#0F4C5C",
+      "bio": "John A. Day founded The Law Offices of John Day, P.C. and maintains a Murfreesboro office serving Rutherford County and Middle Tennessee. A Past President of both the American College of Trial Lawyers and the National Board of Trial Advocacy, he focuses exclusively on plaintiff catastrophic injury, commercial truck crash, product liability, and wrongful death litigation."
+    },
+    {
+      "slug": "robert-bragdon-murfreesboro",
+      "name": "Robert O. Bragdon",
+      "firm": "Bragdon & Bragdon, P.C.",
+      "credentials": "J.D., M.B.A. · Founding Trial Partner",
+      "years": 30,
+      "bar": "Tennessee Supreme Court|U.S. District Court, Middle District of Tennessee",
+      "highlights": "Engineering background (University of Tennessee) and U.S. Army veteran representing Rutherford County commercial truck and highway crash victims since 1995|Boutique Murfreesboro plaintiff personal injury practice with direct partner representation",
+      "memberships": "Tennessee Association for Justice|Tennessee Bar Association|Rutherford/Cannon County Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations", "Wrongful Death"],
+      "languages": "English",
+      "office_address": "752 S Church St, Murfreesboro, TN",
+      "hue": "#1E3A5F",
+      "bio": "Robert O. Bragdon is a founding partner of Bragdon & Bragdon, P.C. in Murfreesboro, Tennessee. Combining a University of Tennessee engineering degree with three decades of Tennessee trial practice, he represents injured motorists and families in commercial semi-truck, delivery vehicle, and serious highway collisions across Rutherford County."
+    },
+    {
+      "slug": "aaron-woodard-murfreesboro",
+      "name": "Aaron B. Woodard",
+      "firm": "Woodard Injury Law",
+      "credentials": "J.D. · Founding Plaintiff Attorney",
+      "years": 21,
+      "bar": "Tennessee Supreme Court (BPR #024807)|Middle Tennessee State & Federal Courts",
+      "highlights": "Licensed in Tennessee since 2005 focusing exclusively on plaintiff personal injury, commercial truck wrecks, and accident reconstruction|Hands-on trial preparation against commercial motor carriers and national insurance defense teams",
+      "memberships": "Tennessee Trial Lawyers Association|Tennessee Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations"],
+      "languages": "English",
+      "office_address": "Murfreesboro & Middle Tennessee",
+      "hue": "#2B4C3F",
+      "bio": "Aaron B. Woodard founded Woodard Injury Law and has practiced personal injury law in Tennessee since 2005. He represents injured individuals across Murfreesboro and Middle Tennessee in commercial tractor-trailer, delivery truck, and catastrophic auto injury claims on a contingency-fee basis."
+    },
+    {
+      "slug": "rocky-mcelhaney-murfreesboro",
+      "name": "Rocky McElhaney",
+      "firm": "Rocky McElhaney Law Firm",
+      "credentials": "J.D. · Founding Trial Attorney",
+      "years": 24,
+      "bar": "Tennessee Supreme Court|Middle Tennessee State & Federal Courts",
+      "highlights": "Dedicated plaintiff-only personal injury and commercial trucking trial firm with a physical Murfreesboro office on Old Fort Parkway|Litigates catastrophic I-24 tractor-trailer collisions, traumatic brain injury, and wrongful death claims",
+      "memberships": "Tennessee Trial Lawyers Association|American Association for Justice (AAJ)|Tennessee Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "Underride & Cargo Shift", "Wrongful Death"],
+      "languages": "English, Spanish",
+      "office_address": "2805 Old Fort Pkwy, Murfreesboro, TN",
+      "hue": "#334155",
+      "bio": "Rocky McElhaney is the founder of the Rocky McElhaney Law Firm, maintaining a Murfreesboro office on Old Fort Parkway serving Rutherford County crash victims. The firm exclusively represents injured plaintiffs in commercial semi-truck accidents, catastrophic brain and spinal injuries, and wrongful death litigation."
+    },
+    {
+      "slug": "heather-knott-murfreesboro",
+      "name": "Heather Knott",
+      "firm": "Pate & Knott",
+      "credentials": "J.D. · Managing Partner",
+      "years": 18,
+      "bar": "Tennessee Supreme Court|Rutherford County & Middle Tennessee Courts",
+      "highlights": "Managing partner of a long-established Murfreesboro square litigation firm representing Rutherford County injury victims|Handles semi-truck, commercial vehicle, and serious highway injury claims on contingency",
+      "memberships": "Tennessee Bar Association|Rutherford/Cannon County Bar Association",
+      "specialties": ["18-Wheeler & Highway Crashes", "FMCSA / ELD Violations"],
+      "languages": "English",
+      "office_address": "104 N Church St, Murfreesboro, TN",
+      "hue": "#5C3A21",
+      "bio": "Heather Knott is the managing partner of Pate & Knott on the historic square in Murfreesboro, Tennessee. She represents injured motorists and families across Rutherford County and Middle Tennessee in commercial truck collisions, catastrophic injury litigation, and civil trials."
+    }
+  ]
+}

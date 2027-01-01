@@ -33,6 +33,8 @@ final class SeoManager
         '_tald_seo_twitter_title'       => ['type' => 'string',  'yoast' => '_yoast_wpseo_twitter-title'],
         '_tald_seo_twitter_description' => ['type' => 'string',  'yoast' => '_yoast_wpseo_twitter-description'],
         '_tald_seo_twitter_image'       => ['type' => 'string',  'yoast' => '_yoast_wpseo_twitter-image'],
+        '_tald_seo_lang'                => ['type' => 'string',  'yoast' => ''],
+        '_tald_seo_hreflang_alt'        => ['type' => 'string',  'yoast' => ''],
     ];
 
     public static function isYoastActive(): bool
@@ -54,6 +56,7 @@ final class SeoManager
         // Document title, robots, canonical, OG/Twitter tags.
         add_filter('pre_get_document_title', [$this, 'filterDocumentTitle'], 99);
         add_filter('wp_robots', [$this, 'filterWpRobots'], 99);
+        add_filter('language_attributes', [$this, 'filterLanguageAttributes'], 99);
         remove_action('wp_head', 'rel_canonical');
         remove_action('wp_head', 'wp_shortlink_wp_head', 10);
         remove_action('wp_head', 'rsd_link');
@@ -271,6 +274,22 @@ final class SeoManager
         return self::resolveTitle();
     }
 
+    public function filterLanguageAttributes(string $output): string
+    {
+        if (!is_singular()) {
+            return $output;
+        }
+        $postId = get_queried_object_id();
+        $lang   = $postId > 0 ? self::getPostSeoValue($postId, '_tald_seo_lang') : '';
+        if ($lang !== '' && preg_match('/^[a-z]{2}(-[A-Z]{2})?$/', $lang)) {
+            if (preg_match('/lang="[^"]*"/', $output)) {
+                return (string) preg_replace('/lang="[^"]*"/', 'lang="' . esc_attr($lang) . '"', $output);
+            }
+            return trim($output . ' lang="' . esc_attr($lang) . '"');
+        }
+        return $output;
+    }
+
     /**
      * Integrates directly with WordPress core's wp_robots filter so only ONE robots meta tag prints.
      *
@@ -339,8 +358,30 @@ final class SeoManager
             echo '<link rel="canonical" href="' . esc_url($canonical) . "\" />\n";
         }
 
+        // Optional bidirectional hreflang alternates (format: "en-US|https://...,es-US|https://...")
+        $pageLang    = $postId > 0 ? self::getPostSeoValue($postId, '_tald_seo_lang') : '';
+        $hreflangRaw = $postId > 0 ? self::getPostSeoValue($postId, '_tald_seo_hreflang_alt') : '';
+        if ($hreflangRaw !== '' && $canonical !== '' && !$isNoindex) {
+            $selfLang = $pageLang !== '' ? $pageLang : 'en-US';
+            echo '<link rel="alternate" hreflang="' . esc_attr($selfLang) . '" href="' . esc_url($canonical) . "\" />\n";
+            $xDefault = $selfLang === 'en-US' ? $canonical : '';
+            foreach (explode(',', $hreflangRaw) as $pair) {
+                $parts = array_map('trim', explode('|', $pair, 2));
+                if (count($parts) === 2 && $parts[0] !== '' && $parts[1] !== '') {
+                    echo '<link rel="alternate" hreflang="' . esc_attr($parts[0]) . '" href="' . esc_url($parts[1]) . "\" />\n";
+                    if (strtolower($parts[0]) === 'en-us' && $xDefault === '') {
+                        $xDefault = $parts[1];
+                    }
+                }
+            }
+            if ($xDefault !== '') {
+                echo '<link rel="alternate" hreflang="x-default" href="' . esc_url($xDefault) . "\" />\n";
+            }
+        }
+
         // Open Graph
-        echo '<meta property="og:locale" content="' . esc_attr(get_locale()) . "\" />\n";
+        $ogLocale = $pageLang !== '' ? str_replace('-', '_', $pageLang) : get_locale();
+        echo '<meta property="og:locale" content="' . esc_attr($ogLocale) . "\" />\n";
         echo '<meta property="og:type" content="' . esc_attr($ogType) . "\" />\n";
         echo '<meta property="og:title" content="' . esc_attr($ogTitle) . "\" />\n";
         if ($ogDesc !== '') {

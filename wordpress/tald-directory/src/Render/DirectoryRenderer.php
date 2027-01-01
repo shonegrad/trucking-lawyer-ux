@@ -137,20 +137,42 @@ final class DirectoryRenderer
         $corridor   = sanitize_text_field((string) ($atts['corridor'] ?? 'I-40, I-65 & I-24 Freight Triangle'));
         $deadline   = sanitize_text_field((string) ($atts['deadline_note'] ?? 'Tennessee enforces a strict 1-year statute of limitations for personal injury claims—preserving ELD logs and black-box data early is critical.'));
         $title      = sanitize_text_field((string) ($atts['title'] ?? "Best Truck Accident Lawyers in {$cityLabel}"));
+        $lang       = strtolower(sanitize_text_field((string) ($atts['lang'] ?? 'en'))) === 'es' ? 'es' : 'en';
+        $altUrl     = esc_url_raw((string) ($atts['alt_url'] ?? ''));
 
         $attorneys = AttorneyPostType::queryAttorneys($citySlug);
         if (empty($attorneys)) {
             $attorneys = AttorneyPostType::queryAttorneys();
         }
+
+        // On Spanish pages, surface Spanish-speaking counsel first while keeping all verified local trial firms accessible.
+        if ($lang === 'es' && !empty($attorneys)) {
+            usort($attorneys, static function (array $a, array $b): int {
+                $aEs = in_array('spanish', array_map('strtolower', $a['languages']), true) ? 0 : 1;
+                $bEs = in_array('spanish', array_map('strtolower', $b['languages']), true) ? 0 : 1;
+                return $aEs <=> $bEs;
+            });
+        }
+
+        // Auto-detect Spanish pilot cross-link on Miami English page when published.
+        if ($lang === 'en' && $altUrl === '' && $citySlug === 'miami') {
+            $esPage = get_page_by_path('abogados-accidentes-camiones-miami', OBJECT, 'page');
+            if ($esPage instanceof \WP_Post && $esPage->post_status === 'publish') {
+                $altUrl = (string) get_permalink($esPage);
+            }
+        }
+
+        $isCanada     = !empty($attorneys[0]['country']) && strtoupper((string) $attorneys[0]['country']) === 'CA';
         $isAfterHours = IntakeController::isAfterHoursNow();
+        $truckNoun    = $isCanada ? 'commercial transport truck and semi-truck' : '18-wheeler and commercial truck';
 
         ob_start();
         ?>
-        <div class="tald-root" data-tald-context="city" data-tald-default-location="<?php echo esc_attr($cityLabel); ?>">
+        <div class="tald-root" data-tald-context="city" data-tald-lang="<?php echo esc_attr($lang); ?>" data-tald-default-location="<?php echo esc_attr($cityLabel); ?>">
             <section class="tald-hero tald-hero--compact" aria-labelledby="tald-city-heading">
                 <div class="tald-container">
                     <nav class="tald-breadcrumb" aria-label="Breadcrumb">
-                        <a href="<?php echo esc_url(home_url('/')); ?>">Directory Home</a>
+                        <a href="<?php echo esc_url(home_url('/')); ?>"><?php echo $lang === 'es' ? 'Inicio del Directorio' : 'Directory Home'; ?></a>
                         <span aria-hidden="true">/</span>
                         <span><?php echo esc_html($cityLabel); ?></span>
                     </nav>
@@ -164,18 +186,30 @@ final class DirectoryRenderer
                                 <?php echo esc_html($title); ?>
                             </h1>
                             <p class="tald-hero__subtitle">
-                                Compare <?php echo count($attorneys); ?> vetted commercial trucking trial lawyers serving <?php echo esc_html($cityLabel); ?>. Select a specific attorney or request a confidential 3-field case review below.
+                                <?php if ($lang === 'es') : ?>
+                                    Compare <?php echo count($attorneys); ?> abogados litigantes verificados exclusivamente para víctimas de accidentes con camiones comerciales en <?php echo esc_html($cityLabel); ?>. Seleccione un bufete o solicite una revisión gratuita y confidencial en 3 pasos.
+                                <?php else : ?>
+                                    Compare <?php echo count($attorneys); ?> vetted, plaintiff-only <?php echo esc_html($truckNoun); ?> trial lawyers serving <?php echo esc_html($cityLabel); ?>. Select a specific attorney or request a confidential 3-field case review below.
+                                <?php endif; ?>
                             </p>
                             <div class="tald-deadline-callout">
-                                <strong>Filing deadline notice:</strong> <?php echo esc_html($deadline); ?>
+                                <strong><?php echo $lang === 'es' ? 'Aviso de plazo legal:' : 'Filing deadline notice:'; ?></strong> <?php echo esc_html($deadline); ?>
                             </div>
                             <div class="tald-hero__cta-row">
                                 <button type="button" class="tald-btn tald-btn--primary" data-tald-open-intake data-tald-jurisdiction="<?php echo esc_attr($cityLabel); ?>">
-                                    Request Free <?php echo esc_html($cityLabel); ?> Case Review
+                                    <?php echo $lang === 'es'
+                                        ? 'Solicitar Revisión Gratuita en ' . esc_html($cityLabel)
+                                        : 'Request Free ' . esc_html($cityLabel) . ' Case Review'; ?>
                                 </button>
-                                <a href="<?php echo esc_url(home_url((string) Settings::get('reviews_url', '/truck-accident-lawyers-reviews/'))); ?>" class="tald-btn tald-btn--secondary">
-                                    Leave a Lawyer Review
-                                </a>
+                                <?php if ($altUrl !== '') : ?>
+                                    <a href="<?php echo esc_url($altUrl); ?>" class="tald-btn tald-btn--secondary" hreflang="<?php echo $lang === 'es' ? 'en-US' : 'es-US'; ?>">
+                                        <?php echo $lang === 'es' ? 'View in English →' : 'Ver en Español (Miami) →'; ?>
+                                    </a>
+                                <?php else : ?>
+                                    <a href="<?php echo esc_url(home_url((string) Settings::get('reviews_url', '/truck-accident-lawyers-reviews/'))); ?>" class="tald-btn tald-btn--secondary">
+                                        Leave a Lawyer Review
+                                    </a>
+                                <?php endif; ?>
                             </div>
                         </div>
                     </div>
@@ -187,14 +221,22 @@ final class DirectoryRenderer
                     <div class="tald-section-head">
                         <div>
                             <h2 id="tald-city-list-heading" class="tald-section-title">
-                                Verified <?php echo esc_html($cityLabel); ?> trucking counsel
+                                <?php echo $lang === 'es'
+                                    ? 'Abogados verificados de accidentes de camiones en ' . esc_html($cityLabel)
+                                    : 'Verified ' . esc_html($cityLabel) . ($isCanada ? ' transport truck counsel' : ' trucking counsel'); ?>
                             </h2>
                             <p class="tald-section-lead">
-                                <?php echo esc_html($isAfterHours ? '24/7 online case reviews are open—requests submitted overnight receive priority morning follow-up.' : 'Click Request Case Review on any card to carry your chosen firm straight into the 3-field intake modal.'); ?>
+                                <?php if ($lang === 'es') : ?>
+                                    Todos los bufetes listados representan únicamente a personas lesionadas y familias (cero firmas de defensa de aseguradoras) bajo honorarios de contingencia.
+                                <?php else : ?>
+                                    <?php echo esc_html($isAfterHours ? '24/7 online case reviews are open—requests submitted overnight receive priority morning follow-up.' : 'Click Request Case Review on any card to carry your chosen firm straight into the 3-field intake modal.'); ?>
+                                <?php endif; ?>
                             </p>
                         </div>
                         <span class="tald-count-label" data-tald-count>
-                            Showing <?php echo count($attorneys); ?> verified firms
+                            <?php echo $lang === 'es'
+                                ? 'Mostrando ' . count($attorneys) . ' bufetes verificados'
+                                : 'Showing ' . count($attorneys) . ' verified firms'; ?>
                         </span>
                     </div>
 
@@ -203,8 +245,264 @@ final class DirectoryRenderer
                 </div>
             </section>
 
+            <?php echo self::renderComparisonTable($attorneys, $cityLabel, $lang); ?>
+            <?php echo self::renderNearbyCommunities($citySlug, $cityLabel, $corridor, $lang); ?>
             <?php echo self::renderEvidenceSection(); ?>
-            <?php echo self::renderFaqSection(); ?>
+            <?php echo self::renderFaqSection($lang === 'es' ? Locations::spanishFaqs() : null, $lang); ?>
+            <?php echo self::renderGuidesStrip($isCanada ? 'canada' : 'us'); ?>
+            <?php echo self::renderDisclosureSection(); ?>
+        </div>
+        <?php
+        return (string) ob_get_clean();
+    }
+
+    /**
+     * Scannable GEO / AI-Search comparison table + TALD vetting methodology box.
+     */
+    private static function renderComparisonTable(array $attorneys, string $scopeLabel, string $lang = 'en'): string
+    {
+        if (empty($attorneys)) {
+            return '';
+        }
+        $rows = array_slice($attorneys, 0, 15);
+        ob_start();
+        ?>
+        <section class="tald-section tald-section--surface" aria-labelledby="tald-compare-heading">
+            <div class="tald-container">
+                <div class="tald-section-head">
+                    <div>
+                        <h2 id="tald-compare-heading" class="tald-section-title">
+                            <?php echo $lang === 'es'
+                                ? 'Comparativa rápida de abogados en ' . esc_html($scopeLabel)
+                                : 'At-a-glance comparison: ' . esc_html($scopeLabel) . ' truck accident lawyers'; ?>
+                        </h2>
+                        <p class="tald-section-lead">
+                            <?php echo $lang === 'es'
+                                ? 'Compare credenciales verificadas, enfoque en litigio de camiones, idiomas y honorarios de contingencia lado a lado.'
+                                : 'Compare verified trial credentials, commercial truck focus areas, languages, and contingency fee structure side by side.'; ?>
+                        </p>
+                    </div>
+                </div>
+
+                <div class="tald-compare-wrap" role="region" aria-label="Verified counsel comparison table" tabindex="0">
+                    <table class="tald-compare-table">
+                        <thead>
+                            <tr>
+                                <th scope="col"><?php echo $lang === 'es' ? 'Abogado y Bufete' : 'Lead Counsel &amp; Firm'; ?></th>
+                                <th scope="col"><?php echo $lang === 'es' ? 'Credenciales / Certificación' : 'Credentials &amp; Honors'; ?></th>
+                                <th scope="col"><?php echo $lang === 'es' ? 'Enfoque en Camiones' : 'Truck Litigation Focus'; ?></th>
+                                <th scope="col"><?php echo $lang === 'es' ? 'Experiencia e Idiomas' : 'Experience &amp; Languages'; ?></th>
+                                <th scope="col"><?php echo $lang === 'es' ? 'Honorarios' : 'Fee Model'; ?></th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <?php foreach ($rows as $a) :
+                                $credText = $a['credentials'] !== '' ? $a['credentials'] : (!empty($a['memberships']) ? $a['memberships'][0] : 'Licensed Plaintiff Trial Counsel');
+                                $specText = !empty($a['specialties']) ? implode(', ', array_slice($a['specialties'], 0, 3)) : 'Commercial Truck & Highway Crashes';
+                                $expParts = [];
+                                if ($a['yearsExperience'] > 0) {
+                                    $expParts[] = $a['yearsExperience'] . '+ ' . ($lang === 'es' ? 'años' : 'yrs');
+                                }
+                                if (!empty($a['languages'])) {
+                                    $expParts[] = implode(', ', $a['languages']);
+                                }
+                                ?>
+                                <tr>
+                                    <td>
+                                        <strong><?php echo esc_html($a['name']); ?></strong><br>
+                                        <span class="tald-compare-sub"><?php echo esc_html($a['firm']); ?></span>
+                                    </td>
+                                    <td><?php echo esc_html($credText); ?></td>
+                                    <td><?php echo esc_html($specText); ?></td>
+                                    <td><?php echo esc_html(implode(' · ', $expParts) ?: 'English'); ?></td>
+                                    <td><?php echo $lang === 'es' ? 'Contingencia (sin pago inicial)' : 'Contingency (no upfront fee)'; ?></td>
+                                </tr>
+                            <?php endforeach; ?>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="tald-vetting-box">
+                    <h3><?php echo $lang === 'es' ? 'Cómo TALD verifica a cada bufete (Metodología)' : 'How TALD vets plaintiff trucking counsel'; ?></h3>
+                    <ul>
+                        <?php if ($lang === 'es') : ?>
+                            <li><strong>100% representación de víctimas:</strong> Excluimos firmas que defienden a empresas de transporte o aseguradoras comerciales.</li>
+                            <li><strong>Licencia activa verificada:</strong> Cada abogado es verificado en el colegio de abogados estatal y por su trayectoria real en litigios de camiones.</li>
+                            <li><strong>Sin calificaciones inventadas ni ventas ocultas:</strong> No fabricamos estrellas ni vendemos reseñas; las ubicaciones patrocinadas se etiquetan claramente.</li>
+                        <?php else : ?>
+                            <li><strong>100% plaintiff-only trial focus:</strong> Trucking defense and insurance defense firms are strictly excluded from every corridor directory.</li>
+                            <li><strong>Active bar &amp; credential verification:</strong> Every attorney is verified against state or provincial bar directories, NBTA/state board certifications, and active litigation records.</li>
+                            <li><strong>Zero fabricated ratings or pay-to-rank deception:</strong> We never invent star scores; any flat-rate sponsored corridor placement is explicitly labeled as Featured.</li>
+                        <?php endif; ?>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <?php
+        return (string) ob_get_clean();
+    }
+
+    /**
+     * Nearby suburbs, satellite towns, and linked sibling directories for long-tail corridor SEO.
+     */
+    private static function renderNearbyCommunities(string $citySlug, string $cityLabel, string $corridor, string $lang = 'en'): string
+    {
+        $communities = Locations::nearbyCommunities($citySlug);
+        if (empty($communities)) {
+            return '';
+        }
+
+        // Cross-link any community that has its own live city page (e.g. Murfreesboro from Nashville).
+        $liveByCity = [];
+        foreach (Locations::liveCityDirectories() as $loc) {
+            $liveByCity[strtolower((string) $loc['city'])] = (string) $loc['url'];
+        }
+
+        ob_start();
+        ?>
+        <section class="tald-section tald-section--tight-top" aria-labelledby="tald-communities-heading">
+            <div class="tald-container">
+                <div class="tald-communities-box">
+                    <h2 id="tald-communities-heading" class="tald-communities-box__title">
+                        <?php echo $lang === 'es'
+                            ? 'Corredores y comunidades cercanas atendidas desde ' . esc_html($cityLabel)
+                            : 'Surrounding corridors &amp; communities served near ' . esc_html($cityLabel); ?>
+                    </h2>
+                    <p class="tald-communities-box__lead">
+                        <?php echo $lang === 'es'
+                            ? 'Los abogados litigantes verificados en esta lista atienden choques de camiones comerciales en ' . esc_html($corridor) . ' y en las siguientes áreas cercanas:'
+                            : 'Verified plaintiff trucking counsel listed on this page handle semi-truck, delivery van, and commercial transport crashes across ' . esc_html($corridor) . ' and surrounding communities:'; ?>
+                    </p>
+                    <ul class="tald-community-list">
+                        <?php foreach ($communities as $comm) :
+                            $cKey = strtolower($comm);
+                            $cUrl = $liveByCity[$cKey] ?? '';
+                            ?>
+                            <li>
+                                <?php if ($cUrl !== '' && sanitize_title($comm) !== $citySlug) : ?>
+                                    <a class="tald-community-pill tald-community-pill--link" href="<?php echo esc_url($cUrl); ?>">
+                                        <?php echo esc_html($comm); ?> Directory →
+                                    </a>
+                                <?php else : ?>
+                                    <span class="tald-community-pill"><?php echo esc_html($comm); ?></span>
+                                <?php endif; ?>
+                            </li>
+                        <?php endforeach; ?>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <?php
+        return (string) ob_get_clean();
+    }
+
+    /**
+     * National commercial vehicle / crash-type specialty hub (Delivery/Amazon, Truck Defects, Tanker/Concrete, Rollover/Jackknife).
+     */
+    public static function renderSpecialtyHub(array $atts = []): string
+    {
+        $hubKey = sanitize_title((string) ($atts['hub'] ?? 'delivery-trucks'));
+        $hubs   = Locations::specialtyHubs();
+        $hub    = $hubs[$hubKey] ?? reset($hubs);
+        $title  = sanitize_text_field((string) (($atts['title'] ?? '') !== '' ? $atts['title'] : $hub['title']));
+
+        $allAttorneys = AttorneyPostType::queryAttorneys();
+        $keywords     = (array) ($hub['keywords'] ?? []);
+
+        // Score & prioritize attorneys whose specialties/highlights align with this crash type.
+        usort($allAttorneys, static function (array $a, array $b) use ($keywords): int {
+            $score = static function (array $att) use ($keywords): int {
+                $hay = strtolower(implode(' ', array_merge($att['specialties'], $att['highlights'], [$att['credentials']])));
+                $s   = 0;
+                foreach ($keywords as $idx => $kw) {
+                    if (str_contains($hay, strtolower($kw))) {
+                        $s += max(1, 10 - $idx);
+                    }
+                }
+                return $s;
+            };
+            return $score($b) <=> $score($a);
+        });
+
+        $displayAttorneys = array_slice($allAttorneys, 0, 24);
+
+        ob_start();
+        ?>
+        <div class="tald-root" data-tald-context="specialty" data-tald-default-location="United States &amp; Canada">
+            <section class="tald-hero tald-hero--compact" aria-labelledby="tald-specialty-heading">
+                <div class="tald-container">
+                    <nav class="tald-breadcrumb" aria-label="Breadcrumb">
+                        <a href="<?php echo esc_url(home_url('/')); ?>">Directory Home</a>
+                        <span aria-hidden="true">/</span>
+                        <a href="<?php echo esc_url(home_url('/locations/')); ?>">Specialties &amp; Corridors</a>
+                        <span aria-hidden="true">/</span>
+                        <span><?php echo esc_html($title); ?></span>
+                    </nav>
+
+                    <div class="tald-hero__eyebrow"><?php echo esc_html((string) $hub['eyebrow']); ?></div>
+                    <h1 id="tald-specialty-heading" class="tald-hero__title"><?php echo esc_html($title); ?></h1>
+                    <p class="tald-hero__subtitle"><?php echo esc_html((string) $hub['subtitle']); ?></p>
+                    <div class="tald-deadline-callout">
+                        <strong>Evidence preservation alert:</strong> <?php echo esc_html((string) $hub['deadline_note']); ?>
+                    </div>
+                    <div class="tald-hero__cta-row">
+                        <button type="button" class="tald-btn tald-btn--primary" data-tald-open-intake>
+                            Request Free Case Review
+                        </button>
+                        <a href="#directory" class="tald-btn tald-btn--secondary">
+                            Compare Verified Counsel
+                        </a>
+                    </div>
+                </div>
+            </section>
+
+            <section class="tald-section tald-section--surface" aria-labelledby="tald-spec-liability-heading">
+                <div class="tald-container">
+                    <div class="tald-specialty-grid">
+                        <div class="tald-guide-card">
+                            <h2 id="tald-spec-liability-heading" style="margin-top:0;font-size:1.25rem;">Who can be held liable</h2>
+                            <ul class="tald-evidence-bullets">
+                                <?php foreach ((array) $hub['liable_parties'] as $li) : ?>
+                                    <li><?php echo wp_kses($li, ['strong' => []]); ?></li>
+                                <?php endforeach; ?>
+                            </ul>
+                        </div>
+                        <div class="tald-guide-card">
+                            <h2 style="margin-top:0;font-size:1.25rem;">Critical evidence counsel preserves first</h2>
+                            <ul class="tald-evidence-bullets">
+                                <?php foreach ((array) $hub['evidence_bullets'] as $eb) : ?>
+                                    <li><?php echo wp_kses($eb, ['strong' => []]); ?></li>
+                                <?php endforeach; ?>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="directory" class="tald-section" aria-labelledby="tald-spec-list-heading">
+                <div class="tald-container">
+                    <div class="tald-section-head">
+                        <div>
+                            <h2 id="tald-spec-list-heading" class="tald-section-title" data-tald-directory-heading>
+                                Vetted plaintiff trucking trial lawyers by corridor
+                            </h2>
+                            <p class="tald-section-lead">
+                                Filter by city or crash specialty below, or browse all <?php echo count(Locations::liveCityDirectories()); ?> local freight corridors on our <a href="<?php echo esc_url(home_url('/locations/')); ?>">All Locations index</a>.
+                            </p>
+                        </div>
+                        <span class="tald-count-label" data-tald-count>
+                            Showing <?php echo count($displayAttorneys); ?> featured trial firms
+                        </span>
+                    </div>
+
+                    <?php echo self::renderFilterBar($displayAttorneys, true); ?>
+                    <?php echo self::renderAttorneyGrid($displayAttorneys); ?>
+                </div>
+            </section>
+
+            <?php echo self::renderComparisonTable(array_slice($displayAttorneys, 0, 10), $title); ?>
+            <?php echo self::renderFaqSection((array) $hub['faqs']); ?>
+            <?php echo self::renderGuidesStrip(); ?>
             <?php echo self::renderDisclosureSection(); ?>
         </div>
         <?php
@@ -396,6 +694,7 @@ final class DirectoryRenderer
 
             <?php echo self::renderEvidenceSection(); ?>
             <?php echo self::renderFaqSection(); ?>
+            <?php echo self::renderGuidesStrip($stateSlug === 'canada' ? 'canada' : 'us'); ?>
             <?php echo self::renderDisclosureSection(); ?>
         </div>
         <?php
@@ -681,9 +980,9 @@ final class DirectoryRenderer
         return (string) ob_get_clean();
     }
 
-    private static function renderFaqSection(): string
+    private static function renderFaqSection(?array $customFaqs = null, string $lang = 'en'): string
     {
-        $faqs = Locations::faqs();
+        $faqs = ($customFaqs !== null && !empty($customFaqs)) ? $customFaqs : Locations::faqs();
         ob_start();
         ?>
         <section id="faq" class="tald-section" aria-labelledby="tald-faq-heading">
@@ -691,14 +990,16 @@ final class DirectoryRenderer
                 <div class="tald-faq-header">
                     <div>
                         <h2 id="tald-faq-heading" class="tald-section-title">
-                            Common questions after a commercial truck crash
+                            <?php echo $lang === 'es' ? 'Preguntas frecuentes tras un accidente de camión' : 'Common questions after a commercial truck crash'; ?>
                         </h2>
                         <p class="tald-section-lead">
-                            Plain-language answers covering FMCSA rules, filing deadlines, contingency fees, and evidence preservation.
+                            <?php echo $lang === 'es'
+                                ? 'Respuestas claras sobre reglas federales FMCSA, plazos legales, honorarios de contingencia y preservación de evidencia.'
+                                : 'Plain-language answers covering FMCSA rules, filing deadlines, contingency fees, and evidence preservation.'; ?>
                         </p>
                     </div>
                     <button type="button" class="tald-btn tald-btn--secondary tald-btn--sm" data-tald-faq-toggle aria-expanded="false">
-                        Expand all
+                        <?php echo $lang === 'es' ? 'Expandir todo' : 'Expand all'; ?>
                     </button>
                 </div>
 
@@ -726,15 +1027,38 @@ final class DirectoryRenderer
         return (string) ob_get_clean();
     }
 
-    private static function renderGuidesStrip(): string
+    private static function renderGuidesStrip(string $regionHint = 'us'): string
     {
-        $posts = get_posts([
-            'post_type'      => 'post',
-            'post_status'    => 'publish',
-            'posts_per_page' => 3,
-            'orderby'        => 'date',
-            'order'          => 'DESC',
-        ]);
+        $prioritySlugs = $regionHint === 'canada'
+            ? [
+                'us-canada-cross-border-truck-accident-guide',
+                'truck-accident-statute-of-limitations-by-state',
+                'fmcsa-usdot-carrier-safety-lookup-guide',
+            ]
+            : [
+                'fmcsa-usdot-carrier-safety-lookup-guide',
+                'truck-accident-statute-of-limitations-by-state',
+                'truck-accident-black-box-eld-evidence-preservation',
+            ];
+
+        $posts = [];
+        foreach ($prioritySlugs as $slug) {
+            $found = get_page_by_path($slug, OBJECT, 'post');
+            if ($found instanceof \WP_Post && $found->post_status === 'publish') {
+                $posts[] = $found;
+            }
+        }
+        if (count($posts) < 3) {
+            $fallback = get_posts([
+                'post_type'      => 'post',
+                'post_status'    => 'publish',
+                'posts_per_page' => 3,
+                'orderby'        => 'date',
+                'order'          => 'DESC',
+                'exclude'        => array_map(static fn(\WP_Post $p): int => $p->ID, $posts),
+            ]);
+            $posts = array_slice(array_merge($posts, $fallback), 0, 3);
+        }
         if (empty($posts)) {
             return '';
         }
@@ -904,6 +1228,41 @@ final class DirectoryRenderer
                                     <h3><?php echo esc_html((string) $loc['label']); ?></h3>
                                     <p><?php echo esc_html((string) $loc['corridor']); ?><?php echo $count > 0 ? ' · ' . (int) $count . ' verified firms' : ''; ?></p>
                                     <span class="tald-guide-card__more">View <?php echo esc_html((string) $loc['city']); ?> counsel →</span>
+                                </a>
+                            <?php endforeach; ?>
+                        </div>
+                    </div>
+                </section>
+            <?php endif; ?>
+
+            <?php
+            $liveSpecialtyPages = [];
+            foreach (Locations::specialtyHubs() as $sKey => $sDef) {
+                $spPage = get_page_by_path((string) $sDef['slug'], OBJECT, 'page');
+                if ($spPage instanceof \WP_Post && $spPage->post_status === 'publish') {
+                    $liveSpecialtyPages[] = [
+                        'title'   => (string) $sDef['title'],
+                        'eyebrow' => (string) $sDef['eyebrow'],
+                        'url'     => get_permalink($spPage),
+                    ];
+                }
+            }
+            if (!empty($liveSpecialtyPages)) :
+                ?>
+                <section class="tald-section" aria-labelledby="tald-specialty-hubs-heading">
+                    <div class="tald-container">
+                        <div class="tald-section-head">
+                            <div>
+                                <h2 id="tald-specialty-hubs-heading" class="tald-section-title">Commercial vehicle &amp; crash-type directories</h2>
+                                <p class="tald-section-lead">Browse plaintiff trial counsel by commercial fleet type, mechanical failure, or crash pattern.</p>
+                            </div>
+                        </div>
+                        <div class="tald-guides-grid">
+                            <?php foreach ($liveSpecialtyPages as $sp) : ?>
+                                <a href="<?php echo esc_url($sp['url']); ?>" class="tald-guide-card">
+                                    <h3><?php echo esc_html($sp['title']); ?></h3>
+                                    <p><?php echo esc_html($sp['eyebrow']); ?></p>
+                                    <span class="tald-guide-card__more">Open specialty directory →</span>
                                 </a>
                             <?php endforeach; ?>
                         </div>
@@ -1102,6 +1461,55 @@ final class DirectoryRenderer
                             </button>
                         </div>
                     </form>
+                </div>
+            </section>
+
+            <section id="verified-badge" class="tald-section tald-section--surface" aria-labelledby="tald-badge-heading">
+                <div class="tald-container" style="max-width:860px;">
+                    <div class="tald-section-head">
+                        <div>
+                            <h2 id="tald-badge-heading" class="tald-section-title">Embed your free “Verified Plaintiff Trucking Counsel” badge</h2>
+                            <p class="tald-section-lead">Listed plaintiff firms may display this lightweight, zero-script HTML badge on their Truck Accidents practice page or footer—100% free and optional.</p>
+                        </div>
+                    </div>
+                    <?php
+                    $badgeCities = Locations::liveCityDirectories();
+                    usort($badgeCities, static fn(array $a, array $b): int => strcmp((string) $a['label'], (string) $b['label']));
+                    $firstCity = $badgeCities[0] ?? ['label' => 'Nashville, TN', 'url' => home_url('/nashville-truck-accident-lawyers/')];
+                    ?>
+                    <div class="tald-badge-builder" data-tald-badge-builder>
+                        <div class="tald-field">
+                            <label for="tald-badge-corridor">Select your verified corridor directory</label>
+                            <select id="tald-badge-corridor" class="tald-filter-select" data-tald-badge-select style="width:100%;max-width:420px;">
+                                <?php foreach ($badgeCities as $bc) : ?>
+                                    <option value="<?php echo esc_url((string) $bc['url']); ?>" data-label="<?php echo esc_attr((string) $bc['label']); ?>">
+                                        <?php echo esc_html((string) $bc['label']); ?>
+                                    </option>
+                                <?php endforeach; ?>
+                            </select>
+                        </div>
+
+                        <div class="tald-badge-preview">
+                            <span class="tald-badge-preview__kicker">Live Preview</span>
+                            <div data-tald-badge-preview>
+                                <a href="<?php echo esc_url((string) $firstCity['url']); ?>" target="_blank" rel="noopener" style="display:inline-flex;align-items:center;gap:10px;padding:10px 16px;border-radius:10px;background:#0F2937;color:#FFFFFF;text-decoration:none;font-family:system-ui,-apple-system,sans-serif;border:1px solid #1E4E5F;">
+                                    <span style="display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:999px;background:#0E7490;font-weight:700;font-size:14px;">✓</span>
+                                    <span style="display:flex;flex-direction:column;line-height:1.25;">
+                                        <strong style="font-size:13px;letter-spacing:0.01em;">Verified Plaintiff Trucking Counsel</strong>
+                                        <span style="font-size:11px;color:#CBD5E1;">Truck Accident Lawyers Directory · <?php echo esc_html((string) $firstCity['label']); ?> (2027)</span>
+                                    </span>
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="tald-field">
+                            <label for="tald-badge-code">Copy-paste HTML snippet (zero external scripts)</label>
+                            <textarea id="tald-badge-code" class="tald-badge-code" rows="6" readonly data-tald-badge-code></textarea>
+                        </div>
+                        <div>
+                            <button type="button" class="tald-btn tald-btn--primary tald-btn--sm" data-tald-badge-copy>Copy Badge HTML</button>
+                        </div>
+                    </div>
                 </div>
             </section>
 

@@ -93,8 +93,10 @@ final class SchemaManager
             ],
         ];
 
-        // Inspect TALD block context (city directory vs. state hub) if applicable.
+        // Inspect TALD block context (city directory, state hub, or specialty hub) if applicable.
         $dirContext = $postId > 0 ? $this->extractDirectoryContext($postId) : null;
+        $pageLang   = $postId > 0 ? SeoManager::getPostSeoValue($postId, '_tald_seo_lang') : '';
+        $inLang     = $pageLang !== '' ? $pageLang : (($dirContext['lang'] ?? '') === 'es' ? 'es-US' : (get_bloginfo('language') ?: 'en-US'));
 
         // 3. WebPage / CollectionPage
         $webPage = [
@@ -106,7 +108,7 @@ final class SchemaManager
             'isPartOf'    => ['@id' => $websiteId],
             'about'       => ['@id' => $orgId],
             'breadcrumb'  => ['@id' => $crumbId],
-            'inLanguage'  => get_bloginfo('language') ?: 'en-US',
+            'inLanguage'  => $inLang,
         ];
         if ($ogImage !== '') {
             $webPage['primaryImageOfPage'] = [
@@ -156,17 +158,39 @@ final class SchemaManager
             $graph[] = $article;
         }
 
-        // 6. ItemList of verified attorneys on City Directories & State Hubs
+        // 6. ItemList of verified attorneys on City Directories, State Hubs & Specialty Hubs
         if ($dirContext !== null && !empty($dirContext['slug'])) {
-            $attorneys = AttorneyPostType::queryAttorneys($dirContext['slug']);
+            $attorneys = ($dirContext['type'] ?? '') === 'specialty'
+                ? array_slice(AttorneyPostType::queryAttorneys(), 0, 20)
+                : AttorneyPostType::queryAttorneys($dirContext['slug']);
+            $nearby = ($dirContext['type'] ?? '') === 'city'
+                ? Locations::nearbyCommunities($dirContext['slug'])
+                : [];
             if (!empty($attorneys)) {
                 $listItems = [];
                 foreach (array_values($attorneys) as $idx => $a) {
+                    $primaryArea = trim($a['city'] . ', ' . $a['region'], ', ');
+                    $areas       = array_values(array_unique(array_filter(array_merge([$primaryArea], array_slice($nearby, 0, 8)))));
+                    $knowsAbout  = array_values(array_unique(array_merge(
+                        ['Commercial Truck Accidents', 'FMCSA Safety Regulations', 'ECM Black-Box & ELD Preservation'],
+                        $a['specialties']
+                    )));
+                    $descParts = array_filter([
+                        $a['credentials'] !== '' ? $a['credentials'] : '',
+                        !empty($a['highlights']) ? $a['highlights'][0] : '',
+                    ]);
+
                     $service = [
-                        '@type'      => 'LegalService',
-                        'name'       => trim($a['name'] . ($a['firm'] !== '' ? ' — ' . $a['firm'] : '')),
-                        'areaServed' => trim($a['city'] . ', ' . $a['region'], ', '),
+                        '@type'             => 'LegalService',
+                        'name'              => trim($a['name'] . ($a['firm'] !== '' ? ' — ' . $a['firm'] : '')),
+                        'areaServed'        => count($areas) > 1 ? $areas : $primaryArea,
+                        'knowsAbout'        => $knowsAbout,
+                        'availableLanguage' => !empty($a['languages']) ? $a['languages'] : ['English'],
+                        'priceRange'        => 'Contingency fee (no upfront fee)',
                     ];
+                    if (!empty($descParts)) {
+                        $service['description'] = implode(' — ', $descParts);
+                    }
                     if ($a['officeAddress'] !== '') {
                         $service['address'] = $a['officeAddress'];
                     }
@@ -196,7 +220,7 @@ final class SchemaManager
 
         // 7. FAQPage on TALD directory pages
         if ($isTald) {
-            $faq        = $this->buildFaqEntity();
+            $faq        = $this->buildFaqEntity($dirContext);
             $faq['@id'] = $pageUrl . '#faq';
             $graph[]    = $faq;
         }
@@ -210,11 +234,20 @@ final class SchemaManager
     }
 
     /**
+     * @param array<string, string>|null $dirContext
      * @return array<string, mixed>
      */
-    private function buildFaqEntity(): array
+    private function buildFaqEntity(?array $dirContext = null): array
     {
-        $faqs     = Locations::faqs();
+        if (($dirContext['lang'] ?? '') === 'es') {
+            $faqs = Locations::spanishFaqs();
+        } elseif (($dirContext['type'] ?? '') === 'specialty') {
+            $hubs = Locations::specialtyHubs();
+            $hub  = $hubs[$dirContext['slug'] ?? ''] ?? null;
+            $faqs = is_array($hub) && !empty($hub['faqs']) ? $hub['faqs'] : Locations::faqs();
+        } else {
+            $faqs = Locations::faqs();
+        }
         $entities = [];
         foreach ($faqs as $faq) {
             $answer     = $faq['summary'] . ' ' . implode(' ', $faq['bullets']);
@@ -261,8 +294,8 @@ final class SchemaManager
                 $items[] = [
                     '@type'    => 'ListItem',
                     'position' => $pos++,
-                    'name'     => 'Crash Guides',
-                    'item'     => home_url('/what-to-do-after-a-truck-accident-a-step-by-step-guide/'),
+                    'name'     => 'Truck Accident Guides',
+                    'item'     => home_url('/truck-accident-guides/'),
                 ];
             }
 
@@ -296,15 +329,27 @@ final class SchemaManager
         foreach ($blocks as $b) {
             $name = (string) ($b['blockName'] ?? '');
             $attrs = is_array($b['attrs'] ?? null) ? $b['attrs'] : [];
+            if ($name === 'tald/specialty-hub' && !empty($attrs['hub'])) {
+                $hubKey = sanitize_title((string) $attrs['hub']);
+                $hubs   = Locations::specialtyHubs();
+                return [
+                    'type'  => 'specialty',
+                    'slug'  => $hubKey,
+                    'label' => sanitize_text_field((string) ($attrs['title'] ?? ($hubs[$hubKey]['title'] ?? $hubKey))),
+                    'lang'  => 'en',
+                ];
+            }
             if ($name === 'tald/state-hub' && !empty($attrs['state'])) {
                 return [
                     'type'  => 'state',
                     'slug'  => sanitize_title((string) $attrs['state']),
                     'label' => sanitize_text_field((string) ($attrs['state_label'] ?? $attrs['state'])),
+                    'lang'  => 'en',
                 ];
             }
             if ($name === 'tald/city-directory' && !empty($attrs['city'])) {
                 $citySlug  = sanitize_title((string) $attrs['city']);
+                $lang      = strtolower(sanitize_text_field((string) ($attrs['lang'] ?? 'en')));
                 $parentUrl = '';
                 $parentLbl = '';
 
@@ -317,9 +362,11 @@ final class SchemaManager
                     'GA' => ['Georgia', 'georgia-truck-accident-lawyers'],
                     'PA' => ['Pennsylvania', 'pennsylvania-truck-accident-lawyers'],
                     'OH' => ['Ohio', 'ohio-truck-accident-lawyers'],
+                    'NY' => ['New York State', 'new-york-state-truck-accident-lawyers'],
+                    'MO' => ['Missouri', 'missouri-truck-accident-lawyers'],
                 ];
                 foreach (Locations::all() as $loc) {
-                    if ($loc['pageSlug'] === $post->post_name) {
+                    if ($loc['pageSlug'] === $post->post_name || sanitize_title((string) $loc['city']) === $citySlug) {
                         if ($loc['country'] === 'CA') {
                             $hubPage = get_page_by_path('canada-truck-accident-lawyers', OBJECT, 'page');
                             if ($hubPage instanceof \WP_Post && $hubPage->post_status === 'publish') {
@@ -342,6 +389,7 @@ final class SchemaManager
                     'type'             => 'city',
                     'slug'             => $citySlug,
                     'label'            => sanitize_text_field((string) ($attrs['city_label'] ?? $attrs['city'])),
+                    'lang'             => $lang === 'es' ? 'es' : 'en',
                     'parent_hub_url'   => $parentUrl,
                     'parent_hub_label' => $parentLbl,
                 ];

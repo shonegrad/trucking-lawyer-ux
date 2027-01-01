@@ -44,6 +44,7 @@ final class TemplateLoader
                 str_contains($content, '<!-- wp:tald/') ||
                 str_contains($content, '[tald_homepage') ||
                 str_contains($content, '[tald_city_directory') ||
+                str_contains($content, '[tald_specialty_hub') ||
                 str_contains($content, '[tald_state_hub') ||
                 str_contains($content, '[tald_locations_index') ||
                 str_contains($content, '[tald_guides_index') ||

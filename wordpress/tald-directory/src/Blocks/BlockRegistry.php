@@ -31,6 +31,16 @@ final class BlockRegistry
                 'corridor'      => ['type' => 'string', 'default' => 'I-40, I-65 & I-24 Freight Triangle'],
                 'deadline_note' => ['type' => 'string', 'default' => 'Tennessee enforces a strict 1-year statute of limitations for personal injury claims—preserving ELD logs and black-box data early is critical.'],
                 'title'         => ['type' => 'string', 'default' => 'Best Truck Accident Lawyers in Nashville, TN'],
+                'lang'          => ['type' => 'string', 'default' => 'en'],
+                'alt_url'       => ['type' => 'string', 'default' => ''],
+            ],
+        ]);
+
+        register_block_type('tald/specialty-hub', [
+            'render_callback' => static fn(array $atts): string => DirectoryRenderer::renderSpecialtyHub($atts),
+            'attributes'      => [
+                'hub'   => ['type' => 'string', 'default' => 'delivery-trucks'],
+                'title' => ['type' => 'string', 'default' => ''],
             ],
         ]);
 
@@ -80,6 +90,7 @@ final class BlockRegistry
 
         add_shortcode('tald_homepage', static fn($atts): string => DirectoryRenderer::renderHomepage(is_array($atts) ? $atts : []));
         add_shortcode('tald_city_directory', static fn($atts): string => DirectoryRenderer::renderCityDirectory(is_array($atts) ? $atts : []));
+        add_shortcode('tald_specialty_hub', static fn($atts): string => DirectoryRenderer::renderSpecialtyHub(is_array($atts) ? $atts : []));
         add_shortcode('tald_state_hub', static fn($atts): string => DirectoryRenderer::renderStateHub(is_array($atts) ? $atts : []));
         add_shortcode('tald_locations_index', static fn($atts): string => DirectoryRenderer::renderLocationsIndex(is_array($atts) ? $atts : []));
         add_shortcode('tald_guides_index', static fn($atts): string => DirectoryRenderer::renderGuidesIndex(is_array($atts) ? $atts : []));

@@ -1045,6 +1045,9 @@ final class Locations
                     $attrs = $decoded;
                 }
             }
+            if (strtolower((string) ($attrs['lang'] ?? 'en')) !== 'en') {
+                continue;
+            }
             $label  = (string) ($attrs['city_label'] ?? $page->post_title);
             $parts  = array_map('trim', explode(',', $label));
             $city   = $parts[0] ?? $label;
@@ -1101,6 +1104,273 @@ final class Locations
     }
 
     /**
+     * Surrounding suburbs, satellite cities, and freight communities served by major city hubs.
+     *
+     * @return array<int, string>
+     */
+    public static function nearbyCommunities(string $citySlug): array
+    {
+        $map = [
+            'nashville'      => ['Murfreesboro', 'Hendersonville', 'Franklin', 'Brentwood', 'Goodlettsville', 'Donelson', 'Belle Meade', 'Smyrna', 'Clarksville', 'Davidson County'],
+            'murfreesboro'   => ['Smyrna', 'La Vergne', 'Shelbyville', 'Lebanon', 'Manchester', 'Woodbury', 'Brentwood', 'Franklin', 'Rutherford County'],
+            'memphis'        => ['Germantown', 'Collierville', 'Bartlett', 'Southaven', 'Olive Branch', 'West Memphis', 'Millington', 'Shelby County'],
+            'knoxville'      => ['Maryville', 'Oak Ridge', 'Loudon', 'Farragut', 'Alcoa', 'Lenoir City', 'Crossville', 'Athens', 'Knox County'],
+            'chattanooga'    => ['Cleveland', 'East Ridge', 'Red Bank', 'Soddy-Daisy', 'Dalton', 'Ringgold', 'Dayton', 'Hamilton County'],
+            'chicago'        => ['Chicago Heights', 'Joliet', 'Aurora', 'Naperville', 'Cicero', 'Oak Lawn', 'Schaumburg', 'Hammond', 'Cook County'],
+            'miami'          => ['Miami Lakes', 'Doral', 'Hialeah', 'Coral Gables', 'Kendall', 'Homestead', 'Aventura', 'Fort Lauderdale', 'Miami-Dade County'],
+            'tampa'          => ['Brandon', 'Clearwater', 'St. Petersburg', 'Plant City', 'Lakeland', 'Riverview', 'Wesley Chapel', 'Hillsborough County'],
+            'jacksonville'   => ['Orange Park', 'St. Augustine', 'Fernandina Beach', 'Baldwin', 'Jacksonville Beach', 'Yulee', 'Duval County'],
+            'orlando'        => ['Kissimmee', 'Sanford', 'Winter Park', 'Altamonte Springs', 'Apopka', 'Clermont', 'Orange County'],
+            'atlanta'        => ['Marietta', 'Decatur', 'Alpharetta', 'Sandy Springs', 'College Park', 'Lawrenceville', 'Smyrna', 'Gwinnett County'],
+            'savannah'       => ['Garden City', 'Pooler', 'Port Wentworth', 'Richmond Hill', 'Rincon', 'Statesboro', 'Chatham County'],
+            'dallas'         => ['Fort Worth', 'Irving', 'Plano', 'Arlington', 'Garland', 'Mesquite', 'Grand Prairie', 'Denton', 'Dallas County'],
+            'houston'        => ['Katy', 'Pasadena', 'Sugar Land', 'Baytown', 'Pearland', 'Beaumont', 'The Woodlands', 'Channelview', 'Harris County'],
+            'midland-odessa' => ['Midland', 'Odessa', 'Pecos', 'Big Spring', 'Andrews', 'Monahans', 'Kermit', 'Permian Basin'],
+            'laredo'         => ['Nuevo Laredo Corridor', 'Encinal', 'Cotulla', 'Zapata', 'World Trade Bridge', 'Webb County'],
+            'el-paso'        => ['Socorro', 'Horizon City', 'Anthony', 'Las Cruces', 'Ysleta–Zaragoza Bridge', 'El Paso County'],
+            'los-angeles'    => ['Long Beach', 'City of Industry', 'Glendale', 'Burbank', 'Pasadena', 'Anaheim', 'Ontario', 'Fontana', 'Rolling Hills'],
+            'san-francisco'  => ['Oakland', 'San Jose', 'Fremont', 'Hayward', 'Daly City', 'Richmond', 'Port of Oakland', 'Bay Area'],
+            'san-diego'      => ['Chula Vista', 'Otay Mesa', 'Oceanside', 'Escondido', 'El Cajon', 'National City', 'Carlsbad'],
+            'fresno'         => ['Clovis', 'Madera', 'Visalia', 'Bakersfield', 'Merced', 'Selma', 'Central Valley'],
+            'philadelphia'   => ['Bensalem', 'King of Prussia', 'Coatesville', 'Chester', 'Norristown', 'Camden', 'Wilmington', 'Bucks County'],
+            'pittsburgh'     => ['Monroeville', 'Cranberry Township', 'Washington', 'Greensburg', 'McKeesport', 'Allegheny County'],
+            'harrisburg'     => ['Carlisle', 'Mechanicsburg', 'Hershey', 'York', 'Lancaster', 'Lebanon', 'Cumberland County'],
+            'new-york'       => ['Brooklyn', 'Queens', 'Bronx', 'Staten Island', 'Yonkers', 'Long Island', 'White Plains'],
+            'newark'         => ['Elizabeth', 'Jersey City', 'Edison', 'Woodbridge', 'Port Newark', 'Secaucus', 'Paterson'],
+            'toronto'        => ['Mississauga', 'Brampton', 'Scarborough', 'Vaughan', 'Markham', 'Oakville', 'Burlington', 'Milton', 'Greater Toronto Area'],
+            'vancouver'      => ['Surrey', 'Burnaby', 'Richmond', 'Delta', 'Coquitlam', 'Langley', 'Abbotsford', 'Lower Mainland'],
+            'montreal'       => ['Laval', 'Longueuil', 'Brossard', 'Dorval', 'Saint-Laurent', 'Pointe-Claire', 'South Shore'],
+            'calgary'        => ['Airdrie', 'Cochrane', 'Okotoks', 'Chestermere', 'Red Deer', 'Lethbridge', 'Balzac'],
+            'edmonton'       => ['Nisku', 'Leduc', 'Sherwood Park', 'St. Albert', 'Spruce Grove', 'Fort McMurray Corridor'],
+            'winnipeg'       => ['Headingley', 'Brandon', 'Steinbach', 'Selkirk', 'Emerson Border', 'CentrePort Canada'],
+            'windsor'        => ['Amherstburg', 'LaSalle', 'Tecumseh', 'Leamington', 'Chatham', 'London', 'Ambassador Bridge'],
+            'boston'         => ['Cambridge', 'Quincy', 'Worcester', 'Framingham', 'Somerville', 'Chelsea', 'Braintree'],
+            'baltimore'      => ['Dundalk', 'Towson', 'Glen Burnie', 'Columbia', 'Annapolis', 'Sparrows Point', 'Port of Baltimore'],
+            'las-vegas'      => ['Henderson', 'North Las Vegas', 'Summerlin', 'Boulder City', 'Mesquite', 'Primm'],
+            'minneapolis'    => ['St. Paul', 'Bloomington', 'Eagan', 'Brooklyn Park', 'Maple Grove', 'Burnsville', 'Twin Cities'],
+            'seattle'        => ['Tacoma', 'Kent', 'Bellevue', 'Auburn', 'Everett', 'Federal Way', 'Port of Seattle–Tacoma'],
+            'denver'         => ['Aurora', 'Lakewood', 'Commerce City', 'Thornton', 'Arvada', 'Golden', 'Colorado Springs'],
+            'phoenix'        => ['Mesa', 'Chandler', 'Glendale', 'Tempe', 'Scottsdale', 'Tolleson', 'Goodyear'],
+            'charlotte'      => ['Concord', 'Gastonia', 'Huntersville', 'Mooresville', 'Rock Hill', 'Matthews'],
+            'columbus'       => ['Grove City', 'Dublin', 'Westerville', 'Newark', 'Rickenbacker Logistics Hub'],
+            'cleveland'      => ['Akron', 'Parma', 'Lorain', 'Elyria', 'Mentor', 'Cuyahoga County'],
+            'cincinnati'     => ['Covington', 'Florence', 'Mason', 'West Chester', 'Hamilton', 'Northern Kentucky'],
+            'detroit'        => ['Dearborn', 'Warren', 'Livonia', 'Romulus', 'Taylor', 'Ambassador Bridge Corridor'],
+            'indianapolis'   => ['Plainfield', 'Greenwood', 'Carmel', 'Fishers', 'Whitestown', 'Marion County'],
+            'louisville'     => ['Jeffersontown', 'Shepherdsville', 'New Albany', 'Jeffersonville', 'Elizabethtown', 'UPS Worldport Corridor'],
+            'st-louis'       => ['East St. Louis', 'Edwardsville', 'St. Charles', 'Chesterfield', 'Granite City', 'Fenton'],
+            'kansas-city'    => ['Overland Park', 'Olathe', 'Independence', 'Kansas City KS', 'Lee\'s Summit', 'Edgerton Logistics Park'],
+            'new-orleans'    => ['Metairie', 'Kenner', 'Marrero', 'Harvey', 'Slidell', 'Baton Rouge Corridor'],
+            'portland'       => ['Vancouver WA', 'Beaverton', 'Gresham', 'Hillsboro', 'Tigard', 'Troutdale'],
+            'salt-lake-city' => ['West Valley City', 'Sandy', 'Ogden', 'Provo', 'Draper', 'Tooele'],
+            'buffalo'        => ['Niagara Falls', 'Amherst', 'Cheektowaga', 'Tonawanda', 'Lackawanna', 'Peace Bridge Corridor'],
+        ];
+        return $map[sanitize_title($citySlug)] ?? [];
+    }
+
+    /**
+     * Commercial vehicle & crash-type national hub definitions for `tald/specialty-hub`.
+     *
+     * @return array<string, array<string, mixed>>
+     */
+    public static function specialtyHubs(): array
+    {
+        return [
+            'delivery-trucks' => [
+                'slug'          => 'amazon-fedex-ups-delivery-truck-accident-lawyers',
+                'eyebrow'       => 'Amazon DSP · FedEx Ground · UPS · Commercial Box & Delivery Vans',
+                'title'         => 'Amazon, FedEx, UPS & Delivery Truck Accident Lawyers',
+                'subtitle'      => 'Compare vetted plaintiff-only commercial vehicle trial lawyers experienced in piercing Amazon Delivery Service Partner (DSP) corporate shields, FedEx Ground independent-contractor defenses, and commercial fleet insurance layers.',
+                'deadline_note' => 'Delivery fleets overwrite telematics, Mentor/Netradyne cab video, and dispatch route logs rapidly—request a preservation letter within 72 hours to lock down corporate control evidence.',
+                'keywords'      => ['delivery', 'amazon', 'fedex', 'ups', 'fmcsa', 'eld', 'commercial', 'highway', '18-wheeler'],
+                'liable_parties' => [
+                    '<strong>Delivery Service Partners (DSPs) &amp; Branded Shippers:</strong> Evaluating corporate route quotas, algorithmic pacing pressure, and vicarious control behind branded vans.',
+                    '<strong>Commercial Fleet Carriers (UPS, FedEx Freight/Ground, DHL):</strong> Investigating driver training, rushed-delivery incentives, and contractor-tier excess insurance policies.',
+                    '<strong>Vehicle Leasing &amp; Fleet Maintenance Vendors:</strong> Auditing brake wear, tire tread, and telematics warnings on high-mileage step vans and box trucks.',
+                ],
+                'evidence_bullets' => [
+                    '<strong>Netradyne / In-Cab AI Dashcam Video:</strong> Captures driver distraction, phone use, and following distance before overwrite.',
+                    '<strong>Handheld Scanner &amp; Route-Pacing Logs:</strong> Proves unrealistic stop quotas, skipped breaks, or unauthorized overtime.',
+                    '<strong>Master Service Agreements &amp; Commercial Policies:</strong> Uncovers $1M–$5M+ corporate umbrella coverage beyond local contractor minimums.',
+                ],
+                'faqs' => [
+                    [
+                        'question' => 'Can I sue Amazon or FedEx directly after a branded delivery van crash?',
+                        'summary'  => 'Delivery giants often structure drivers through independent Delivery Service Partners (DSPs) or regional contractors, but experienced trucking counsel investigates direct corporate control and layered insurance.',
+                        'bullets'  => [
+                            'Attorneys subpoena DSP master agreements, uniform/branding mandates, route-monitoring telemetry, and corporate excess policies.',
+                            'Even when a local contractor operates the van, branded commercial fleets frequently carry $1M+ primary and multi-million-dollar excess coverage.',
+                        ],
+                    ],
+                    [
+                        'question' => 'Do box trucks and delivery vans follow federal FMCSA safety rules?',
+                        'summary'  => 'Commercial delivery vehicles over 10,001 lbs GVWR operating in interstate commerce are generally subject to FMCSA driver qualification, hours-of-service, and maintenance standards.',
+                        'bullets'  => [
+                            'Smaller sprinter vans still trigger commercial auto liability, negligent hiring/supervision, and corporate fleet safety discovery.',
+                            'Early preservation letters prevent fleet managers from wiping GPS pings and scanner delivery timestamps.',
+                        ],
+                    ],
+                ],
+            ],
+            'truck-defects' => [
+                'slug'          => 'commercial-truck-defect-lawyers',
+                'eyebrow'       => 'Brake Failure · Tire Blowouts · Underride Guards · Negligent Maintenance',
+                'title'         => 'Commercial Truck Defect & Mechanical Failure Lawyers',
+                'subtitle'      => 'Connect with vetted plaintiff trial lawyers who litigate commercial truck brake failures, steer-tire blowouts, defective underride guards, steering/coupling failures, and negligent third-party maintenance.',
+                'deadline_note' => 'Mechanical defect claims require inspecting the physical tractor-trailer before it is repaired, scrapped, or auctioned—an immediate inspection & preservation demand is essential.',
+                'keywords'      => ['defect', 'underride', 'brake', 'maintenance', 'fmcsa', 'eld', 'wrongful death', '18-wheeler'],
+                'liable_parties' => [
+                    '<strong>Truck &amp; Component Manufacturers:</strong> Strict product-liability claims for defective air brakes, steer tires, fifth-wheel couplings, or inadequate rear/side underride guards.',
+                    '<strong>Third-Party Repair &amp; Inspection Shops:</strong> Negligent brake adjustments, missed out-of-service defects, or falsified annual DOT inspection certifications.',
+                    '<strong>Motor Carriers &amp; Leasing Companies:</strong> Ignoring recurring Driver Vehicle Inspection Report (DVIR) warnings to keep tractors rolling.',
+                ],
+                'evidence_bullets' => [
+                    '<strong>Physical Tractor-Trailer Inspection:</strong> Forensic metallurgical and brake-stroke examination before repairs destroy proof.',
+                    '<strong>90-Day DVIRs &amp; Maintenance Work Orders:</strong> Shows whether drivers repeatedly flagged failing brakes, worn tires, or lighting defects.',
+                    '<strong>FMCSA Roadside Inspection History:</strong> Reveals pattern out-of-service mechanical violations on the carrier’s SMS Vehicle Maintenance BASIC.',
+                ],
+                'faqs' => [
+                    [
+                        'question' => 'Who is liable when a semi-truck brake failure or tire blowout causes a crash?',
+                        'summary'  => 'Liability often spans the motor carrier, the maintenance vendor, and the tire or brake manufacturer.',
+                        'bullets'  => [
+                            'Under 49 CFR Part 396, motor carriers have a non-delegable duty to systematically inspect, repair, and maintain every commercial vehicle.',
+                            'Product-liability trial lawyers preserve the failed tire carcass or brake assembly to test for manufacturing or design defects.',
+                        ],
+                    ],
+                    [
+                        'question' => 'Why are truck defect cases different from standard car accident claims?',
+                        'summary'  => 'Defect litigation requires metallurgical engineers, accident reconstructionists, and deep trial funding to confront Fortune 500 manufacturers and commercial insurers.',
+                        'bullets'  => [
+                            'Plaintiff firms on TALD advance forensic expert costs on contingency—zero upfront cost to injured families.',
+                        ],
+                    ],
+                ],
+            ],
+            'tanker-concrete' => [
+                'slug'          => 'tanker-and-concrete-truck-accident-lawyers',
+                'eyebrow'       => 'Hazmat Tankers · Concrete Mixers · Dump & Construction Trucks',
+                'title'         => 'Tanker, Concrete & Dump Truck Accident Lawyers',
+                'subtitle'      => 'Browse vetted plaintiff-side trucking trial counsel handling liquid-surge tanker rollovers, hazardous materials spills, concrete mixer crashes, and overloaded dump or construction-zone truck collisions.',
+                'deadline_note' => 'Hazmat and tanker carriers must carry up to $5,000,000 in federal minimum liability coverage (49 CFR § 387.9)—early preservation of load manifests, weigh tickets, and spill reports protects full recovery.',
+                'keywords'      => ['tanker', 'hazmat', 'oilfield', 'cargo', 'concrete', 'dump', 'construction', 'wrongful death', 'fmcsa'],
+                'liable_parties' => [
+                    '<strong>Hazmat &amp; Liquid Tanker Carriers:</strong> Liquid surge/slosh rollovers, improper baffle maintenance, and Tanker (N) / Hazmat (H) endorsement violations.',
+                    '<strong>Concrete Mixers, Quarries &amp; Construction Contractors:</strong> High-center-of-gravity drum rollovers, overloaded gravel dump trucks, and unsafe work-zone egress.',
+                    '<strong>Chemical Shippers &amp; Oilfield Operators:</strong> Improper placarding, overweight loading, and negligent selection of low-safety-score haulers.',
+                ],
+                'evidence_bullets' => [
+                    '<strong>Scale Tickets &amp; Bills of Lading:</strong> Establishes overweight loads or partially filled tanker surge hazards.',
+                    '<strong>FMCSA $5M Hazmat Insurance Filings (MCS-90):</strong> Verifies mandatory federal financial responsibility tiers for hazardous cargo.',
+                    '<strong>CDL Endorsement &amp; Hazmat Training Files:</strong> Confirms whether the driver held valid Tanker (N) / Hazmat (X) credentials.',
+                ],
+                'faqs' => [
+                    [
+                        'question' => 'Why do tanker and hazmat truck crashes carry higher insurance limits?',
+                        'summary'  => 'Federal law (49 CFR § 387.9) mandates up to $5,000,000 in minimum liability insurance for carriers hauling hazardous substances or oil/explosives, compared to $750,000 for general freight.',
+                        'bullets'  => [
+                            'Excess umbrella policies and shipper/general-contractor coverage frequently add additional layers for catastrophic burn, crush, or wrongful death claims.',
+                        ],
+                    ],
+                    [
+                        'question' => 'Why are concrete mixers and dump trucks especially prone to severe crashes?',
+                        'summary'  => 'Rotating concrete drums and heavy aggregate loads create high centers of gravity, long stopping distances, and frequent blind-spot or rollover hazards on urban and highway work zones.',
+                        'bullets'  => [
+                            'Counsel audits municipal weight limits, brake-maintenance logs, and site-contractor traffic-control plans.',
+                        ],
+                    ],
+                ],
+            ],
+            'rollover-jackknife' => [
+                'slug'          => 'rollover-and-jackknife-truck-accident-lawyers',
+                'eyebrow'       => '18-Wheeler Jackknife · Cargo-Shift Rollover · Multi-Vehicle Pileups',
+                'title'         => 'Rollover & Jackknife Truck Accident Lawyers',
+                'subtitle'      => 'Compare vetted plaintiff trucking trial lawyers experienced in high-speed semi-truck jackknife pileups, cargo-shift rollovers, excessive speed on wet/icy interstates, and ECM black-box reconstruction.',
+                'deadline_note' => 'ECM hard-braking telemetry, trailer ABS fault codes, and shipper cargo-securement records prove why a rig jackknifed or rolled—preserving this data immediately is critical.',
+                'keywords'      => ['rollover', 'jackknife', 'cargo', 'underride', '18-wheeler', 'highway', 'fmcsa', 'wrongful death'],
+                'liable_parties' => [
+                    '<strong>Motor Carriers &amp; Drivers:</strong> Excessive speed for weather/curves (49 CFR § 392.14), improper trailer braking, and hours-of-service fatigue.',
+                    '<strong>Third-Party Loaders &amp; Shippers:</strong> Unbalanced or improperly tied-down cargo under 49 CFR Part 393 causing sudden trailer tip-overs.',
+                    '<strong>Trailer Owners &amp; Maintenance Providers:</strong> Out-of-adjustment trailer brakes or malfunctioning anti-lock braking systems (ABS) triggering trailer swing.',
+                ],
+                'evidence_bullets' => [
+                    '<strong>Engine Control Module (ECM) Hard-Braking Snapshot:</strong> Records speed, brake pressure, throttle, and cruise-control status seconds before jackknife.',
+                    '<strong>Cargo Manifests &amp; Tie-Down Inspection Photos:</strong> Exposes top-heavy or unbraced freight shifts.',
+                    '<strong>Dispatch Messages &amp; Weather Advisories:</strong> Proves whether dispatchers pressured drivers through ice, high winds, or severe storms.',
+                ],
+                'faqs' => [
+                    [
+                        'question' => 'What causes an 18-wheeler to jackknife or roll over?',
+                        'summary'  => 'Most jackknife and rollover crashes stem from preventable speed for conditions, unbalanced brake force between tractor and trailer, sudden fatigued steering corrections, or shifting cargo.',
+                        'bullets'  => [
+                            'Under 49 CFR § 392.14, commercial drivers must exercise extreme caution and reduce speed—or pull off the road—during rain, snow, ice, or high winds.',
+                        ],
+                    ],
+                    [
+                        'question' => 'How do lawyers prove cargo shift caused a truck rollover?',
+                        'summary'  => 'Trial lawyers subpoena bills of lading, warehouse loading video, weigh-station records, and retain reconstruction experts to model center-of-gravity shift under 49 CFR Part 393.',
+                        'bullets'  => [
+                            'When a third-party shipper or warehouse loaded and sealed the trailer, that company can share independent liability.',
+                        ],
+                    ],
+                ],
+            ],
+        ];
+    }
+
+    /**
+     * Spanish-language FAQs for bilingual city directories (e.g., Miami).
+     *
+     * @return array<int, array<string, mixed>>
+     */
+    public static function spanishFaqs(): array
+    {
+        return [
+            [
+                'id'       => 'es-primeras-72-horas',
+                'question' => '¿Qué es lo más importante en las primeras 24 a 72 horas después de un accidente con un camión comercial?',
+                'summary'  => 'Primero su atención médica; inmediatamente después, preservar la evidencia electrónica del camión antes de que se sobrescriba.',
+                'bullets'  => [
+                    'Reciba evaluación médica aunque el dolor aparezca tarde: la adrenalina suele ocultar lesiones de columna o cerebro.',
+                    'Guarde el número de reporte policial, el número USDOT pintado en la puerta del camión y contactos de testigos.',
+                    'No dé declaraciones grabadas a la aseguradora de la empresa de transporte sin consultar antes con un abogado.',
+                    'Un abogado litigante envía una carta formal de preservación para asegurar la caja negra (ECM), registros ELD y videos de cámara.',
+                ],
+            ],
+            [
+                'id'       => 'es-honorarios',
+                'question' => '¿Cuánto cuesta consultar o contratar a un abogado de accidentes de camiones?',
+                'summary'  => 'Las consultas son gratuitas y confidenciales, y los bufetes verificados trabajan bajo honorarios de contingencia.',
+                'bullets'  => [
+                    'No hay pagos por adelantado ni cobros por hora para evaluar su reclamo.',
+                    'Usted solo paga honorarios legales si el abogado recupera compensación para usted o su familia.',
+                    'Solicitar una revisión en este directorio no lo obliga a contratar a ningún bufete.',
+                ],
+            ],
+            [
+                'id'       => 'es-responsables',
+                'question' => '¿Quién puede ser responsable además del chofer del camión?',
+                'summary'  => 'Los choques con camiones comerciales suelen involucrar múltiples pólizas y responsables en la cadena de carga.',
+                'bullets'  => [
+                    'La empresa transportista (contratación negligente, presión de horarios y violaciones federales FMCSA).',
+                    'El cargador o almacén (carga mal asegurada o con sobrepeso que provoca volcaduras).',
+                    'Talleres de mantenimiento o fabricantes (frenos defectuosos, llantas o guardabarros).',
+                    'Corredores de carga (brokers) que contrataron a un transportista con historial inseguro.',
+                ],
+            ],
+            [
+                'id'       => 'es-plazo-florida',
+                'question' => '¿Cuánto tiempo tengo para presentar una demanda por accidente de camión en Florida?',
+                'summary'  => 'Florida establece un plazo general de 2 años para demandas por negligencia (Fla. Stat. § 95.11), pero la evidencia del camión puede desaparecer mucho antes.',
+                'bullets'  => [
+                    'Según las reglas federales FMCSA, las empresas solo deben guardar registros ELD de horas de servicio durante 6 meses salvo aviso legal.',
+                    'Confirmar plazos exactos con un abogado con licencia en Florida protege sus derechos, especialmente en casos de muerte por negligencia o vehículos gubernamentales.',
+                ],
+            ],
+        ];
+    }
+
+    /**
      * @return array<int, array<string, mixed>>
      */
     public static function faqs(): array
@@ -1152,10 +1422,10 @@ final class Locations
             [
                 'id'       => 'interstate-cross-border',
                 'question' => 'What if the truck or carrier is registered in another state or Canada?',
-                'summary'  => 'Interstate and cross-border freight crashes involve federal FMCSA safety rules alongside local state or provincial insurance laws.',
+                'summary'  => 'Interstate and cross-border commercial transport truck crashes involve federal FMCSA or Transport Canada safety rules alongside local state or provincial insurance laws.',
                 'bullets'  => [
-                    'Commercial trucks operating across state lines are governed by federal FMCSA safety regulations regardless of where the carrier is headquartered.',
-                    'When a crash involves an out-of-state or cross-border US/Canadian carrier, experienced trucking counsel identifies all insurance layers and files in the proper jurisdiction.',
+                    'Commercial semi-trucks and transport trucks operating across state or provincial lines are governed by strict federal safety regulations regardless of where the carrier is headquartered.',
+                    'When a crash involves an out-of-state or cross-border US/Canadian transport truck carrier, experienced trucking counsel identifies all insurance layers and files in the proper jurisdiction.',
                 ],
             ],
         ];
